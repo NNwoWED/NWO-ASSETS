@@ -13604,24 +13604,28 @@
 		<attribute key="description" value="Essa pergaminho possui poder de uma Biju!" />
 		<attribute key="weight" value="30" />
 	</item>
-	<item id="11477" article="a" name="Biju Yonbi">
-		<attribute key="description" value="Essa pergaminho possui poder de uma Biju!" />
+	<item id="11477" article="a" name="Kai Pill" plural="Kai Pills">
+		<attribute key="description" value="Remove atordoamento e lentidão. Recarga de 20 segundos." />
 		<attribute key="weight" value="30" />
 	</item>
 	<item id="11478" article="a" name="Pergaminho de Selamento">
 		<attribute key="description" value="Esse pergaminho é utilizado para Selar uma Biju e obter o poder dela!" />
 		<attribute key="weight" value="30" />
 	</item>
-	<item id="11479" article="a" name="Box Boruto">
+	<item id="11479" article="a" name="Vitality Pill" plural="Vitality Pills">
+		<attribute key="description" value="Por 60 segundos, concede +15 Medicine no combate e reduz de 50% para 40% a penalidade de cura causada pelo sangramento. Não remove o sangramento nem reduz seu dano." />
 		<attribute key="weight" value="30" />
 	</item>
-	<item id="11480" article="a" name="Box Momoshiki">
+	<item id="11480" article="a" name="Chakra Guard Pill" plural="Chakra Guard Pills">
+		<attribute key="description" value="Por 60 segundos, aumenta Genjutsu em 15 no combate e reduz em 10% o chakra drenado por inimigos." />
 		<attribute key="weight" value="30" />
 	</item>
-	<item id="11481" article="a" name="Box Hagoromo">
+	<item id="11481" article="a" name="Shunshin Pill" plural="Shunshin Pills">
+		<attribute key="description" value="Aumenta a velocidade em 200 por 30 segundos. Recarga de 90 segundos." />
 		<attribute key="weight" value="30" />
 	</item>
-	<item id="11482" article="a" name="Box Mitsuki">
+	<item id="11482" article="a" name="Soldier Pill" plural="Soldier Pills">
+		<attribute key="description" value="Por 90 segundos, aumenta Ninjutsu e Taijutsu em 15 no combate. Jutsus custam 15% a mais de chakra." />
 		<attribute key="weight" value="30" />
 	</item>
 	<item id="11483" article="a" name="Box Juugo">
@@ -20396,7 +20400,7 @@
 		<attribute key="weight" value="30" />
 	</item>
 	<item id="26974" article="a" name="Relatório Lacrado">
-		<attribute key="description" value="Homem Misterioso — prova do boss da infiltração. Apar?ncia provis?ria para valida??o da miss?o."/>
+		<attribute key="description" value="Um relatório lacrado recuperado do antigo posto de vigilância. Deve ser entregue ao Homem Misterioso."/>
 		<attribute key="weight" value="30" />
 	</item>
 	<item id="26975" article="a" name="Âncora Espiritual" />
@@ -20900,31 +20904,31 @@
 	<item id="27502" article="a" name="Kakashi's Guizos">
 		<attribute key="description" value="Uma oportunidade perdida." />
 	</item>
-	<item id="27503" name="Bandana de Iwa">
+	<item id="27503" name="Iwa Headband">
 		<attribute key="weight" value="80" />
 	</item>
-	<item id="27504" name="Cajado Earth Monk">
+	<item id="27504" name="Earthbound Staff">
 		<attribute key="weight" value="80" />
 	</item>
-	<item id="27505" name="CHAPEU MONK VARIAÇÃO VERMELHA">
+	<item id="27505" name="Red Wanderer's Hat">
 		<attribute key="weight" value="80" />
 	</item>
-	<item id="27506" name="GARRA LIZZARD ANCIENT">
+	<item id="27506" name="Lizard Claw">
 		<attribute key="weight" value="80" />
 	</item>
-	<item id="27507" name="ITEM 1 CHAKRA GOLEM">
+	<item id="27507" name="Magma Fragment">
 		<attribute key="weight" value="80" />
 	</item>
-	<item id="27508" name="ITEM 2 CHAKRA GOLEM">
+	<item id="27508" name="Crimson Shard">
 		<attribute key="weight" value="80" />
 	</item>
-	<item id="27509" name="ITEM 3 CHAKRA GOLEM">
+	<item id="27509" name="Volcanic Core">
 		<attribute key="weight" value="80" />
 	</item>
-	<item id="27510" name="Lizzard escama">
+	<item id="27510" name="Lizard Essence">
 		<attribute key="weight" value="80" />
 	</item>
-	<item id="27511" name="Mascara Dirt Samurai">
+	<item id="27511" name="Dread Mask">
 		<attribute key="weight" value="80" />
 	</item>
 	<item id="27512" name="Obsidian Carapace">
@@ -21114,5 +21118,246 @@
 </item>
 	<item id="27717" article="a" name="Bolsa do Minerador" plural="Bolsas do Minerador">
 		<attribute key="weight" value="80" />
+	</item>
+	<item id="27718" article="a" name="Stone Dust" plural="Stone Dust">
+		<attribute key="market" value="1" />
+	</item>
+	<!-- Iwa Set: existing reserved appearances, no sprite changes -->
+	<item id="24345" article="a" name="Iwa Gloves">
+		<attribute key="attack" value="1000" />
+		<attribute key="penetration" value="400" />
+		<attribute key="slotType" value="right-hand" />
+		<attribute key="classe" value="4" />
+		<attribute key="market" value="1" />
+	</item>
+	<item id="24347" article="a" name="Iwa Hood">
+		<attribute key="armor" value="160" />
+		<attribute key="showattributes" value="1" />
+		<attribute key="slotType" value="head" />
+		<attribute key="classe" value="4" />
+		<attribute key="market" value="1" />
+		<attribute key="defense" value="160" />
+	</item>
+	<item id="24348" article="a" name="Iwa Vest">
+		<attribute key="armor" value="600" />
+		<attribute key="showattributes" value="1" />
+		<attribute key="slotType" value="body" />
+		<attribute key="classe" value="4" />
+		<attribute key="market" value="1" />
+		<attribute key="defense" value="600" />
+	</item>
+	<item id="24349" article="a" name="Iwa Legs">
+		<attribute key="armor" value="200" />
+		<attribute key="showattributes" value="1" />
+		<attribute key="slotType" value="legs" />
+		<attribute key="classe" value="4" />
+		<attribute key="market" value="1" />
+		<attribute key="defense" value="200" />
+	</item>
+	<item id="24350" article="a" name="Iwa Shoes">
+		<attribute key="armor" value="160" />
+		<attribute key="speed" value="20" />
+		<attribute key="showattributes" value="1" />
+		<attribute key="slotType" value="feet" />
+		<attribute key="classe" value="4" />
+		<attribute key="market" value="1" />
+		<attribute key="defense" value="160" />
+	</item>
+	<item id="24306" article="a" name="Iwa Amulet">
+		<attribute key="penetration" value="200" />
+		<attribute key="slotType" value="necklace" />
+		<attribute key="classe" value="4" />
+		<attribute key="market" value="1" />
+		<attribute key="defense" value="200" />
+	</item>
+	<item id="24308" article="a" name="Iwa Ring">
+		<attribute key="armor" value="160" />
+		<attribute key="slotType" value="ring" />
+		<attribute key="classe" value="4" />
+		<attribute key="market" value="1" />
+		<attribute key="defense" value="160" />
+	</item>
+	<!-- Mist craft materials and regional teleport components -->
+	<item id="11515" article="a" name="Dark Sickle" plural="Dark Sickles">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="11516" article="a" name="Broken Dark Sickle" plural="Broken Dark Sickles">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="11517" article="a" name="Assassin Knife" plural="Assassin Knives">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="11518" article="a" name="Broken Assassin Knife" plural="Broken Assassin Knives">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="11519" article="a" name="Assassin's Axe" plural="Assassin's Axes">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="11520" article="a" name="Broken Assassin's Axe" plural="Broken Assassin's Axes">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="11521" article="a" name="Shadow Dagger" plural="Shadow Daggers">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="11522" article="a" name="Broken Shadow Dagger" plural="Broken Shadow Daggers">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="11523" article="a" name="Assassin's Medallion" plural="Assassin's Medallions">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="11524" article="a" name="Shadow Hood" plural="Shadow Hoods">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="11525" article="a" name="Tinta" plural="Tintas">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="11526" article="a" name="Tekay Talisman" plural="Tekay Talismans">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="11527" article="a" name="Tuxia Talisman" plural="Tuxia Talismans">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="27719" article="um" name="Monte de Terra Remexida">
+		<attribute key="description" value="Tem algo enterrado aqui. Use para cavar." />
+	</item>
+	<item id="27720" article="um" name="Baú Enterrado">
+		<attribute key="description" value="A tampa de um baú começa a aparecer. Use para continuar cavando." />
+	</item>
+	<item id="27721" article="um" name="Baú Enterrado">
+		<attribute key="description" value="Falta pouco para soltar o baú da terra. Use para continuar cavando." />
+	</item>
+	<item id="27722" article="um" name="Baú Desenterrado Comum">
+		<attribute key="description" value="A fechadura está trancada. Use para tentar arrombar." />
+	</item>
+	<item id="27723" article="um" name="Baú Desenterrado Incomum">
+		<attribute key="description" value="A fechadura está trancada. Use para tentar arrombar." />
+	</item>
+	<item id="27724" article="um" name="Baú Desenterrado Raro">
+		<attribute key="description" value="A fechadura está trancada. Use para tentar arrombar." />
+	</item>
+	<item id="27725" article="um" name="Baú Desenterrado Muito Raro">
+		<attribute key="description" value="A fechadura está trancada. Use para tentar arrombar." />
+	</item>
+	<item id="27726" article="uma" name="Figurinha Comum">
+		<attribute key="description" value="Figurinhas do mundo ninja amarradas com barbante. Use para fixar, por 1 hora, o que sai dos seus próximos baús de fragmento." />
+		<attribute key="weight" value="20" />
+	</item>
+	<item id="27727" article="uma" name="Figurinha Incomum">
+		<attribute key="description" value="Figurinhas do mundo ninja amarradas com barbante. Use para fixar, por 1 hora, o que sai dos seus próximos baús de fragmento." />
+		<attribute key="weight" value="20" />
+	</item>
+	<item id="27728" article="uma" name="Figurinha Rara">
+		<attribute key="description" value="Figurinhas do mundo ninja amarradas com barbante. Use para fixar, por 1 hora, o que sai dos seus próximos baús de fragmento." />
+		<attribute key="weight" value="20" />
+	</item>
+	<item id="27729" article="uma" name="Figurinha Muito Rara">
+		<attribute key="description" value="Figurinhas do mundo ninja amarradas com barbante. Use para fixar, por 1 hora, o que sai dos seus próximos baús de fragmento." />
+		<attribute key="weight" value="20" />
+	</item>
+	<item id="27730" article="um" name="Fragmento Universal">
+		<attribute key="description" value="Fragmento coringa: completa os fragmentos de qualquer personagem na Maestria de Rank. Vinculado, não pode ser negociado." />
+		<attribute key="weight" value="20" />
+	</item>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<item id="27731" article="a" name="Meia Parede Savana - Arenito Dourado - Horizontal" />
+<item id="27732" article="a" name="Meia Parede Savana - Arenito Dourado - Vertical" />
+<item id="27733" article="a" name="Meia Parede Savana - Arenito Dourado - Canto" />
+<item id="27734" article="a" name="Meia Parede Savana - Arenito Dourado - Parede Fina" />
+<item id="27735" article="a" name="Meia Parede Savana - Areia Palha - Horizontal" />
+<item id="27736" article="a" name="Meia Parede Savana - Areia Palha - Vertical" />
+<item id="27737" article="a" name="Meia Parede Savana - Areia Palha - Canto" />
+<item id="27738" article="a" name="Meia Parede Savana - Areia Palha - Parede Fina" />
+<item id="27739" article="a" name="Meia Parede Savana - Ocre Queimado - Horizontal" />
+<item id="27740" article="a" name="Meia Parede Savana - Ocre Queimado - Vertical" />
+<item id="27741" article="a" name="Meia Parede Savana - Ocre Queimado - Canto" />
+<item id="27742" article="a" name="Meia Parede Savana - Ocre Queimado - Parede Fina" />
+<item id="27743" article="a" name="Meia Parede Savana - Terracota - Horizontal" />
+<item id="27744" article="a" name="Meia Parede Savana - Terracota - Vertical" />
+<item id="27745" article="a" name="Meia Parede Savana - Terracota - Canto" />
+<item id="27746" article="a" name="Meia Parede Savana - Terracota - Parede Fina" />
+<item id="27747" article="a" name="Meia Parede Savana - Oliva Seco - Horizontal" />
+<item id="27748" article="a" name="Meia Parede Savana - Oliva Seco - Vertical" />
+<item id="27749" article="a" name="Meia Parede Savana - Oliva Seco - Canto" />
+<item id="27750" article="a" name="Meia Parede Savana - Oliva Seco - Parede Fina" />
+<item id="27751" article="a" name="Meia Parede Savana - Cinza Quente - Horizontal" />
+<item id="27752" article="a" name="Meia Parede Savana - Cinza Quente - Vertical" />
+<item id="27753" article="a" name="Meia Parede Savana - Cinza Quente - Canto" />
+<item id="27754" article="a" name="Meia Parede Savana - Cinza Quente - Parede Fina" />
+	<item id="27755" article="a" name="Piso Recolor com Luz e Sombra Atenuados" />
+	<item id="27756" article="a" name="Piso Recolor sem Luz e Sombra Atenuados" />
+	<item id="27777" article="a" name="Pergaminho de Técnicas Doton">
+		<attribute key="description" value="Um dos documentos roubados do arquivo de Iwagakure. Contém técnicas de Doton." />
+		<attribute key="weight" value="120" />
+	</item>
+	<item id="27778" article="a" name="Pergaminho de Selamentos de Iwa">
+		<attribute key="description" value="Um dos documentos roubados do arquivo de Iwagakure. Descreve os selamentos usados na vila." />
+		<attribute key="weight" value="120" />
+	</item>
+	<item id="27779" article="um" name="Pergaminho de Água">
+		<attribute key="description" value="Lança um jato de água usado para desativar as fendas magmáticas de Iwagakure." />
+		<attribute key="weight" value="120" />
+	</item>
+	<item id="27780" article="um" name="Diário de Renji">
+		<attribute key="description" value="Anotações da família Arata sobre o vulcão de Iwagakure." />
+		<attribute key="weight" value="120" />
+	</item>
+	<item id="27781" article="a" name="Fighter Tails" plural="Fighter Tails">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="27782" name="Wanderer's Hat">
+		<attribute key="weight" value="80" />
+	</item>
+	<item id="27783" article="a" name="Honey Pot" plural="Honey Pots">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="25327" name="Stairs">
+		<attribute key="floorchange" value="northex" />
 	</item>
 </items>

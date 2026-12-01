@@ -1,0 +1,126 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\iwa-retest-20261201\\clones.csv",
+  "item_count": 3,
+  "target_server_id_range": [
+    27781,
+    27783
+  ],
+  "target_client_id_range": [
+    26896,
+    26898
+  ],
+  "new_sprite_count": 3,
+  "sprite_id_range": [
+    337139,
+    337141
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 11565,
+      "source_client_id": 10688,
+      "target_server_id": 27781,
+      "target_client_id": 26896,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\iwa-retest-20261201\\fighter-tails.png",
+      "source_sha256": "0A6F226511C324FD34E6284B12748AFAA0A6DCA3C5F5FC919BC2133040CCE3E8",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        337139,
+        337139
+      ],
+      "sprite_hash": "7CC4D85AB21DF25321609D3FF5EDA283"
+    },
+    {
+      "sequence": 2,
+      "source_server_id": 27505,
+      "source_client_id": 26620,
+      "target_server_id": 27782,
+      "target_client_id": 26897,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\iwa-retest-20261201\\wanderer-hat.png",
+      "source_sha256": "E168E6B83FF5804A2B8F030AAB12C8E09BD436827E8E6CC2E12E0887F021D549",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        337140,
+        337140
+      ],
+      "sprite_hash": "522932A7E74726DD21F6A827AB741A9F"
+    },
+    {
+      "sequence": 3,
+      "source_server_id": 27718,
+      "source_client_id": 26833,
+      "target_server_id": 27783,
+      "target_client_id": 26898,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Pote_de_mel_v2.png",
+      "source_sha256": "B2CCE9CB7C0641EFE8085176BE6B70BF430A617DF3EBA3AF239D1CA7A30679FE",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        337141,
+        337141
+      ],
+      "sprite_hash": "156FB165623B75C63F330159FD5C83D1"
+    }
+  ],
+  "xml": {
+    "source_definitions": 3,
+    "target_definitions_written": 3,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      27781,
+      27782,
+      27783
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 8752260,
+    "item_nodes_scanned": 2379050
+  },
+  "dry_run": true,
+  "passed": true
+}

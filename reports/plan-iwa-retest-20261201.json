@@ -1,0 +1,22 @@
+{
+  "cards": [
+    "O83g4orL",
+    "G01s6ZAF"
+  ],
+  "operation": "Restore SID 11565/CID 10688 from 20261119-041701-544008, SPR 210888; clone Fighter Tails 27781/26896 from 11565 and Earth Monk hat 27782/26897 from 27505 using appearance 7411, preserve existing weapons.",
+  "files": {
+    "fighter-tails.png": "0a6f226511c324fd34e6284b12748afaa0a6dca3c5f5fc919bc2133040cce3e8",
+    "lizard-tails-original.png": "33333ac6558ea3bcadd9e6c6e1e022bc750f568ba00aa98c4e0b3b85b3c366d7",
+    "wanderer-hat.png": "e168e6b83ff5804a2b8f030aab12c8e09bd436827e8e6cc2e12e0887f021d549"
+  },
+  "policy": "Static RGBA 32x32; keep all cloned flags; only add pickupable to Stonewalker Shoes (SID/CID 7429); reserved Iwa Gloves SID24345/CID23460 uses existing sprite, Desert Ronin doubled attack and penetration. Rename Magma Fragment 27507/CID26622 keeping sprite and properties. Enraged Monk uses existing red hat 27505/26620.",
+  "honey_pot": {
+    "purpose": "Iwa Bee common loot alongside Honeycomb",
+    "target_sid": 27783,
+    "target_cid": 26898,
+    "reference": "Stone Dust SID27718/CID26833, stackable loot, retain DAT/OTB properties",
+    "png": "sprites/Pote_de_mel_v2.png",
+    "sha256": "b2cce9cb7c0641efe8085176be6b70bf430a617df3eba3af239d1ca7a30679fe",
+    "layout": "32x32 static RGBA"
+  }
+}

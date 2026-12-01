@@ -1,0 +1,238 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "profile": {
+    "key": "tibia-860-v2-custom-extended",
+    "client_version": 860,
+    "label": "Tibia 8.60 v2 customizado com features OTFI",
+    "dat_signature": "0x4C2C7993",
+    "spr_signature": "0x4C220594",
+    "metadata_reader": 5,
+    "otb_version_hint": "8.60"
+  },
+  "category": "items",
+  "id_kind": "server",
+  "requested_ids": [
+    24345,
+    24282,
+    7429,
+    7411,
+    7426,
+    11565,
+    27507,
+    5902,
+    5881
+  ],
+  "output_dir": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items",
+  "exported_count": 9,
+  "exported": [
+    {
+      "requested_id": 24345,
+      "client_id": 23460,
+      "server_ids": [
+        24345
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        213061
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-24345_client-23460.png",
+      "size": 357,
+      "sha256": "3079238BA4DAEFAB93E232EA6A3B0E11F0E51D69D17E1615C59AE68EF129F83A"
+    },
+    {
+      "requested_id": 24282,
+      "client_id": 23397,
+      "server_ids": [
+        24282
+      ],
+      "name": "Desert Ronin Gloves",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        210870
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-24282_client-23397_desert-ronin-gloves.png",
+      "size": 344,
+      "sha256": "72C83C37C81A5C1C41B43A31C1EB35B12D31B1626A0D0D8EF721DA1ADE76C3A3"
+    },
+    {
+      "requested_id": 7429,
+      "client_id": 7429,
+      "server_ids": [
+        7429
+      ],
+      "name": "Stonewalker Shoes",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        266181
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-7429_client-7429_stonewalker-shoes.png",
+      "size": 299,
+      "sha256": "237B264B7C06CF0721B064BF2693CCFA9063B4F1D12A7AFA3CFD5D80EFFE417E"
+    },
+    {
+      "requested_id": 7411,
+      "client_id": 7411,
+      "server_ids": [
+        7411
+      ],
+      "name": "Ornamented axe",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        266179
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-7411_client-7411_ornamented-axe.png",
+      "size": 540,
+      "sha256": "74D42B1D47A5B5FF9F7AE5DCD5F3093E0FFA612074A610FE401CA96DEEDF6076"
+    },
+    {
+      "requested_id": 7426,
+      "client_id": 7426,
+      "server_ids": [
+        7426
+      ],
+      "name": "Amber staff",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        266180
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-7426_client-7426_amber-staff.png",
+      "size": 463,
+      "sha256": "10537CA4F9AD5FA07C28BA15BC0C21C151315A19095119A09ACD48E3E7BC6CEB"
+    },
+    {
+      "requested_id": 11565,
+      "client_id": 10688,
+      "server_ids": [
+        11565
+      ],
+      "name": "Lizard Tails",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        330407
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-11565_client-10688_lizard-tails.png",
+      "size": 485,
+      "sha256": "E10BEFA5AC564D646110D85BA5A5928AEC2EEF0B6E26AFFFCB3F9701A3A95DE4"
+    },
+    {
+      "requested_id": 27507,
+      "client_id": 26622,
+      "server_ids": [
+        27507
+      ],
+      "name": "ITEM 1 CHAKRA GOLEM",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        313780
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-27507_client-26622_item-1-chakra-golem.png",
+      "size": 241,
+      "sha256": "F16A6E4191C11E0AC47A48E458C9F392F739096CA289D03DF70812132152495F"
+    },
+    {
+      "requested_id": 5902,
+      "client_id": 5902,
+      "server_ids": [
+        5902
+      ],
+      "name": "Honeycomb",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        330410
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-5902_client-5902_honeycomb.png",
+      "size": 422,
+      "sha256": "156CE62CD2947C452C091C01881819EDF3225314C412E69B22BE454646218358"
+    },
+    {
+      "requested_id": 5881,
+      "client_id": 5881,
+      "server_ids": [
+        5881
+      ],
+      "name": "Lizard scale",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        5215
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-5881_client-5881_lizard-scale.png",
+      "size": 804,
+      "sha256": "3D622BE02DA32FDFDAA03AF7441DD91EF59675047FD3007DF4B9758039A18FFC"
+    }
+  ],
+  "sources": {
+    "dat": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat",
+      "sha256": "D97D11EE8D6871705B93F7D528BE69666164E2A9B465A15849F12122B92FEAA4"
+    },
+    "spr": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr",
+      "sha256": "FDAF6191BFDFBA33396CC16211255EC22D7FB028E1AE5B8415617AB4C424086A"
+    }
+  },
+  "passed": true
+}

@@ -1,0 +1,795 @@
+{
+  "monsters": [
+    {
+      "name": "Ancient Monk",
+      "level": 400,
+      "outfit": 1052,
+      "loot": [
+        {
+          "id": "11574",
+          "countmax": "9",
+          "chance": "40000"
+        },
+        {
+          "id": "27503",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "11569",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "7429",
+          "countmax": "1",
+          "chance": "500"
+        }
+      ]
+    },
+    {
+      "name": "Basilisk Boss",
+      "level": 400,
+      "outfit": 1541,
+      "loot": [
+        {
+          "id": "11574",
+          "countmax": "9",
+          "chance": "40000"
+        },
+        {
+          "id": "11565",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "11573",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Bee Boss",
+      "level": 500,
+      "outfit": 1540,
+      "loot": [
+        {
+          "id": "11574",
+          "countmax": "9",
+          "chance": "40000"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Bee Hunter",
+      "level": 500,
+      "outfit": 1544,
+      "loot": [
+        {
+          "id": "11574",
+          "countmax": "9",
+          "chance": "40000"
+        },
+        {
+          "id": "11573",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "11569",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "27503",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Bee Huntress",
+      "level": 500,
+      "outfit": 1543,
+      "loot": [
+        {
+          "id": "11574",
+          "countmax": "9",
+          "chance": "40000"
+        },
+        {
+          "id": "11573",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "11569",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "27503",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Chakra Golem",
+      "level": 450,
+      "outfit": 2144,
+      "loot": [
+        {
+          "id": "27507",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "27508",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "27509",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "27512",
+          "countmax": "1",
+          "chance": "500"
+        },
+        {
+          "id": "14487",
+          "countmax": "1",
+          "chance": "500"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Dirt Pugilist II",
+      "level": 450,
+      "outfit": 2127,
+      "loot": [
+        {
+          "id": "14496",
+          "countmax": "4",
+          "chance": "40000"
+        },
+        {
+          "id": "11574",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "11573",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "27503",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "27511",
+          "countmax": "1",
+          "chance": "500"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Dirt Pugilist",
+      "level": 450,
+      "outfit": 2131,
+      "loot": [
+        {
+          "id": "14496",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "11574",
+          "countmax": "4",
+          "chance": "40000"
+        },
+        {
+          "id": "11573",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "27503",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "27511",
+          "countmax": "1",
+          "chance": "500"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Doton Soldier",
+      "level": 450,
+      "outfit": 1550,
+      "loot": [
+        {
+          "id": "11574",
+          "countmax": "9",
+          "chance": "40000"
+        },
+        {
+          "id": "14496",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "11573",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "27503",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "27511",
+          "countmax": "1",
+          "chance": "500"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Doton Warrior",
+      "level": 450,
+      "outfit": 1546,
+      "loot": [
+        {
+          "id": "11574",
+          "countmax": "9",
+          "chance": "40000"
+        },
+        {
+          "id": "14496",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "11573",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "27503",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Earth Monk",
+      "level": 550,
+      "outfit": 2165,
+      "loot": [
+        {
+          "id": "11578",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "27504",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "14507",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "27782",
+          "countmax": "1",
+          "chance": "500"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Enraged Monk",
+      "level": 550,
+      "outfit": 1547,
+      "loot": [
+        {
+          "id": "27504",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "11573",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "14507",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "27505",
+          "countmax": "1",
+          "chance": "500"
+        },
+        {
+          "id": "11578",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Giant Lizard",
+      "level": 400,
+      "outfit": 2142,
+      "loot": [
+        {
+          "id": "11565",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "27506",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "27510",
+          "countmax": "1",
+          "chance": "500"
+        },
+        {
+          "id": "5881",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "11574",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Gorila",
+      "level": 70,
+      "outfit": 2145,
+      "loot": [
+        {
+          "id": "14468",
+          "countmax": "5",
+          "chance": "60000"
+        }
+      ]
+    },
+    {
+      "name": "Iwa Bee",
+      "level": 500,
+      "outfit": 1539,
+      "loot": [
+        {
+          "id": "5902",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "27783",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Iwa Monk",
+      "level": 400,
+      "outfit": 1050,
+      "loot": [
+        {
+          "id": "11574",
+          "countmax": "9",
+          "chance": "40000"
+        },
+        {
+          "id": "11569",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "24310",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "7429",
+          "countmax": "1",
+          "chance": "500"
+        }
+      ]
+    },
+    {
+      "name": "Iwa Samurai",
+      "level": 450,
+      "outfit": 1545,
+      "loot": [
+        {
+          "id": "11574",
+          "countmax": "9",
+          "chance": "40000"
+        },
+        {
+          "id": "11569",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "24310",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "7429",
+          "countmax": "1",
+          "chance": "500"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Iwa Shinobi II",
+      "level": 350,
+      "outfit": 1548,
+      "loot": [
+        {
+          "id": "24310",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "27503",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "11573",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "14526",
+          "countmax": "1",
+          "chance": "500"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Ancient Shinob",
+      "level": 350,
+      "outfit": 1549,
+      "loot": [
+        {
+          "id": "24310",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "27503",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "11573",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "14526",
+          "countmax": "1",
+          "chance": "500"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Iwa Shinobi",
+      "level": 400,
+      "outfit": 1044,
+      "loot": [
+        {
+          "id": "24310",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "27503",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "11573",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "14526",
+          "countmax": "1",
+          "chance": "500"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Lava Golem",
+      "level": 450,
+      "outfit": 1049,
+      "loot": [
+        {
+          "id": "11574",
+          "countmax": "9",
+          "chance": "40000"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "14487",
+          "countmax": "1",
+          "chance": "500"
+        }
+      ]
+    },
+    {
+      "name": "Magma Golem",
+      "level": 450,
+      "outfit": 1032,
+      "loot": [
+        {
+          "id": "27507",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "27508",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "27509",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "27512",
+          "countmax": "1",
+          "chance": "500"
+        },
+        {
+          "id": "14487",
+          "countmax": "1",
+          "chance": "500"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Mine Stalker",
+      "level": 400,
+      "outfit": 1051,
+      "loot": [
+        {
+          "id": "11581",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "7429",
+          "countmax": "1",
+          "chance": "500"
+        },
+        {
+          "id": "7453",
+          "countmax": "1",
+          "chance": "500"
+        },
+        {
+          "id": "14498",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Miner Boss",
+      "level": 400,
+      "outfit": 1542,
+      "loot": [
+        {
+          "id": "11574",
+          "countmax": "9",
+          "chance": "40000"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Obsidian Golem",
+      "level": 400,
+      "outfit": 1039,
+      "loot": [
+        {
+          "id": "11574",
+          "countmax": "9",
+          "chance": "40000"
+        },
+        {
+          "id": "11573",
+          "countmax": "1",
+          "chance": "2000"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Sai Fighter",
+      "level": 400,
+      "outfit": 2034,
+      "loot": [
+        {
+          "id": "11574",
+          "countmax": "9",
+          "chance": "40000"
+        },
+        {
+          "id": "11569",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "24310",
+          "countmax": "1",
+          "chance": "40000"
+        },
+        {
+          "id": "7429",
+          "countmax": "1",
+          "chance": "500"
+        },
+        {
+          "id": "27718",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    },
+    {
+      "name": "Stone Fighter",
+      "level": 400,
+      "outfit": 1048,
+      "loot": [
+        {
+          "id": "11574",
+          "countmax": "9",
+          "chance": "40000"
+        },
+        {
+          "id": "27781",
+          "countmax": "1",
+          "chance": "40000"
+        }
+      ]
+    }
+  ],
+  "drops": 31,
+  "stone_dust_carriers": 23
+}

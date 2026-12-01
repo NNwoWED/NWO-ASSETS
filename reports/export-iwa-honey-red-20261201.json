@@ -1,0 +1,77 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "profile": {
+    "key": "tibia-860-v2-custom-extended",
+    "client_version": 860,
+    "label": "Tibia 8.60 v2 customizado com features OTFI",
+    "dat_signature": "0x4C2C7993",
+    "spr_signature": "0x4C220594",
+    "metadata_reader": 5,
+    "otb_version_hint": "8.60"
+  },
+  "category": "items",
+  "id_kind": "server",
+  "requested_ids": [
+    9676,
+    27505
+  ],
+  "output_dir": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items",
+  "exported_count": 2,
+  "exported": [
+    {
+      "requested_id": 9676,
+      "client_id": 8760,
+      "server_ids": [
+        9676
+      ],
+      "name": "Sample of sand wasp honey",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        5240
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-9676_client-8760_sample-of-sand-wasp-honey.png",
+      "size": 332,
+      "sha256": "3E8F0073E76222218ADD37DAB337AB5D6A8C40A2DACE00994D8C1F132005C63C"
+    },
+    {
+      "requested_id": 27505,
+      "client_id": 26620,
+      "server_ids": [
+        27505
+      ],
+      "name": "CHAPEU MONK VARIAÇÃO VERMELHA",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        313778
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-27505_client-26620_chapeu-monk-variacao-vermelha.png",
+      "size": 524,
+      "sha256": "67D0DF353A40B4BFF9E4C3D5A30BBD1AEBA2A05965E90B853F8775BBB838EA8E"
+    }
+  ],
+  "sources": {
+    "dat": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat",
+      "sha256": "D97D11EE8D6871705B93F7D528BE69666164E2A9B465A15849F12122B92FEAA4"
+    },
+    "spr": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr",
+      "sha256": "FDAF6191BFDFBA33396CC16211255EC22D7FB028E1AE5B8415617AB4C424086A"
+    }
+  },
+  "passed": true
+}

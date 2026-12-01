@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "date": "2026-12-01",
+  "cards": [
+    "O83g4orL",
+    "G01s6ZAF",
+    "mdLcTazJ",
+    "WSySkaOD"
+  ],
+  "loot_catalog": "export/iwa-drops-20261201/catalogo-iwagakure-drops.html",
+  "drop_ids": 31,
+  "mobs": 27,
+  "stair_occurrences": 17,
+  "shinobi_spawns": 99,
+  "bestiary_tests": 28,
+  "forge_regression_tests": 4,
+  "canonical_validation": "validation-iwa-stairs-retest-20261201.json",
+  "sync_report": "sync-iwa-stairs-retest-20261201.json",
+  "destinations": 37,
+  "pixel_verification": true,
+  "archive_path": "importados/iwa-retest-20261201",
+  "prices": "10 existing NPC buyback rates; NPC has no player purchase prices for these Iwa drops"
+}

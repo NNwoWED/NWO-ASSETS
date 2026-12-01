@@ -434,3 +434,8 @@ Substituída somente a aparência do SID 26971/CID 26086 pela referência SID 27
 Retiradas dez portas compartilhadas na área x2712-2766/y856-896/z8, substituídas durante a missão por portas privadas SID 1209/CID 1628. As nove posições do card e a porta adicional 2754,886,8 do caminho obrigatório conservam pisos, flags e todos os demais bytes. O mapa oficial recebido durante a tarefa foi preservado como nova origem (f4729e973198b4e4e96a923c0515a82d0763f0d8fb67ed8375291c0a2ca95c4f). Resultado 67cf99277e280070d733808caeb6035f795405640059218c83e00a91047a93b5; versões testadas 20261120-053618-111089 e 20261120-054740-503688.
 
 Fluxo dirigido ampliado com `item_removals`: remoções exatas de nós simples, com auditoria que rejeita alterações de flags, atributos ou outros objetos. Sincronização aceita `expected_server_map_hash` para impedir sobrescrita de uma atualização externa durante a preparação. Vinte e um testes da ferramenta aprovados, incluindo proteção de tiles e sincronização; validações profundas aprovadas e 37 destinos/3 RARs conferidos. O ZIP do servidor foi recriado/testado pelo arquivador do NWO-ASSETS. DAT, SPR, OTB e XML de itens permanecem preservados nesta alteração de mapa.
+
+## 01/12/2026 — Loot e escadas de Iwagakure
+
+- Importados Fighter Tails (27781), Wanderer's Hat (27782) e Honey Pot (27783) com as propriedades das referências e os PNGs conferidos. A cauda original dos lagartos foi restaurada e a Stonewalker Shoes pode ser coletada. O degrau 25327 usa floorchange northex nas 17 posições do mapa oficial.
+- A validação profunda e a sincronização dos 37 destinos estão documentadas em reports/completion-iwa-retest-20261201.json e reports/sync-iwa-stairs-retest-20261201.json. As fontes usadas estão em importados/iwa-retest-20261201.

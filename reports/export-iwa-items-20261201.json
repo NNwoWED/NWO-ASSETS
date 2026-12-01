@@ -1,0 +1,792 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "profile": {
+    "key": "tibia-860-v2-custom-extended",
+    "client_version": 860,
+    "label": "Tibia 8.60 v2 customizado com features OTFI",
+    "dat_signature": "0x4C2C7993",
+    "spr_signature": "0x4C220594",
+    "metadata_reader": 5,
+    "otb_version_hint": "8.60"
+  },
+  "category": "items",
+  "id_kind": "server",
+  "requested_ids": [
+    5881,
+    5902,
+    7429,
+    7453,
+    11565,
+    11569,
+    11573,
+    11574,
+    11578,
+    11581,
+    14468,
+    14487,
+    14496,
+    14498,
+    14507,
+    14526,
+    24310,
+    27503,
+    27504,
+    27505,
+    27506,
+    27507,
+    27508,
+    27509,
+    27510,
+    27511,
+    27512,
+    27718,
+    27781,
+    27782,
+    27783
+  ],
+  "output_dir": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items",
+  "exported_count": 31,
+  "exported": [
+    {
+      "requested_id": 5881,
+      "client_id": 5881,
+      "server_ids": [
+        5881
+      ],
+      "name": "Lizard scale",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        5215
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-5881_client-5881_lizard-scale.png",
+      "size": 804,
+      "sha256": "3D622BE02DA32FDFDAA03AF7441DD91EF59675047FD3007DF4B9758039A18FFC"
+    },
+    {
+      "requested_id": 5902,
+      "client_id": 5902,
+      "server_ids": [
+        5902
+      ],
+      "name": "Honeycomb",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        330410
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-5902_client-5902_honeycomb.png",
+      "size": 422,
+      "sha256": "156CE62CD2947C452C091C01881819EDF3225314C412E69B22BE454646218358"
+    },
+    {
+      "requested_id": 7429,
+      "client_id": 7429,
+      "server_ids": [
+        7429
+      ],
+      "name": "Stonewalker Shoes",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        266181
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-7429_client-7429_stonewalker-shoes.png",
+      "size": 299,
+      "sha256": "237B264B7C06CF0721B064BF2693CCFA9063B4F1D12A7AFA3CFD5D80EFFE417E"
+    },
+    {
+      "requested_id": 7453,
+      "client_id": 7453,
+      "server_ids": [
+        7453
+      ],
+      "name": "Prospector Pants",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        330408
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-7453_client-7453_prospector-pants.png",
+      "size": 568,
+      "sha256": "6E9B3A77F592A643401924BFB0AC9E95D2967977B8D485A73E14227B51439BB1"
+    },
+    {
+      "requested_id": 11565,
+      "client_id": 10688,
+      "server_ids": [
+        11565
+      ],
+      "name": "Lizard Tails",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        337142
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-11565_client-10688_lizard-tails.png",
+      "size": 327,
+      "sha256": "33333AC6558EA3BCADD9E6C6E1E022BC750F568BA00AA98C4E0B3B85B3C366D7"
+    },
+    {
+      "requested_id": 11569,
+      "client_id": 10692,
+      "server_ids": [
+        11569
+      ],
+      "name": "Blue cloth",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        210909
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-11569_client-10692_blue-cloth.png",
+      "size": 395,
+      "sha256": "106DD75A7BCE7436D816BD9F23A88BDA4AF2EF9BBEFA53F053AC91CE8415350E"
+    },
+    {
+      "requested_id": 11573,
+      "client_id": 10696,
+      "server_ids": [
+        11573
+      ],
+      "name": "Red cloth",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        210913
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-11573_client-10696_red-cloth.png",
+      "size": 398,
+      "sha256": "C9E8616D1C14EA0819CD5F6EF913F28518897E54040343B9A41FF5593669FB74"
+    },
+    {
+      "requested_id": 11574,
+      "client_id": 10697,
+      "server_ids": [
+        11574
+      ],
+      "name": "Bone",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        210914
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-11574_client-10697_bone.png",
+      "size": 289,
+      "sha256": "3300516D3F3CC2075606C6923CB191466D8201C94C690B7FF57D35C1973F9DAC"
+    },
+    {
+      "requested_id": 11578,
+      "client_id": 10701,
+      "server_ids": [
+        11578
+      ],
+      "name": "Yellow cloth",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        210947
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-11578_client-10701_yellow-cloth.png",
+      "size": 398,
+      "sha256": "9EA424404A46CAC5BF7C7C1681065819F5187BD2543515820B26AE89ECCC67EA"
+    },
+    {
+      "requested_id": 11581,
+      "client_id": 10704,
+      "server_ids": [
+        11581
+      ],
+      "name": "strips of cloth",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        210954
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-11581_client-10704_strips-of-cloth.png",
+      "size": 424,
+      "sha256": "EA6334B99D69C445E35D3894871E780BD6FC18AA9E16C10FD34A1B73B4C3E0A8"
+    },
+    {
+      "requested_id": 14468,
+      "client_id": 13591,
+      "server_ids": [
+        14468
+      ],
+      "name": "Black Raw leather",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        207603
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-14468_client-13591_black-raw-leather.png",
+      "size": 444,
+      "sha256": "2A06D59554155230919FD633E4F8678C5F369D0A030E3A28C068541B1453EA18"
+    },
+    {
+      "requested_id": 14487,
+      "client_id": 13610,
+      "server_ids": [
+        14487
+      ],
+      "name": "Earth core",
+      "group_index": 0,
+      "width": 128,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 4,
+      "pattern_y": 2,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        210800,
+        210801,
+        210802,
+        210803,
+        210804,
+        210805,
+        210806,
+        210806
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-14487_client-13610_earth-core.png",
+      "size": 1464,
+      "sha256": "BB73915BEFFBC4C4248D3C3DEB11926AFFA0AC79694131B6D05E26C54497DF7D"
+    },
+    {
+      "requested_id": 14496,
+      "client_id": 13619,
+      "server_ids": [
+        14496
+      ],
+      "name": "Fossilized plate",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        210817
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-14496_client-13619_fossilized-plate.png",
+      "size": 411,
+      "sha256": "4A6DD64A7BD3924179D1C8234A4AC920D8B632290A140A3312251DF39B750A11"
+    },
+    {
+      "requested_id": 14498,
+      "client_id": 13621,
+      "server_ids": [
+        14498
+      ],
+      "name": "Fragment of lightning",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        210815
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-14498_client-13621_fragment-of-lightning.png",
+      "size": 291,
+      "sha256": "E23E8A53C1E4CC011E3A07916277B006B8D372F670E2AB903E23986D51107F34"
+    },
+    {
+      "requested_id": 14507,
+      "client_id": 13630,
+      "server_ids": [
+        14507
+      ],
+      "name": "Fragment of a storm",
+      "group_index": 0,
+      "width": 32,
+      "height": 1344,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 42,
+      "sprite_ids": [
+        210843,
+        210843,
+        210844,
+        210844,
+        210844,
+        210843,
+        210843,
+        210843,
+        210844,
+        210844,
+        210844,
+        210843,
+        210843,
+        210845,
+        210846,
+        210847,
+        210848,
+        210849,
+        210850,
+        210851,
+        210852,
+        210853,
+        210854,
+        210855,
+        210856,
+        210856,
+        210857,
+        210854,
+        210854,
+        210858,
+        210856,
+        210856,
+        210857,
+        210854,
+        210854,
+        210859,
+        210856,
+        210860,
+        210861,
+        210847,
+        210862,
+        210863
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-14507_client-13630_fragment-of-a-storm.png",
+      "size": 3011,
+      "sha256": "3CA15189C3E6BFAE19E4DEEBBB03F42F83B0EB55A3E01C11D5457EA899D5E8C4"
+    },
+    {
+      "requested_id": 14526,
+      "client_id": 13649,
+      "server_ids": [
+        14526
+      ],
+      "name": "Iwa Vest",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        213091
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-14526_client-13649_iwa-vest.png",
+      "size": 495,
+      "sha256": "B9B43F2CFC5CACC36E16E0CE27A31311DF7E5707864DC0885769940C67E19C44"
+    },
+    {
+      "requested_id": 24310,
+      "client_id": 23425,
+      "server_ids": [
+        24310
+      ],
+      "name": "Granite Shuriken",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        213030
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-24310_client-23425_granite-shuriken.png",
+      "size": 489,
+      "sha256": "AE3D44C381E572BB50C3B192046512008588B6C0CA760F23ED7D943D133CC993"
+    },
+    {
+      "requested_id": 27503,
+      "client_id": 26618,
+      "server_ids": [
+        27503
+      ],
+      "name": "Iwa Headband",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        313776
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-27503_client-26618_iwa-headband.png",
+      "size": 392,
+      "sha256": "6471120876D717003B397312E724B96BA6471491C78100BCCDA2E0A4408658F4"
+    },
+    {
+      "requested_id": 27504,
+      "client_id": 26619,
+      "server_ids": [
+        27504
+      ],
+      "name": "Earthbound Staff",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        313777
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-27504_client-26619_earthbound-staff.png",
+      "size": 278,
+      "sha256": "B29A4741A5D8E4E12D3063F6A4073C83EDCE3B6D20EE7A1D696CFC16E6DC9AEE"
+    },
+    {
+      "requested_id": 27505,
+      "client_id": 26620,
+      "server_ids": [
+        27505
+      ],
+      "name": "Red Wanderer's Hat",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        313778
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-27505_client-26620_red-wanderer-s-hat.png",
+      "size": 524,
+      "sha256": "67D0DF353A40B4BFF9E4C3D5A30BBD1AEBA2A05965E90B853F8775BBB838EA8E"
+    },
+    {
+      "requested_id": 27506,
+      "client_id": 26621,
+      "server_ids": [
+        27506
+      ],
+      "name": "Lizard Claw",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        313779
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-27506_client-26621_lizard-claw.png",
+      "size": 443,
+      "sha256": "9B421651509FF88BC80E3F04E4F8ACF72822D004978635C523302EA1F6B3338F"
+    },
+    {
+      "requested_id": 27507,
+      "client_id": 26622,
+      "server_ids": [
+        27507
+      ],
+      "name": "Magma Fragment",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        313780
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-27507_client-26622_magma-fragment.png",
+      "size": 241,
+      "sha256": "F16A6E4191C11E0AC47A48E458C9F392F739096CA289D03DF70812132152495F"
+    },
+    {
+      "requested_id": 27508,
+      "client_id": 26623,
+      "server_ids": [
+        27508
+      ],
+      "name": "Crimson Shard",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        313781
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-27508_client-26623_crimson-shard.png",
+      "size": 436,
+      "sha256": "7EDCA03717301C03A3A551487C96FB098CCE111FD2FBF0F51E131FB5F474F27B"
+    },
+    {
+      "requested_id": 27509,
+      "client_id": 26624,
+      "server_ids": [
+        27509
+      ],
+      "name": "Volcanic Core",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        313782
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-27509_client-26624_volcanic-core.png",
+      "size": 432,
+      "sha256": "8455BC86D0742A5F9F186C5EFE68D7890FC9A94EDAD7B3D625242A43E20EFD76"
+    },
+    {
+      "requested_id": 27510,
+      "client_id": 26625,
+      "server_ids": [
+        27510
+      ],
+      "name": "Lizard Essence",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        330427
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-27510_client-26625_lizard-essence.png",
+      "size": 544,
+      "sha256": "E0A0FAB7FCF050CD5DD6F06925D7AE12C9F0ABB67D830240DA2627B56F8589CE"
+    },
+    {
+      "requested_id": 27511,
+      "client_id": 26626,
+      "server_ids": [
+        27511
+      ],
+      "name": "Dread Mask",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        313784
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-27511_client-26626_dread-mask.png",
+      "size": 455,
+      "sha256": "0858F62742984AF6D98B8CC0C1343971B0E95DAD63F5F6BAB65D00ECCAFBC6DD"
+    },
+    {
+      "requested_id": 27512,
+      "client_id": 26627,
+      "server_ids": [
+        27512
+      ],
+      "name": "Obsidian Carapace",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        313785
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-27512_client-26627_obsidian-carapace.png",
+      "size": 511,
+      "sha256": "7EC8C798DB2D191283793022FA556C0899D7036C22DC8C7E40937275C891CBB7"
+    },
+    {
+      "requested_id": 27718,
+      "client_id": 26833,
+      "server_ids": [
+        27718
+      ],
+      "name": "Stone Dust",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        330426
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-27718_client-26833_stone-dust.png",
+      "size": 1648,
+      "sha256": "F1EF214881EDAD0C4AF58BBA46EC542F27383BFDD3B26797BF5D04B261EFC387"
+    },
+    {
+      "requested_id": 27781,
+      "client_id": 26896,
+      "server_ids": [
+        27781
+      ],
+      "name": "Fighter Tails",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        337139
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-27781_client-26896_fighter-tails.png",
+      "size": 485,
+      "sha256": "E10BEFA5AC564D646110D85BA5A5928AEC2EEF0B6E26AFFFCB3F9701A3A95DE4"
+    },
+    {
+      "requested_id": 27782,
+      "client_id": 26897,
+      "server_ids": [
+        27782
+      ],
+      "name": "Wanderer's Hat",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        337140
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-27782_client-26897_wanderer-s-hat.png",
+      "size": 540,
+      "sha256": "74D42B1D47A5B5FF9F7AE5DCD5F3093E0FFA612074A610FE401CA96DEEDF6076"
+    },
+    {
+      "requested_id": 27783,
+      "client_id": 26898,
+      "server_ids": [
+        27783
+      ],
+      "name": "Honey Pot",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        337141
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\iwa-drops-20261201\\items\\server-27783_client-26898_honey-pot.png",
+      "size": 405,
+      "sha256": "5B0B190CB1D1F901E2489C49103BB8726B89919BC3F47C8204B0C6BF6713C796"
+    }
+  ],
+  "sources": {
+    "dat": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat",
+      "sha256": "246ACB8DAB0DFE951A0E021C3C0B8BDF5E9B539678FD1824875FF80E880D07B5"
+    },
+    "spr": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr",
+      "sha256": "FE1A1032A2A9072D07CD50C20A54479B64CB63E0A82FF006B47E3D1FF37DD5E1"
+    }
+  },
+  "passed": true
+}
