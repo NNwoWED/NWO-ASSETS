@@ -445,3 +445,9 @@ Fluxo dirigido ampliado com `item_removals`: remoções exatas de nós simples, 
 Cadastrada a Asa de Abelha no SID 11469 (CID 10585) para o drop da Iwa Bee e a entrega ao Pesquisador Naoto. Foi mantida a aparência estática 32 × 32 de `ASA_ABELHA.png` e foram preservados DAT, SPR, OTB e mapa.
 
 Validação profunda em `reports/validation-naoto-bee-wing-20261202.json` e sincronização em `reports/sync-runtime-naoto-bee-wing-20261202.json`.
+
+## 02/12/2026 — Restauração dos spawns de Iwagakure
+
+Repostos 535 monstros do mapa oficial de antes do commit `53e971cf`. As 21 entradas restantes de Dirt Samurai passaram a usar Dirt Pugilist II. Foram retirados os 84 Chakra Golems do lote de 29/11, preservando os 720 anteriores. Dos 29 pontos deslocados, 19 ficaram em um SQM adjacente e dez entre 2 e 10 SQMs no mesmo andar.
+
+O XML de spawn passou de 12.648 para 13.099 monstros. O OTBM oficial e o ZIP permaneceram com os mesmos hashes. A auditoria de posições está em `reports/spawn-restoration-iwagakure-20261202.json` e a validação final em `reports/validation-spawn-restoration-iwagakure-20261202.json`.
