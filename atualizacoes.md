@@ -439,3 +439,9 @@ Fluxo dirigido ampliado com `item_removals`: remoções exatas de nós simples, 
 
 - Importados Fighter Tails (27781), Wanderer's Hat (27782) e Honey Pot (27783) com as propriedades das referências e os PNGs conferidos. A cauda original dos lagartos foi restaurada e a Stonewalker Shoes pode ser coletada. O degrau 25327 usa floorchange northex nas 17 posições do mapa oficial.
 - A validação profunda e a sincronização dos 37 destinos estão documentadas em reports/completion-iwa-retest-20261201.json e reports/sync-iwa-stairs-retest-20261201.json. As fontes usadas estão em importados/iwa-retest-20261201.
+
+## 02/12/2026 — Asa de Abelha para O Aroma do Enxame
+
+Cadastrada a Asa de Abelha no SID 11469 (CID 10585) para o drop da Iwa Bee e a entrega ao Pesquisador Naoto. Foi mantida a aparência estática 32 × 32 de `ASA_ABELHA.png` e foram preservados DAT, SPR, OTB e mapa.
+
+Validação profunda em `reports/validation-naoto-bee-wing-20261202.json` e sincronização em `reports/sync-runtime-naoto-bee-wing-20261202.json`.
