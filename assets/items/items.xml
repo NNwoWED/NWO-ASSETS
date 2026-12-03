@@ -13968,7 +13968,9 @@
 		<attribute key="description" value="Tecido negro usado na fabricação de roupas e equipamentos." />
 		<attribute key="market" value="1" />
 	</item>
-	<item id="11573" article="a" name="Red cloth" plural="Red cloths"/>
+	<item id="11573" article="um" name="Pano de Uruchi">
+		<attribute key="description" value="Um pano usado por Uruchi durante suas coletas de ervas. Akamaru talvez consiga reconhecer seu cheiro." />
+	</item>
 	<item id="11574" article="a" name="Bone" plural="Bones">
 		<attribute key="market" value="1" />
 	</item>
@@ -20298,16 +20300,16 @@
 		<attribute key="description" value="Tecido negro usado na fabricação de roupas e equipamentos." />
 		<attribute key="market" value="1" />
 	</item>
-	<item id="26943" article="a" name="Isha Talisman" plural="Black cloths">
-		<attribute key="description" value="Tecido negro usado na fabricação de roupas e equipamentos." />
+	<item id="26943" article="a" name="Isha Talisman" plural="Isha Talismans">
+		<attribute key="description" value="Talismã usado na fabricação do pergaminho de teleporte para Konohagakure." />
 		<attribute key="market" value="1" />
 	</item>
-	<item id="26944" article="a" name="Nin Talisman" plural="Black cloths">
-		<attribute key="description" value="Tecido negro usado na fabricação de roupas e equipamentos." />
+	<item id="26944" article="a" name="Nin Talisman" plural="Nin Talismans">
+		<attribute key="description" value="Talismã usado na fabricação do pergaminho de teleporte para Sunagakure." />
 		<attribute key="market" value="1" />
 	</item>
-	<item id="26945" article="a" name="Goju Talisman" plural="Black cloths">
-		<attribute key="description" value="Tecido negro usado na fabricação de roupas e equipamentos." />
+	<item id="26945" article="a" name="Goju Talisman" plural="Goju Talismans">
+		<attribute key="description" value="Talismã usado na fabricação do pergaminho de teleporte para Iwagakure." />
 		<attribute key="market" value="1" />
 	</item>
 	<item id="26946" name="Blood Nami no Kuni" />
@@ -21357,11 +21359,48 @@
 	<item id="27783" article="a" name="Honey Pot" plural="Honey Pots">
 		<attribute key="market" value="1" />
 	</item>
-	<item id="25327" name="Stairs">
-		<attribute key="floorchange" value="northex" />
+	<item id="25326" name="Stairs">
+		<attribute key="floorchange" value="north" />
 	</item>
+	<item id="25327" name="Stairs" />
+	<item id="25328" name="Stairs">
+		<attribute key="floorchange" value="south" />
+	</item>
+	<item id="25329" name="Stairs" />
+	<item id="25330" name="Stairs">
+		<attribute key="floorchange" value="west" />
+	</item>
+	<item id="25331" name="Stairs" />
+	<item id="25332" name="Stairs">
+		<attribute key="floorchange" value="east" />
+	</item>
+	<item id="25333" name="Stairs" />
 	<item id="27784" article="a" name="Dungeon Stamina Potion">
 		<attribute key="weight" value="100" />
 		<attribute key="description" value="Armazena 20 de energia de dungeon por 7 dias. Use na Store Inbox para recuperar os 20 pontos." />
+	</item>
+	<item id="27785" article="um" name="Lenço Ensanguentado">
+		<attribute key="description" value="Um lenço manchado de sangue." />
+	</item>
+	<item id="27786" article="um" name="Pergaminho de Ar">
+		<attribute key="description" value="Um pergaminho que libera uma rajada de ar ao ser utilizado." />
+		<attribute key="weight" value="120" />
+	</item>
+	<item id="27787" article="um" name="Pergaminho de Fogo">
+		<attribute key="description" value="Um pergaminho que libera uma rajada de fogo ao ser utilizado." />
+		<attribute key="weight" value="120" />
+	</item>
+	<item id="27788" article="um" name="Pergaminho de Terra">
+		<attribute key="description" value="Um pergaminho que manipula a terra ao ser utilizado." />
+		<attribute key="weight" value="120" />
+	</item>
+	<item id="27789" article="uma" name="Placa dos Mercenários" />
+	<item id="27790" article="uma" name="Placa dos Mercenários II" />
+	<item id="27791" article="um" name="Selo na Parede">
+		<attribute key="description" value="Um selo fixado na parede." />
+		<attribute key="weight" value="30" />
+	</item>
+	<item id="27792" article="uma" name="Fenda Magmática Resfriada">
+		<attribute key="description" value="Uma fenda magmática temporariamente apagada pela água." />
 	</item>
 </items>

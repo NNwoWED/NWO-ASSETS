@@ -1,0 +1,356 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\manifest-clone-items-20261203.csv",
+  "item_count": 8,
+  "target_server_id_range": [
+    27785,
+    27792
+  ],
+  "target_client_id_range": [
+    26900,
+    26907
+  ],
+  "new_sprite_count": 25,
+  "sprite_id_range": [
+    337146,
+    337170
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 11573,
+      "source_client_id": 10696,
+      "target_server_id": 27785,
+      "target_client_id": 26900,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Lenço_ensanguentado.png",
+      "source_sha256": "48E6A834B4F06DC6C94C0AEB7EE3F3EAC8D23A256568DCF4BC5775BF43B62470",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        337146,
+        337146
+      ],
+      "sprite_hash": "38B8D0445FAFE02F27AFECCF590F117B"
+    },
+    {
+      "sequence": 2,
+      "source_server_id": 27779,
+      "source_client_id": 26894,
+      "target_server_id": 27786,
+      "target_client_id": 26901,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\pergaminho_Ar.png",
+      "source_sha256": "C2F5C8747B81C0B695D5E9E79B28F20EDFE716044E076DA414D66CD90B218BAF",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        337147,
+        337147
+      ],
+      "sprite_hash": "9FA5A8975AEB3BB500E7498989857D37"
+    },
+    {
+      "sequence": 3,
+      "source_server_id": 27779,
+      "source_client_id": 26894,
+      "target_server_id": 27787,
+      "target_client_id": 26902,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\pergaminho_Fogo.png",
+      "source_sha256": "40FA9044A650806E12C8B4D11C7E1E15965FAE6ADB724B2217873793AA2EA892",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        337148,
+        337148
+      ],
+      "sprite_hash": "CC571862F924EA4DC4924C05372D76E4"
+    },
+    {
+      "sequence": 4,
+      "source_server_id": 27779,
+      "source_client_id": 26894,
+      "target_server_id": 27788,
+      "target_client_id": 26903,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\pergaminho_terra.png",
+      "source_sha256": "80F765D03DA1C839272FA32A0083C279CCD6CEE98921D74A00624ECEA8BD6A24",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        337149,
+        337149
+      ],
+      "sprite_hash": "1104E28282B84F0311AB4FBC3F0BA1E4"
+    },
+    {
+      "sequence": 5,
+      "source_server_id": 25871,
+      "source_client_id": 24986,
+      "target_server_id": 27789,
+      "target_client_id": 26904,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\placa_mercenarios-Sheet.png",
+      "source_sha256": "E4BD614CA84F0B084D41D677FDFB650C563ED6667F0D8BE8B001737AF19361D9",
+      "image_size": [
+        96,
+        96
+      ],
+      "frame_size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 5,
+      "sprite_id_range": [
+        337150,
+        337154
+      ],
+      "sprite_hash": "FAEBBBCED40B13E62AB30AB02FCCA6D1"
+    },
+    {
+      "sequence": 6,
+      "source_server_id": 25871,
+      "source_client_id": 24986,
+      "target_server_id": 27790,
+      "target_client_id": 26905,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\placa_mercenarios-Sheet_2.png",
+      "source_sha256": "02D8F1902C255AD94E1088DB0BC4F9B54FB0466986D6D263380F760B6BF0F07B",
+      "image_size": [
+        96,
+        96
+      ],
+      "frame_size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 5,
+      "sprite_id_range": [
+        337155,
+        337159
+      ],
+      "sprite_hash": "65FB0255488BE646D18085949B19AA75"
+    },
+    {
+      "sequence": 7,
+      "source_server_id": 26973,
+      "source_client_id": 26088,
+      "target_server_id": 27791,
+      "target_client_id": 26906,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\selo_na_parede.png",
+      "source_sha256": "56F9DC9C4FE1A46DD4BEF5D9DF2EF747AB03D018E73BB5257163F15D65183E87",
+      "image_size": [
+        64,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 2,
+      "sprite_id_range": [
+        337160,
+        337161
+      ],
+      "sprite_hash": "115A94CBA9EA3A1056334F9A776DAC7D"
+    },
+    {
+      "sequence": 8,
+      "source_server_id": 25871,
+      "source_client_id": 24986,
+      "target_server_id": 27792,
+      "target_client_id": 26907,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\sem_o_bafo_de_fogo1.png",
+      "source_sha256": "BC414C2F43E7212282D53EEB0E81F8B501689734109A9EDA7D7C1E283430A95B",
+      "image_size": [
+        96,
+        96
+      ],
+      "frame_size": [
+        96,
+        96
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 9,
+      "sprite_id_range": [
+        337162,
+        337170
+      ],
+      "sprite_hash": "698D671FACA6ABF2C232BB2121BB4B00"
+    }
+  ],
+  "xml": {
+    "source_definitions": 3,
+    "target_definitions_written": 5,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      27785,
+      27786,
+      27787,
+      27788,
+      27791
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 8765143,
+    "item_nodes_scanned": 2412326
+  },
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261203-041039-001611",
+    "created_at": "2026-12-03T04:10:51.468760-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261203-041039-001611",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 4918131,
+        "sha256": "622A133E8E14661A47662D19F53F9A134F151D584CE8CBE3B3A3F0DF1284540E"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 561520745,
+        "sha256": "90CDDDD3E4921E89A4DCDDC8B7F4A5F0681D21778F87FB761B79AC9BD102FCB3"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1105268,
+        "sha256": "B0073B1E3E3DB6C4D7AAA8E81F8686D3EE622CA1BEE9E53F11C8B269DB297696"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 90021974,
+        "sha256": "450CCEF02928CC6824708D953D055D47770FFC6A1A9FE8D1CD78443D657E4B34"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261203-041039-001611\\860.rar",
+        "size": 95598064,
+        "sha256": "749103325D9A54E96867AF8CA8BF2AD9EB037BD8537A4C5C354AD2A2D79E1175"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261203-041039-001611\\items.rar",
+        "size": 530957,
+        "sha256": "64CBCDDCCE328DB3E1C19BA272EB0DA10BEEB43E1D111865FC52DEC1CA06FB76"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261203-041039-001611\\world.zip",
+        "size": 21685531,
+        "sha256": "7AB41699734E19E57DABED330EAE9676A23322D3CE8E8B7542D9087102EAF72F"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "transaction_committed": true,
+  "old_dat_records_preserved": true,
+  "old_otb_nodes_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "final_validation_passed": true,
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}

@@ -1,5 +1,10 @@
 # Atualizacoes
 
+## 01/12/2026 - Descricao da Vitality Pill
+
+- A descricao do SID 11479 / CID 10595 informa +15 de Medicine em combate por 60 segundos e a reducao da penalidade de cura por sangramento de 50% para 40%.
+- A alteracao de XML foi validada e sincronizada. Versao 20261201-100425-653074, relatorios validation-vitality-description-20261201.json e sync-runtime-vitality-description-20261201.json.
+
 ## 17/11/2026 - Triangulos Hive de mel
 
 - Criados oito itens novos nos SIDs 27586-27593 / CIDs 26701-26708, pareados individualmente com os Server IDs 19908-19911 e 20303-20306.
@@ -452,7 +457,27 @@ Repostos 535 monstros do mapa oficial de antes do commit `53e971cf`. As 21 entra
 
 O XML de spawn passou de 12.648 para 13.099 monstros. O OTBM oficial e o ZIP permaneceram com os mesmos hashes. A auditoria de posições está em `reports/spawn-restoration-iwagakure-20261202.json` e a validação final em `reports/validation-spawn-restoration-iwagakure-20261202.json`.
 
+## 02/12/2026 — Subida das escadas de Iwagakure
+
+Os Server IDs 25326, 25328, 25330 e 25332 passam a subir para norte, sul, oeste e leste, respectivamente, conforme as rampas 23033 a 23040. Os Server IDs 25327, 25329, 25331 e 25333 ficam apenas com a elevação 8 já cadastrada. A cópia operacional foi alinhada pelo NWO-ASSETS ao mapa oficial do servidor.
+
+Validação profunda e sincronização em `reports/sync-runtime-escadas-25326-25333.json`.
+
+## 02/12/2026 — Fendas de Renji e talismãs dos Fang
+
+- O mapa oficial passou a usar as fendas acesas 27761–27764 em (550, 621, 8), (607, 560, 8), (650, 466, 8) e (729, 444, 8). O servidor apresenta as aparências resfriadas 27757–27760 individualmente conforme o avanço de cada personagem.
+- O XML dos talismãs Isha (26943), Nin (26944) e Goju (26945) identifica Konoha, Suna e Iwa respectivamente.
+- Versão anterior ao ajuste em `versions/20261202-212034-848979`. A auditoria do mapa está em `reports/renji-fissures-20261202.json`. A validação e a sincronização estão em `reports/validation-final-renji-fang-20261202.json` e `reports/sync-runtime-renji-fang-20261202.json`.
+
 ## 02/12/2026 — Dungeon Stamina Potion do conversor de Upgrade
 
 - Item pessoal de armazenamento de energia, SID 27784, CID 26899. O PNG de 32 × 32 usa a arte original de `dg-stamina-potion.png`, antes importada para 14625/13746. A nova unidade usa as propriedades DAT/OTB do frasco não empilhável 7636/285.
 - Manifesto e PNG em `importados/dungeon-stamina-potion-20261202/`. Versão anterior em `versions/20261202-221318-847583/`. A importação, a validação profunda e a sincronização foram aprovadas em `reports/import-dungeon-stamina-potion-20261202.json`, `reports/validation-dungeon-stamina-potion-20261202.json` e `reports/sync-runtime-dungeon-stamina-potion-20261202.json`.
+
+## 03/12/2026 — Itens de missão e outfits de NPCs
+
+- Substituídas somente as aparências do Pano de Uruchi (SID 11573, CID 10696) e do Pergaminho de Água (SID 27779, CID 26894).
+- Criados os itens Lenço Ensanguentado (27785/26900), Pergaminho de Ar (27786/26901), Pergaminho de Fogo (27787/26902), Pergaminho de Terra (27788/26903), duas Placas dos Mercenários (27789/26904 e 27790/26905), Selo na Parede (27791/26906) e Fenda Magmática Resfriada (27792/26907). A fenda resfriada clona as propriedades do SID 25871.
+- Adicionadas as outfits reservadas Caolho (1585), Nagi (1586), Jin (1587), Rykon (1588) e Gantetsu (1589). As folhas separadas de frente/lado foram compostas deterministicamente, sem interpolação ou suavização.
+- O Pergaminho de Água agora transforma temporariamente o SID 25871 no novo SID 27792. As versões imutáveis são `20261203-040901-655203`, `20261203-041039-001611` e `20261203-041157-495792`.
+- Os PNGs reexportados ficaram pixel a pixel idênticos às fontes efetivamente importadas. Validação profunda sem erros ou avisos e sincronização oficial de 37 destinos aprovadas em `reports/validation-final-items-outfits-20261203.json` e `reports/sync-runtime-items-outfits-20261203.json`.

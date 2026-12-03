@@ -1,0 +1,156 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\manifest-replace-items-20261203.csv",
+  "profile": "tibia-860-v2-custom-extended",
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261203-040901-655203",
+    "created_at": "2026-12-03T04:09:13.340167-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261203-040901-655203",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 4918131,
+        "sha256": "0C17C8635DC4B584C00C3D83CE2A7ABAA2EB8AB730157B0273DECF148CC77678"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 561518075,
+        "sha256": "6AA8816F6B09D7CBC12D73ECBC853CBCC2C81CF6567CA78C4AC6251516988CFF"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1105268,
+        "sha256": "1167263BCAA9D70EDEE2246DA8929A672BDBE699CA110DE17747DB97DC77CFCC"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 90021974,
+        "sha256": "450CCEF02928CC6824708D953D055D47770FFC6A1A9FE8D1CD78443D657E4B34"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261203-040901-655203\\860.rar",
+        "size": 95567122,
+        "sha256": "9B9A930D842D4BEF128ED258B7E0535093E220E1D060771B32540FE63A3E2FE9"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261203-040901-655203\\items.rar",
+        "size": 530944,
+        "sha256": "1F2F8611D6A7DC9AEAF73A27770A9E9C8862C77F15B469605A3F4F81ACC45C15"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261203-040901-655203\\world.zip",
+        "size": 21685531,
+        "sha256": "7AB41699734E19E57DABED330EAE9676A23322D3CE8E8B7542D9087102EAF72F"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "sprite_hash_gate": {
+    "sample_count": 64,
+    "mismatch_count": 0,
+    "mismatches": [],
+    "passed": true
+  },
+  "item_count": 2,
+  "new_sprite_count": 2,
+  "sprite_id_range": [
+    337144,
+    337145
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "client_id": 10696,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Pano_de_Uruchi.png",
+      "file_sha256": "E8076C15E3FF568799E3518AF8F0B06539AD6343300366E3638E98FD429C5399",
+      "pixels_sha256": "1F86916A3780E945880622BA5FF1BBA2E6849FE2805D3A5DCAAD4A549CCD52A4",
+      "image_width": 32,
+      "image_height": 32,
+      "width_tiles": 1,
+      "height_tiles": 1,
+      "frames": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_ids": [
+        337144
+      ],
+      "sprite_hash": "ED59BB97F64216E95ADA0941D14E2E19",
+      "layout_preserved": false,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1
+    },
+    {
+      "sequence": 2,
+      "client_id": 26894,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\pergaminho_agua.png",
+      "file_sha256": "938CC54F17995F8A73A47E26302B04250C88797180A6E48FFBB2BCF628D75F26",
+      "pixels_sha256": "3D2F58090111102B8D8DAF53FF40D7B1ECB30A4E13F817596E29F98B7BE1FEFD",
+      "image_width": 32,
+      "image_height": 32,
+      "width_tiles": 1,
+      "height_tiles": 1,
+      "frames": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_ids": [
+        337145
+      ],
+      "sprite_hash": "53D177365DD95BE4BF410BCE039E764D",
+      "layout_preserved": false,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1
+    }
+  ],
+  "otb_nodes_updated": {
+    "10696": 1,
+    "26894": 1
+  },
+  "transaction_committed": true,
+  "output_hashes": {
+    "dat": "622A133E8E14661A47662D19F53F9A134F151D584CE8CBE3B3A3F0DF1284540E",
+    "spr": "90CDDDD3E4921E89A4DCDDC8B7F4A5F0681D21778F87FB761B79AC9BD102FCB3",
+    "otb": "B0073B1E3E3DB6C4D7AAA8E81F8686D3EE622CA1BEE9E53F11C8B269DB297696"
+  },
+  "dat_non_targets_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "layout_preserved_client_ids": [],
+  "untouched_files_preserved": true,
+  "map_byte_equal": true,
+  "final_validation_passed": true,
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}

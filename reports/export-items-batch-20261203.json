@@ -1,0 +1,288 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "profile": {
+    "key": "tibia-860-v2-custom-extended",
+    "client_version": 860,
+    "label": "Tibia 8.60 v2 customizado com features OTFI",
+    "dat_signature": "0x4C2C7993",
+    "spr_signature": "0x4C220594",
+    "metadata_reader": 5,
+    "otb_version_hint": "8.60"
+  },
+  "category": "items",
+  "id_kind": "server",
+  "requested_ids": [
+    11573,
+    27779,
+    27785,
+    27786,
+    27787,
+    27788,
+    27789,
+    27790,
+    27791,
+    27792
+  ],
+  "output_dir": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items",
+  "exported_count": 10,
+  "exported": [
+    {
+      "requested_id": 11573,
+      "client_id": 10696,
+      "server_ids": [
+        11573
+      ],
+      "name": "Pano de Uruchi",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        337144
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-11573_client-10696_pano-de-uruchi.png",
+      "size": 270,
+      "sha256": "124AC61800E2D28636D10F0928A7C33EB2B9E24E2AFD3F8AF59BA97BFE5C0DB3"
+    },
+    {
+      "requested_id": 27779,
+      "client_id": 26894,
+      "server_ids": [
+        27779
+      ],
+      "name": "Pergaminho de Água",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        337145
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-27779_client-26894_pergaminho-de-agua.png",
+      "size": 668,
+      "sha256": "D717F57EDBF6D36F3CE797663E0D7726734053CCC6A648D0D91BA03B6371435C"
+    },
+    {
+      "requested_id": 27785,
+      "client_id": 26900,
+      "server_ids": [
+        27785
+      ],
+      "name": "Lenço Ensanguentado",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        337146
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-27785_client-26900_lenco-ensanguentado.png",
+      "size": 478,
+      "sha256": "1CFC5C54ADB63D53C619348491EADB777C1F4DCE24F7A9971F2422DFA4D2334F"
+    },
+    {
+      "requested_id": 27786,
+      "client_id": 26901,
+      "server_ids": [
+        27786
+      ],
+      "name": "Pergaminho de Ar",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        337147
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-27786_client-26901_pergaminho-de-ar.png",
+      "size": 670,
+      "sha256": "2E0D0D43F4AB616751FE6CB94335F0665F694F770533456277184BBC2EBDED1A"
+    },
+    {
+      "requested_id": 27787,
+      "client_id": 26902,
+      "server_ids": [
+        27787
+      ],
+      "name": "Pergaminho de Fogo",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        337148
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-27787_client-26902_pergaminho-de-fogo.png",
+      "size": 672,
+      "sha256": "65075E761060581D0865C877EEDCE361D35CADF929862AD3350FC0019FDF6B7E"
+    },
+    {
+      "requested_id": 27788,
+      "client_id": 26903,
+      "server_ids": [
+        27788
+      ],
+      "name": "Pergaminho de Terra",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        337149
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-27788_client-26903_pergaminho-de-terra.png",
+      "size": 673,
+      "sha256": "0B68F5C470BAB3555974302972706CD073C21C09EB49C38D0E762E0C24A28B34"
+    },
+    {
+      "requested_id": 27789,
+      "client_id": 26904,
+      "server_ids": [
+        27789
+      ],
+      "name": "Placa dos Mercenários",
+      "group_index": 0,
+      "width": 96,
+      "height": 96,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        337150,
+        337151,
+        337152,
+        0,
+        337153,
+        337154,
+        0,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-27789_client-26904_placa-dos-mercenarios.png",
+      "size": 1118,
+      "sha256": "D8E74445F3425C676E8D15735489A051842FE8EB3180BA6D7B09378B908677B0"
+    },
+    {
+      "requested_id": 27790,
+      "client_id": 26905,
+      "server_ids": [
+        27790
+      ],
+      "name": "Placa dos Mercenários II",
+      "group_index": 0,
+      "width": 96,
+      "height": 96,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        337155,
+        0,
+        0,
+        337156,
+        337157,
+        0,
+        337158,
+        337159,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-27790_client-26905_placa-dos-mercenarios-ii.png",
+      "size": 1141,
+      "sha256": "48EB0E50D4E277C867883B572AF00AA5B2D1D03D1F99CDAFE6C9AF282CF95D53"
+    },
+    {
+      "requested_id": 27791,
+      "client_id": 26906,
+      "server_ids": [
+        27791
+      ],
+      "name": "Selo na Parede",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        337160,
+        337161,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-27791_client-26906_selo-na-parede.png",
+      "size": 355,
+      "sha256": "B2E23AD709753DDD39EFFF2EF32294970987CB13D54EB0926145AB4823EB7278"
+    },
+    {
+      "requested_id": 27792,
+      "client_id": 26907,
+      "server_ids": [
+        27792
+      ],
+      "name": "Fenda Magmática Resfriada",
+      "group_index": 0,
+      "width": 96,
+      "height": 96,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        337162,
+        337163,
+        337164,
+        337165,
+        337166,
+        337167,
+        337168,
+        337169,
+        337170
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\items\\server-27792_client-26907_fenda-magmatica-resfriada.png",
+      "size": 2225,
+      "sha256": "71391D733AEEA1E706CA49018C27FF107354AA2C94BD4EA24F90FBFC4E2D4331"
+    }
+  ],
+  "sources": {
+    "dat": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat",
+      "sha256": "45E45144BA310D32BB2F502D12BAA6E8E3DD71E49F933485F988C9CCAE13F075"
+    },
+    "spr": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr",
+      "sha256": "B36E417B3CC8F34300A2A5BC834E1C4FB893BF8A3957908167C34E0FDEE3F333"
+    }
+  },
+  "passed": true
+}
