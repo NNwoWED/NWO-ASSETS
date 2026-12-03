@@ -1,0 +1,64 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\dungeon-stamina-potion-20261202\\manifest.csv",
+  "item_count": 1,
+  "target_server_id_range": [
+    27784,
+    27784
+  ],
+  "target_client_id_range": [
+    26899,
+    26899
+  ],
+  "new_sprite_count": 1,
+  "sprite_id_range": [
+    337143,
+    337143
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 7636,
+      "source_client_id": 285,
+      "target_server_id": 27784,
+      "target_client_id": 26899,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\dungeon-stamina-potion-20261202\\dungeon-stamina-potion.png",
+      "source_sha256": "B738361E178315551B9627A380727B9C3DA6C7ABC39266AE234A1E6A905FF69C",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        337143,
+        337143
+      ],
+      "sprite_hash": "9DA0E2FF8561015BE66E92FC2135CE0A"
+    }
+  ],
+  "xml": {
+    "source_definitions": 1,
+    "target_definitions_written": 1,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      27784
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 8765143,
+    "item_nodes_scanned": 2412326
+  },
+  "dry_run": true,
+  "passed": true
+}

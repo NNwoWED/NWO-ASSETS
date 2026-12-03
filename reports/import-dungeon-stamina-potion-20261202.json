@@ -1,0 +1,142 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\dungeon-stamina-potion-20261202\\manifest.csv",
+  "item_count": 1,
+  "target_server_id_range": [
+    27784,
+    27784
+  ],
+  "target_client_id_range": [
+    26899,
+    26899
+  ],
+  "new_sprite_count": 1,
+  "sprite_id_range": [
+    337143,
+    337143
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 7636,
+      "source_client_id": 285,
+      "target_server_id": 27784,
+      "target_client_id": 26899,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\dungeon-stamina-potion-20261202\\dungeon-stamina-potion.png",
+      "source_sha256": "B738361E178315551B9627A380727B9C3DA6C7ABC39266AE234A1E6A905FF69C",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        337143,
+        337143
+      ],
+      "sprite_hash": "9DA0E2FF8561015BE66E92FC2135CE0A"
+    }
+  ],
+  "xml": {
+    "source_definitions": 1,
+    "target_definitions_written": 1,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      27784
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 8765143,
+    "item_nodes_scanned": 2412326
+  },
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261202-221318-847583",
+    "created_at": "2026-12-02T22:13:37.163289-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261202-221318-847583",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 4918118,
+        "sha256": "246ACB8DAB0DFE951A0E021C3C0B8BDF5E9B539678FD1824875FF80E880D07B5"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 561516838,
+        "sha256": "FE1A1032A2A9072D07CD50C20A54479B64CB63E0A82FF006B47E3D1FF37DD5E1"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1105231,
+        "sha256": "8621C71EAC207D23F39E2C060B9DA1CFAB0DC72E403B32A1FFEC56CBDE336C9E"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 90021974,
+        "sha256": "450CCEF02928CC6824708D953D055D47770FFC6A1A9FE8D1CD78443D657E4B34"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261202-221318-847583\\860.rar",
+        "size": 95471878,
+        "sha256": "61ECC7E17CAFE35839FD28F0F0D1748C18A615046BC3E6365DD1CAB0412EB7ED"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261202-221318-847583\\items.rar",
+        "size": 530951,
+        "sha256": "9BD3F7257B22D845178F2F04950C687EFD0CC8EED93F6C25FFF1019D0ACEA41D"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261202-221318-847583\\world.zip",
+        "size": 21685531,
+        "sha256": "7AB41699734E19E57DABED330EAE9676A23322D3CE8E8B7542D9087102EAF72F"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "transaction_committed": true,
+  "old_dat_records_preserved": true,
+  "old_otb_nodes_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "final_validation_passed": true,
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}

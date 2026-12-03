@@ -21360,4 +21360,8 @@
 	<item id="25327" name="Stairs">
 		<attribute key="floorchange" value="northex" />
 	</item>
+	<item id="27784" article="a" name="Dungeon Stamina Potion">
+		<attribute key="weight" value="100" />
+		<attribute key="description" value="Armazena 20 de energia de dungeon por 7 dias. Use na Store Inbox para recuperar os 20 pontos." />
+	</item>
 </items>

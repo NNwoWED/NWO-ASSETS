@@ -451,3 +451,8 @@ Validação profunda em `reports/validation-naoto-bee-wing-20261202.json` e sinc
 Repostos 535 monstros do mapa oficial de antes do commit `53e971cf`. As 21 entradas restantes de Dirt Samurai passaram a usar Dirt Pugilist II. Foram retirados os 84 Chakra Golems do lote de 29/11, preservando os 720 anteriores. Dos 29 pontos deslocados, 19 ficaram em um SQM adjacente e dez entre 2 e 10 SQMs no mesmo andar.
 
 O XML de spawn passou de 12.648 para 13.099 monstros. O OTBM oficial e o ZIP permaneceram com os mesmos hashes. A auditoria de posições está em `reports/spawn-restoration-iwagakure-20261202.json` e a validação final em `reports/validation-spawn-restoration-iwagakure-20261202.json`.
+
+## 02/12/2026 — Dungeon Stamina Potion do conversor de Upgrade
+
+- Item pessoal de armazenamento de energia, SID 27784, CID 26899. O PNG de 32 × 32 usa a arte original de `dg-stamina-potion.png`, antes importada para 14625/13746. A nova unidade usa as propriedades DAT/OTB do frasco não empilhável 7636/285.
+- Manifesto e PNG em `importados/dungeon-stamina-potion-20261202/`. Versão anterior em `versions/20261202-221318-847583/`. A importação, a validação profunda e a sincronização foram aprovadas em `reports/import-dungeon-stamina-potion-20261202.json`, `reports/validation-dungeon-stamina-potion-20261202.json` e `reports/sync-runtime-dungeon-stamina-potion-20261202.json`.
