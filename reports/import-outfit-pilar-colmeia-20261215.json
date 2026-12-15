@@ -1,0 +1,135 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\pilar-colmeia-arma-20261215\\outfit.csv",
+  "profile": "tibia-860-v2-custom-extended",
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261215-053511-887723",
+    "created_at": "2026-12-15T05:35:25.267388-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261215-053511-887723",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 4992716,
+        "sha256": "8833296EBE349D1F8E305BAFE795207C7BC81D48EF02CB1010AAF9EBC832DD65"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 574873506,
+        "sha256": "570A4291EE841EFDB2332C955DE1F176404118D0A6C8FB5F71729163CC10EA8D"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1114294,
+        "sha256": "29ED22F0F890B25B1DA557ECBDA467885642E6FD471CFA850E2009B42FBBA7E8"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 92412891,
+        "sha256": "3BB7C45CC742C159ECA7C4593EA0C65C47CE17923ECD86ABA8E7CD63CBD590A3"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261215-053511-887723\\860.rar",
+        "size": 97533226,
+        "sha256": "83B3DA3FE721892415159ED955173409FCE8A46685839FC39F079D2D3D843402"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261215-053511-887723\\items.rar",
+        "size": 535664,
+        "sha256": "FBC2F32FDB0526AC83B447A1FAA96A673CCDBF0F29F29CF6A1813AB1238A4141"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261215-053511-887723\\world.zip",
+        "size": 22176188,
+        "sha256": "E11929793C388C7208C83D9B8A0D14A13128A3E17B099917AFA3DC3E50257BF6"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "outfit_count": 1,
+  "new_sprite_count": 16,
+  "sprite_id_range": [
+    345219,
+    345234
+  ],
+  "outfits": [
+    {
+      "sequence": 1,
+      "operation": "reserved",
+      "outfit_id": 1554,
+      "reference_outfit_id": 205,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\pilar-colmeia-arma-20261215\\preparados\\pilar-colmeia-outfit.png",
+      "file_sha256": "4A0E27BA5F1E9B42FE21ABC0400FA27B98E3B704CCAC04AE5B0939AF0D284A0D",
+      "pixels_sha256": "53061E510FBB30BCDB02B132F174C354F67D7F194DB38412DE2D15F7A0B4A68E",
+      "image_width": 256,
+      "image_height": 64,
+      "frame_groups": 1,
+      "frames_per_group": [
+        1
+      ],
+      "frame_duration_ms": null,
+      "frame_durations_per_group": null,
+      "dat_add_flags": [],
+      "sprite_ids": [
+        [
+          345219,
+          345220,
+          345221,
+          345222,
+          345223,
+          345224,
+          345225,
+          345226,
+          345227,
+          345228,
+          345229,
+          345230,
+          345231,
+          345232,
+          345233,
+          345234
+        ]
+      ]
+    }
+  ],
+  "transaction_committed": true,
+  "output_hashes": {
+    "dat": "49C0CBBCE1157F3CA61B899B38FFE27478B895C8035044006B1EA9B9C47BA051",
+    "spr": "296F5A06513097470D81432829FE995F1C4750878B14C1361B2A5B24A0883567"
+  },
+  "dat_non_targets_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "untouched_files_preserved": true,
+  "final_validation_passed": true,
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}

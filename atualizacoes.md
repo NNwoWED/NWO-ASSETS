@@ -1,5 +1,12 @@
 # Atualizacoes
 
+## 15/12/2026 - Pilar e lâmina da colmeia
+
+- Pilar da Colmeia no SID 27987 / CID 27102 como objeto fixo com colisão, usando o SID 3766 como base. A mesma arte foi cadastrada na outfit estática 1554 com uma pose de 64 × 64 nas quatro direções.
+- Lâmina da Colmeia no SID 27988 / CID 27103, com os atributos e requisitos de equipamento da Assassin Sword SID 24226. A arma ocupa a mão esquerda, exige nível 250 e tem 1000 de ataque e 700 de penetração.
+- Pixels reexportados conferidos e 37 cópias sincronizadas e verificadas por SHA-256. O mapa oficial do servidor manteve a versão usada para a importação.
+- Fontes e manifestos em `importados/pilar-colmeia-arma-20261215/`. Backups em `versions/20261215-053419-191260/` e `versions/20261215-053511-887723/`.
+
 ## 14/12/2026 - Variações da lava carmim
 
 - Importados 40 itens nos SIDs 27947–27986 / CIDs 27062–27101, incluindo 11 pisos bloqueantes e 29 fissuras, transições e detalhes. O piso 27934 permanece como a variante carmim do SID 10144.
