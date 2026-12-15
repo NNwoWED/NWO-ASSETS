@@ -1,5 +1,12 @@
 # Atualizacoes
 
+## 15/12/2026 - Restante do lote Colmeia e Natal
+
+- Importadas 18 artes de itens e dois estados ocupados da cama, nos SIDs 27989 a 28008 e CIDs 27104 a 27123. A cama usa a mesma arte nos dois estados e mantém o vínculo entre cabeceira e pé. A banheira usa oito quadros de 100 ms.
+- Registrados a banheira no fluxo de sauna e o dummy no treino de house, incluindo o reconhecimento do dummy no Auxiliador desktop e mobile. As peças do Set Abelha receberam somente os slots de equipamento e as propriedades de inventário.
+- Outfits 1555 (Boneco de Neve, seis quadros a 140 ms por grupo), 1590 (Mini Elfo Natalino, 100 ms) e 1591 (Papai Noel estático). As poses fornecidas foram preservadas.
+- Reexportação conferida pixel a pixel, validação profunda aprovada e 37 cópias verificadas por hash. Fontes e manifestos em importados/restante-colmeia-natal-20261215/.
+
 ## 15/12/2026 - Pilar e lâmina da colmeia
 
 - Pilar da Colmeia no SID 27987 / CID 27102 como objeto fixo com colisão, usando o SID 3766 como base. A mesma arte foi cadastrada na outfit estática 1554 com uma pose de 64 × 64 nas quatro direções.

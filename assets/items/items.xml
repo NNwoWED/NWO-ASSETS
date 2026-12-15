@@ -21637,4 +21637,75 @@
 		<attribute key="classe" value="0" />
 		<attribute key="market" value="1" />
 	</item>
+	<item id="27989" article="um" name="Pilar destruído da Colmeia" />
+	<item id="27990" article="uma" name="Cama Natalina">
+		<attribute key="type" value="bed" />
+		<attribute key="partnerDirection" value="2" />
+		<attribute key="maleTransformTo" value="27992" />
+		<attribute key="femaleTransformTo" value="27992" />
+	</item>
+	<item id="27991" article="uma" name="Cama Natalina">
+		<attribute key="type" value="bed" />
+		<attribute key="partnerDirection" value="0" />
+		<attribute key="maleTransformTo" value="27993" />
+		<attribute key="femaleTransformTo" value="27993" />
+	</item>
+	<item id="27992" article="uma" name="Cama Natalina">
+		<attribute key="type" value="bed" />
+		<attribute key="partnerDirection" value="2" />
+		<attribute key="transformTo" value="27990" />
+	</item>
+	<item id="27993" article="uma" name="Cama Natalina">
+		<attribute key="type" value="bed" />
+		<attribute key="partnerDirection" value="0" />
+		<attribute key="transformTo" value="27991" />
+	</item>
+	<item id="27994" article="uma" name="Banheira Natalina">
+		<attribute key="movable" value="0" />
+		<attribute key="forceSerialize" value="1" />
+	</item>
+	<item id="27995" article="um" name="Dummy Natalino">
+		<attribute key="description" value="Boneco fixo para treino de habilidades." />
+		<attribute key="movable" value="0" />
+		<attribute key="forceSerialize" value="1" />
+	</item>
+	<item id="27996" article="uma" name="Bengala Doce de Natal" />
+	<item id="27997" article="um" name="Baú de Presente Natalino">
+		<attribute key="weight" value="8000" />
+		<attribute key="containerSize" value="15" />
+		<attribute key="forceSerialize" value="1" />
+	</item>
+	<item id="27998" article="um" name="Presente Natalino Roxo">
+		<attribute key="weight" value="600" />
+	</item>
+	<item id="27999" article="um" name="Presente Natalino Verde">
+		<attribute key="weight" value="600" />
+	</item>
+	<item id="28000" article="um" name="Presente Natalino Vermelho">
+		<attribute key="weight" value="600" />
+	</item>
+	<item id="28001" article="um" name="Amuleto da Colmeia">
+		<attribute key="slotType" value="necklace" />
+	</item>
+	<item id="28002" article="uma" name="Armadura da Colmeia">
+		<attribute key="slotType" value="body" />
+	</item>
+	<item id="28003" article="umas" name="Botas da Colmeia">
+		<attribute key="slotType" value="feet" />
+	</item>
+	<item id="28004" article="umas" name="Luvas da Colmeia">
+		<attribute key="slotType" value="right-hand" />
+	</item>
+	<item id="28005" article="um" name="Capuz da Colmeia">
+		<attribute key="slotType" value="head" />
+	</item>
+	<item id="28006" article="um" name="Elmo da Colmeia">
+		<attribute key="slotType" value="head" />
+	</item>
+	<item id="28007" article="umas" name="Calças da Colmeia">
+		<attribute key="slotType" value="legs" />
+	</item>
+	<item id="28008" article="um" name="Anel da Colmeia">
+		<attribute key="slotType" value="ring" />
+	</item>
 </items>

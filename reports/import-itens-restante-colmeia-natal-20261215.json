@@ -1,0 +1,732 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\itens.csv",
+  "reference": null,
+  "item_count": 20,
+  "target_server_id_range": [
+    27989,
+    28008
+  ],
+  "target_client_id_range": [
+    27104,
+    27123
+  ],
+  "new_sprite_count": 65,
+  "sprite_id_range": [
+    345235,
+    345299
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 3767,
+      "source_client_id": 2264,
+      "target_server_id": 27989,
+      "target_client_id": 27104,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\originais\\Pilar Destruido.png",
+      "source_sha256": "28B342519944BEF30CB117740512E6C3AC7E932E113407C79B989116BA27B30C",
+      "image_size": [
+        64,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 4,
+      "sprite_id_range": [
+        345235,
+        345238
+      ],
+      "sprite_hash": "C0353ACBEADDD03077DF77528E232BC9"
+    },
+    {
+      "sequence": 2,
+      "source_server_id": 17830,
+      "source_client_id": 16945,
+      "target_server_id": 27990,
+      "target_client_id": 27105,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\originais\\auto-slice-f0001-r0001 (1).png",
+      "source_sha256": "E3877E22C186E7B8EF58581437E8D881A208F289C456A6A8CC4B04A264472EFE",
+      "image_size": [
+        64,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 4,
+      "sprite_id_range": [
+        345239,
+        345242
+      ],
+      "sprite_hash": "E21B5174BD626DCEED27918BB7D9336C"
+    },
+    {
+      "sequence": 3,
+      "source_server_id": 17831,
+      "source_client_id": 16946,
+      "target_server_id": 27991,
+      "target_client_id": 27106,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\originais\\auto-slice-f0001-r0002 (1).png",
+      "source_sha256": "F153EAF97CD90446F91B30D3DDA222C60A5174C5223DE654F7FC5D2424C9CBB0",
+      "image_size": [
+        64,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 2,
+      "sprite_id_range": [
+        345243,
+        345244
+      ],
+      "sprite_hash": "F65ACC1E08A8CF429CFE8DB664F61EF4"
+    },
+    {
+      "sequence": 4,
+      "source_server_id": 17879,
+      "source_client_id": 16994,
+      "target_server_id": 27992,
+      "target_client_id": 27107,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\preparados\\cama-cabeceira-ocupada.png",
+      "source_sha256": "475D1735960F92F1C2ED7357EC4C27045A1F0EB83C994AEACA37D97283BB48FE",
+      "image_size": [
+        64,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 4,
+      "sprite_id_range": [
+        345245,
+        345248
+      ],
+      "sprite_hash": "E21B5174BD626DCEED27918BB7D9336C"
+    },
+    {
+      "sequence": 5,
+      "source_server_id": 17880,
+      "source_client_id": 16995,
+      "target_server_id": 27993,
+      "target_client_id": 27108,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\preparados\\cama-pe-ocupado.png",
+      "source_sha256": "84C6E0BA96A7CAEA7D178398848B60C679E810F729645BC82B4F17059243FFDB",
+      "image_size": [
+        64,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 2,
+      "sprite_id_range": [
+        345249,
+        345250
+      ],
+      "sprite_hash": "F65ACC1E08A8CF429CFE8DB664F61EF4"
+    },
+    {
+      "sequence": 6,
+      "source_server_id": 25032,
+      "source_client_id": 24147,
+      "target_server_id": 27994,
+      "target_client_id": 27109,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\originais\\bathtube natal 6 frames.png",
+      "source_sha256": "4643C97562BD8560F4584B357D0ADC351489F6E2282AD09ECD7902EDC578D777",
+      "image_size": [
+        64,
+        512
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 100,
+      "animation_async": false,
+      "sprite_id_count": 32,
+      "sprite_id_range": [
+        345251,
+        345282
+      ],
+      "sprite_hash": "D2C9E1F3C718B5B1151AB346294690E1"
+    },
+    {
+      "sequence": 7,
+      "source_server_id": 24982,
+      "source_client_id": 24097,
+      "target_server_id": 27995,
+      "target_client_id": 27110,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\originais\\dummy natalino.png",
+      "source_sha256": "4D234931DD86640EBA6843534EDFE622899B55BE8CBCBDB512D4E150D2B44A4A",
+      "image_size": [
+        64,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 4,
+      "sprite_id_range": [
+        345283,
+        345286
+      ],
+      "sprite_hash": "09368E23304E9CF77F52D5C867A7BB2A"
+    },
+    {
+      "sequence": 8,
+      "source_server_id": 27922,
+      "source_client_id": 27037,
+      "target_server_id": 27996,
+      "target_client_id": 27111,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\originais\\image (11).png",
+      "source_sha256": "A23525CDF4210555827BA3AC9FC2973369324D57A6CDBD10B9B60E4711FF768E",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        345287,
+        345287
+      ],
+      "sprite_hash": "CBCCC2FD2E6FF4F848A665A3EB339638"
+    },
+    {
+      "sequence": 9,
+      "source_server_id": 1738,
+      "source_client_id": 2469,
+      "target_server_id": 27997,
+      "target_client_id": 27112,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\originais\\presentecontainerparahouse.png",
+      "source_sha256": "EF0A8ADE0DC8E7EC19096215E1F1FCCE4B3A39238CA0F5CEA26385744D736E88",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        345288,
+        345288
+      ],
+      "sprite_hash": "1BEB7BB48918B9C41F7402E05B006602"
+    },
+    {
+      "sequence": 10,
+      "source_server_id": 2331,
+      "source_client_id": 3218,
+      "target_server_id": 27998,
+      "target_client_id": 27113,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\originais\\presenteinventario.png",
+      "source_sha256": "03722A8B9F815782EE06002E7AEE27025A55713383602815A768BD06545781D0",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        345289,
+        345289
+      ],
+      "sprite_hash": "5F9046DCBC892A9F5692687AA38898CA"
+    },
+    {
+      "sequence": 11,
+      "source_server_id": 2331,
+      "source_client_id": 3218,
+      "target_server_id": 27999,
+      "target_client_id": 27114,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\originais\\presenteinventario2.png",
+      "source_sha256": "C6207F82B00BC5021EC01A22C84ED45B4D0E5CFCB605335AAA7A876AED8970B9",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        345290,
+        345290
+      ],
+      "sprite_hash": "2A4A465EBCA0B96DF14AC47E39C30DA2"
+    },
+    {
+      "sequence": 12,
+      "source_server_id": 2331,
+      "source_client_id": 3218,
+      "target_server_id": 28000,
+      "target_client_id": 27115,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\originais\\presenteinventario3.png",
+      "source_sha256": "14543375D145741637F4DB8A690A823174DAF4E9DFC8252477DDCC645510627B",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        345291,
+        345291
+      ],
+      "sprite_hash": "08495EE18236FF7D91A5B083EB8A9720"
+    },
+    {
+      "sequence": 13,
+      "source_server_id": 24306,
+      "source_client_id": 23421,
+      "target_server_id": 28001,
+      "target_client_id": 27116,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\originais\\amulet.png",
+      "source_sha256": "8A8BF83DEC835D30100747AC000445C5C806D0B8643E3BBFC179904F26DC289C",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        345292,
+        345292
+      ],
+      "sprite_hash": "46488C92644FE27D1667C44ABB8F9E8B"
+    },
+    {
+      "sequence": 14,
+      "source_server_id": 24348,
+      "source_client_id": 23463,
+      "target_server_id": 28002,
+      "target_client_id": 27117,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\preparados\\armadura-colmeia.png",
+      "source_sha256": "F50A6AE2E609891F61258007C16A099EED5EBE7DA8CD4518E711ADECE3AC474D",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        345293,
+        345293
+      ],
+      "sprite_hash": "6D38D89AAC509B33972B05D0DDF9FCC3"
+    },
+    {
+      "sequence": 15,
+      "source_server_id": 24350,
+      "source_client_id": 23465,
+      "target_server_id": 28003,
+      "target_client_id": 27118,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\originais\\boots.png",
+      "source_sha256": "0C2CCCD4CDC4E6E42AE931C8BD434130E21F589EA5A623748344C461EFDF5871",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        345294,
+        345294
+      ],
+      "sprite_hash": "710345F49E7FD1943E63C21FAC5980BE"
+    },
+    {
+      "sequence": 16,
+      "source_server_id": 24345,
+      "source_client_id": 23460,
+      "target_server_id": 28004,
+      "target_client_id": 27119,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\originais\\gloves.png",
+      "source_sha256": "EA45D990EE2D5B8B418685FE5A397229F81552752B8BA9E15F6473F4E09921BA",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        345295,
+        345295
+      ],
+      "sprite_hash": "437756715DC68EB7B3476DAB40B985A7"
+    },
+    {
+      "sequence": 17,
+      "source_server_id": 24347,
+      "source_client_id": 23462,
+      "target_server_id": 28005,
+      "target_client_id": 27120,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\originais\\helmet1.png",
+      "source_sha256": "7FF2EA9116FB65214D84A4C003D1B9ECA8D42CF96B21190E8C767530D6A775D2",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        345296,
+        345296
+      ],
+      "sprite_hash": "E8800DC92E091FCA9A5858BFBD43CCB7"
+    },
+    {
+      "sequence": 18,
+      "source_server_id": 24347,
+      "source_client_id": 23462,
+      "target_server_id": 28006,
+      "target_client_id": 27121,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\originais\\helmet2.png",
+      "source_sha256": "DD5996563E3AC10D209E28F04919F2827568E853482E7A6F516289B83C3ABE27",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        345297,
+        345297
+      ],
+      "sprite_hash": "30B53DA1D8315FC7E6B8CE4E91D2738D"
+    },
+    {
+      "sequence": 19,
+      "source_server_id": 24349,
+      "source_client_id": 23464,
+      "target_server_id": 28007,
+      "target_client_id": 27122,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\originais\\legs.png",
+      "source_sha256": "6A6C55848483F43CCA932AFE766E671F5B7C072C07D3788AA4E1BEA66E9A9F9E",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        345298,
+        345298
+      ],
+      "sprite_hash": "76C8A4799ED1F048AA3ED9EF6F19E873"
+    },
+    {
+      "sequence": 20,
+      "source_server_id": 24308,
+      "source_client_id": 23423,
+      "target_server_id": 28008,
+      "target_client_id": 27123,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\restante-colmeia-natal-20261215\\originais\\ring.png",
+      "source_sha256": "3D2E9FE44E47B65FDF19B5A874A3A66961A0DB0D39A26A49BA11FA33976260B3",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        345299,
+        345299
+      ],
+      "sprite_hash": "0D7707352EBEC035E2D7E788A22B7346"
+    }
+  ],
+  "xml": {
+    "source_definitions": 17,
+    "target_definitions_written": 20,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      27989,
+      27990,
+      27991,
+      27992,
+      27993,
+      27994,
+      27995,
+      27996,
+      27997,
+      27998,
+      27999,
+      28000,
+      28001,
+      28002,
+      28003,
+      28004,
+      28005,
+      28006,
+      28007,
+      28008
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 9010697,
+    "item_nodes_scanned": 2473886
+  },
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261215-063415-866607",
+    "created_at": "2026-12-15T06:34:31.248545-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261215-063415-866607",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 4992741,
+        "sha256": "49C0CBBCE1157F3CA61B899B38FFE27478B895C8035044006B1EA9B9C47BA051"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 574906786,
+        "sha256": "296F5A06513097470D81432829FE995F1C4750878B14C1361B2A5B24A0883567"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1114294,
+        "sha256": "29ED22F0F890B25B1DA557ECBDA467885642E6FD471CFA850E2009B42FBBA7E8"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 92412891,
+        "sha256": "3BB7C45CC742C159ECA7C4593EA0C65C47CE17923ECD86ABA8E7CD63CBD590A3"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261215-063415-866607\\860.rar",
+        "size": 97643581,
+        "sha256": "BC3312E5B7677C8D752CDACB0C00A7615B6F3A087E7197E08262367B4EDE009E"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261215-063415-866607\\items.rar",
+        "size": 535664,
+        "sha256": "FBC2F32FDB0526AC83B447A1FAA96A673CCDBF0F29F29CF6A1813AB1238A4141"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261215-063415-866607\\world.zip",
+        "size": 22176188,
+        "sha256": "E11929793C388C7208C83D9B8A0D14A13128A3E17B099917AFA3DC3E50257BF6"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "transaction_committed": true,
+  "old_dat_records_preserved": true,
+  "old_otb_nodes_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "final_validation_passed": true,
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}
