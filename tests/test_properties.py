@@ -5,7 +5,8 @@ import struct
 import tempfile
 import unittest
 
-from nwoassets.otb import OtbNode
+from nwoassets.importer import _parse_otb_attributes
+from nwoassets.otb import OtbNode, parse_otb_tree
 from nwoassets.otfi import OtfiConfig
 from nwoassets.properties import read_otb_items, write_otb_item_flags
 from nwoassets.roundtrip import (
@@ -82,6 +83,46 @@ class OtbPropertyTests(unittest.TestCase):
         self.assertEqual(changes[22019], {"before": 0x2002, "after": 0x2003})
         self.assertEqual(items[22019]["client_id"], 21134)
         self.assertEqual(items[22019]["flags"], 0x2003)
+
+    def test_ground_conversion_preserves_animation_mapping_and_sprite_hash(self) -> None:
+        def attribute(kind: int, payload: bytes) -> bytes:
+            return struct.pack("<BH", kind, len(payload)) + payload
+
+        reference = OtbNode(
+            struct.pack("<BI", 0, 0x2000)
+            + attribute(0x10, struct.pack("<H", 1794))
+            + attribute(0x11, struct.pack("<H", 2572))
+            + attribute(0x2B, b"\x01"),
+            [],
+        )
+        sprite_hash = bytes(range(16))
+        plate = OtbNode(
+            struct.pack("<BI", 1, 0x03000000)
+            + attribute(0x10, struct.pack("<H", 27915))
+            + attribute(0x11, struct.pack("<H", 27030))
+            + attribute(0x20, sprite_hash)
+            + attribute(0x21, b"\x79\0")
+            + attribute(0x14, b"\x64\0"),
+            [],
+        )
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "source.otb"
+            output = Path(directory) / "output.otb"
+            write_otb_document(0, OtbNode(b"root", [reference, plate]), source)
+            changes = write_otb_item_flags(
+                source, output, {27915: (0x2000, 0x02000000)},
+                overlay_references={27915: 1794},
+            )
+            items = read_otb_items(output)
+            _, rewritten = parse_otb_tree(output)
+        self.assertEqual(changes[27915]["after_group"], 0)
+        self.assertEqual(items[27915], {"group": 0, "flags": 0x01002000, "client_id": 27030})
+        self.assertEqual(rewritten.children[0].data, reference.data)
+        _, attributes = _parse_otb_attributes(rewritten.children[1], "plate")
+        self.assertEqual(dict(attributes)[0x20], sprite_hash)
+        self.assertEqual(dict(attributes)[0x2B], b"\x01")
+        self.assertNotIn(0x14, dict(attributes))
+        self.assertNotIn(0x21, dict(attributes))
 
 
 if __name__ == "__main__":

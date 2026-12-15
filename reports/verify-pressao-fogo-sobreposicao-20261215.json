@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "items": {
+    "27914": {
+      "appearance_sha256": "25ac9b81c87809a01a70da5dc65ca2d66de4f76241d4af47c2ec0a9309b21372",
+      "dat_flags": [
+        "unmoveable",
+        "ground_border"
+      ],
+      "frames": 1,
+      "client_id": 27029,
+      "group": 0,
+      "otb_flags": [
+        "always_on_top"
+      ],
+      "attributes": {
+        "10": "0a6d",
+        "11": "9569",
+        "20": "81c42f84a675128cd50179f80fdffa65",
+        "2b": "01"
+      }
+    },
+    "27915": {
+      "appearance_sha256": "9b388de3fbceb63f5065c9403c5d7cd742ecc90447f4ad3ae609b1cd8d2eacd2",
+      "dat_flags": [
+        "unmoveable",
+        "ground_border"
+      ],
+      "frames": 3,
+      "client_id": 27030,
+      "group": 0,
+      "otb_flags": [
+        "always_on_top",
+        "animation"
+      ],
+      "attributes": {
+        "10": "0b6d",
+        "11": "9669",
+        "20": "4aa6ae87c0d2113879eec9bd8c7bb837",
+        "2b": "01"
+      }
+    },
+    "27916": {
+      "appearance_sha256": "90600fe8ae5597e48167696b3ca13462147b360c2378e83575fe4ae4e983e1c1",
+      "dat_flags": [
+        "unmoveable",
+        "ground_border"
+      ],
+      "frames": 1,
+      "client_id": 27031,
+      "group": 0,
+      "otb_flags": [
+        "always_on_top"
+      ],
+      "attributes": {
+        "10": "0c6d",
+        "11": "9769",
+        "20": "bb0aacc51344f8f4e2e5128976eb6506",
+        "2b": "01"
+      }
+    },
+    "27917": {
+      "appearance_sha256": "9730717b3c51f36b968879d067de7745c020e32977938ebdfed10d521096bf78",
+      "dat_flags": [
+        "unmoveable",
+        "ground_border"
+      ],
+      "frames": 3,
+      "client_id": 27032,
+      "group": 0,
+      "otb_flags": [
+        "always_on_top",
+        "animation"
+      ],
+      "attributes": {
+        "10": "0d6d",
+        "11": "9869",
+        "20": "9f62a53c51c5576e377a708337c208cd",
+        "2b": "01"
+      }
+    }
+  },
+  "preserved_files": {
+    "assets/860/Tibia.spr": "390B3FD46E022976776A8FE72E138BA90962794FB76753D3831FB247395F452D",
+    "assets/items/items.xml": "1B4DFEDEA82E67E2D38A4C4859602D7C4BCAA914689D1ACF2643FD46C094D49A",
+    "assets/world/mapanovo.otbm": "3BB7C45CC742C159ECA7C4593EA0C65C47CE17923ECD86ABA8E7CD63CBD590A3",
+    "items.otml": "366ED92A34B647925FEB4C88A1C3C1B82E3D9FCA2B75C87EBF3C68B61283379A"
+  },
+  "unrelated_dat_records_preserved": true,
+  "appearance_and_animation_preserved": true
+}

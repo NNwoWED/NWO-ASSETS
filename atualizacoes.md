@@ -1,5 +1,11 @@
 # Atualizacoes
 
+## 15/12/2026 - Placas de Pressão de Fogo sobre o piso
+
+- Reclassificadas as placas SIDs 27914 a 27917 e CIDs 27029 a 27032 como sobreposições caminháveis e fixas, com a mesma ordem de desenho do tapete SID 1794. As placas deixam de definir o piso e a cor de minimapa do tile.
+- Mantidos os quatro mapeamentos, os pixels, o SpriteHash e a animação dos estados de transição. A varredura não encontrou ocorrências no mapa oficial.
+- Validação profunda aprovada, 37 cópias sincronizadas e backup em versions/20261215-074758-613712/.
+
 ## 15/12/2026 - Restante do lote Colmeia e Natal
 
 - Importadas 18 artes de itens e dois estados ocupados da cama, nos SIDs 27989 a 28008 e CIDs 27104 a 27123. A cama usa a mesma arte nos dois estados e mantém o vínculo entre cabeceira e pé. A banheira usa oito quadros de 100 ms.

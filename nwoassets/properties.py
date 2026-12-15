@@ -8,7 +8,7 @@ import struct
 from .client import FLAG_NAMES_860, _NO_PAYLOAD, inspect_dat, inspect_spr
 from .content import sha256_file
 from .errors import FormatError
-from .importer import _commit_transaction, _remove_if_exists, _transaction_path
+from .importer import _commit_transaction, _parse_otb_attributes, _remove_if_exists, _transaction_path
 from .otb import OtbNode, inspect_otb, parse_otb_tree
 from .otfi import parse_otfi
 from .pipeline import inspect_client
@@ -53,6 +53,11 @@ DAT_ADD_FLAG_VALUES = {
 # A known payload property can be removed as one complete parsed chunk. Adding
 # one remains forbidden because that would require inventing its payload value.
 DAT_REMOVE_FLAG_VALUES = {name: value for value, name in FLAG_NAMES_860.items()}
+_OTB_GROUP_DEFAULT = 0
+_OTB_GROUP_GROUND = 1
+_OTB_GROUND_SPEED = 0x14
+_OTB_MINIMAP_COLOR = 0x21
+_OTB_STACK_ORDER = 0x2B
 
 
 @dataclass(frozen=True)
@@ -64,6 +69,7 @@ class PropertyEdit:
     dat_remove: frozenset[int]
     otb_add: int
     otb_remove: int
+    overlay_reference_server_id: int | None = None
 
 
 def _parse_names(value: str, known: dict[str, int], field: str, row: int) -> set[int]:
@@ -89,6 +95,8 @@ def read_property_manifest(path: Path) -> list[PropertyEdit]:
                 server_id = int(row["server_id"])
                 raw_client = (row.get("client_id") or "").strip()
                 client_id = int(raw_client) if raw_client else None
+                raw_reference = (row.get("overlay_reference_server_id") or "").strip()
+                overlay_reference = int(raw_reference) if raw_reference else None
             except (TypeError, ValueError) as exc:
                 raise FormatError(f"linha {row_number}: IDs ou sequência inválidos") from exc
             dat_add = _parse_names(
@@ -107,11 +115,15 @@ def read_property_manifest(path: Path) -> list[PropertyEdit]:
             otb_remove_values = _parse_names(row.get("otb_remove_flags") or "", OTB_FLAG_VALUES, "otb_remove_flags", row_number)
             if dat_add & dat_remove or otb_add_values & otb_remove_values:
                 raise FormatError(f"linha {row_number}: a mesma flag não pode ser adicionada e removida")
-            if not (dat_add or dat_remove or otb_add_values or otb_remove_values):
+            if overlay_reference is not None and (
+                client_id is None or overlay_reference < 1 or overlay_reference == server_id
+            ):
+                raise FormatError(f"linha {row_number}: sobreposição exige Client ID e Server ID de referência distinto")
+            if not (dat_add or dat_remove or otb_add_values or otb_remove_values or overlay_reference):
                 raise FormatError(f"linha {row_number}: nenhuma alteração declarada")
             entries.append(PropertyEdit(
                 sequence, server_id, client_id, frozenset(dat_add), frozenset(dat_remove),
-                sum(otb_add_values), sum(otb_remove_values),
+                sum(otb_add_values), sum(otb_remove_values), overlay_reference,
             ))
     if not entries:
         raise FormatError("manifesto de propriedades está vazio")
@@ -178,23 +190,54 @@ def dat_flag_names(values: tuple[int, ...] | list[int]) -> list[str]:
 
 
 def write_otb_item_flags(
-    source: Path, destination: Path, edits: dict[int, tuple[int, int]]
+    source: Path, destination: Path, edits: dict[int, tuple[int, int]],
+    *, overlay_references: dict[int, int] | None = None,
 ) -> dict[int, dict[str, int]]:
     if source.resolve() == destination.resolve() or destination.exists():
         raise FormatError("destino OTB temporário inválido ou já existente")
     file_version, root = parse_otb_tree(source)
+    overlay_references = overlay_references or {}
+    stack_orders: dict[int, bytes] = {}
+    if overlay_references:
+        reference_ids = set(overlay_references.values())
+        for node in root.children:
+            group, flags, server_id, _ = _node_attributes(node, str(source))
+            if server_id not in reference_ids:
+                continue
+            _, attributes = _parse_otb_attributes(node, str(source))
+            stack = [payload for attribute, payload in attributes if attribute == _OTB_STACK_ORDER]
+            if group != _OTB_GROUP_DEFAULT or not flags & OTB_FLAG_VALUES["always_on_top"] or stack != [b"\x01"]:
+                raise FormatError(f"Server ID {server_id}: referência OTB não é uma sobreposição de chão")
+            stack_orders[server_id] = stack[0]
+        if set(stack_orders) != reference_ids:
+            raise FormatError("referência de sobreposição ausente do OTB")
     found: dict[int, dict[str, int]] = {}
     new_children: list[OtbNode] = []
     for index, node in enumerate(root.children):
-        _, before, server_id, _ = _node_attributes(node, f"{source}:item-{index}")
+        group, before, server_id, _ = _node_attributes(node, f"{source}:item-{index}")
         if server_id is None or server_id not in edits:
             new_children.append(node)
             continue
         add, remove = edits[server_id]
         after = (before | add) & ~remove
-        new_data = node.data[:1] + struct.pack("<I", after) + node.data[5:]
-        new_children.append(OtbNode(new_data, node.children))
         found[server_id] = {"before": before, "after": after}
+        reference = overlay_references.get(server_id)
+        if reference is None:
+            new_data = node.data[:1] + struct.pack("<I", after) + node.data[5:]
+        else:
+            if group != _OTB_GROUP_GROUND or not after & OTB_FLAG_VALUES["always_on_top"]:
+                raise FormatError(f"Server ID {server_id}: conversão exige piso OTB e ordem de sobreposição")
+            _, attributes = _parse_otb_attributes(node, str(source))
+            attributes = [
+                (attribute, payload) for attribute, payload in attributes
+                if attribute not in {_OTB_GROUND_SPEED, _OTB_MINIMAP_COLOR, _OTB_STACK_ORDER}
+            ]
+            attributes.append((_OTB_STACK_ORDER, stack_orders[reference]))
+            new_data = struct.pack("<BI", _OTB_GROUP_DEFAULT, after) + b"".join(
+                struct.pack("<BH", attribute, len(payload)) + payload for attribute, payload in attributes
+            )
+            found[server_id].update(before_group=group, after_group=_OTB_GROUP_DEFAULT)
+        new_children.append(OtbNode(new_data, node.children))
     missing = sorted(set(edits) - set(found))
     if missing:
         raise FormatError(f"Server IDs OTB inexistentes: {missing}")
@@ -207,7 +250,7 @@ def edit_item_properties(
 ) -> dict[str, object]:
     root = root.resolve()
     manifest_path = manifest_path.resolve()
-    require_asset_layout(root)
+    layout = require_asset_layout(root)
     entries = read_property_manifest(manifest_path)
     baseline = inspect_client(root, deep_spr=deep_spr)
     if not baseline["passed"]:
@@ -220,6 +263,7 @@ def edit_item_properties(
 
     dat_edits: dict[int, tuple[set[int], set[int]]] = {}
     otb_edits: dict[int, tuple[int, int]] = {}
+    overlay_references: dict[int, int] = {}
     resolved: list[dict[str, object]] = []
     for entry in entries:
         item = otb_items.get(entry.server_id)
@@ -235,6 +279,15 @@ def edit_item_properties(
             )
         if client_id not in current_dat:
             raise FormatError(f"Client ID {client_id} não existe no DAT")
+        if entry.overlay_reference_server_id is not None:
+            reference = otb_items.get(entry.overlay_reference_server_id)
+            if reference is None or 0x01 not in current_dat.get(reference["client_id"], ()):
+                raise FormatError(f"Server ID {entry.overlay_reference_server_id}: referência DAT não é borda de chão")
+            if sum(row["client_id"] == client_id for row in otb_items.values()) != 1:
+                raise FormatError(f"Client ID {client_id}: conversão exige vínculo OTB exclusivo")
+            if 0x00 not in current_dat[client_id] or 0x01 not in entry.dat_add or not {0x00, 0x1C, 0x1E} <= entry.dat_remove:
+                raise FormatError(f"Client ID {client_id}: conversão deve substituir o piso por borda sem cor de minimapa")
+            overlay_references[entry.server_id] = entry.overlay_reference_server_id
         if entry.dat_add or entry.dat_remove:
             previous_add, previous_remove = dat_edits.get(client_id, (set(), set()))
             combined_add = previous_add | set(entry.dat_add)
@@ -244,7 +297,7 @@ def edit_item_properties(
                     f"Client ID {client_id}: alterações DAT conflitantes entre linhas"
                 )
             dat_edits[client_id] = (combined_add, combined_remove)
-        if entry.otb_add or entry.otb_remove:
+        if entry.otb_add or entry.otb_remove or entry.overlay_reference_server_id is not None:
             otb_edits[entry.server_id] = (entry.otb_add, entry.otb_remove)
         resolved.append({"sequence": entry.sequence, "server_id": entry.server_id, "client_id": client_id})
 
@@ -252,7 +305,7 @@ def edit_item_properties(
         ((set(current_dat[client_id]) | add) - remove) != set(current_dat[client_id])
         for client_id, (add, remove) in dat_edits.items()
     )
-    otb_will_change = any(
+    otb_will_change = bool(overlay_references) or any(
         ((otb_items[server_id]["flags"] | add) & ~remove)
         != otb_items[server_id]["flags"]
         for server_id, (add, remove) in otb_edits.items()
@@ -276,6 +329,13 @@ def edit_item_properties(
         for path in (root / "assets").rglob("*")
         if path.is_file()
     }
+    if overlay_references:
+        from .remake_importer import _assert_map_targets_absent
+
+        maps = list(layout["world"].glob("*.otbm"))
+        if len(maps) != 1:
+            raise FormatError("conversão de piso exige um único OTBM operacional")
+        _assert_map_targets_absent(maps[0], set(overlay_references))
     backup = create_version(root)
     try:
         if dat_will_change:
@@ -283,7 +343,9 @@ def edit_item_properties(
         else:
             dat_changes = {}
         if otb_will_change:
-            otb_changes = write_otb_item_flags(paths["otb"], target_otb, otb_edits)
+            otb_changes = write_otb_item_flags(
+                paths["otb"], target_otb, otb_edits, overlay_references=overlay_references
+            )
         else:
             otb_changes = {}
 
@@ -296,6 +358,11 @@ def edit_item_properties(
         pending_otb = inspect_otb(target_otb if otb_will_change else paths["otb"])
         if pending_otb["malformed_attributes"]:
             raise FormatError("OTB preparado possui atributos malformados")
+        if overlay_references:
+            prepared_items = read_otb_items(target_otb)
+            for server_id in overlay_references:
+                if prepared_items[server_id]["group"] != _OTB_GROUP_DEFAULT:
+                    raise FormatError(f"Server ID {server_id}: grupo OTB preparado não é de sobreposição")
         dat_to_validate = target_dat if dat_will_change else paths["dat"]
         after_dat = dat_item_flags(dat_to_validate.read_bytes(), otfi, str(dat_to_validate))
         for client_id, change in dat_changes.items():
@@ -332,6 +399,8 @@ def edit_item_properties(
                 "after_mask": f"0x{otb_change['after']:08X}",
                 "before": flag_names(otb_change["before"]),
                 "after": flag_names(otb_change["after"]),
+                **({"before_group": otb_change["before_group"], "after_group": otb_change["after_group"]}
+                   if server_id in overlay_references else {}),
             },
         })
     return {
