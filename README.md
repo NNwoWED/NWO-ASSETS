@@ -44,6 +44,33 @@ python -m pip install -e .
 nwoassets validate .
 ```
 
+## Pacote DAT/SPR no Git
+
+`packages/860.rar` contém `Tibia.dat` e `Tibia.spr`. O pacote é versionado
+no Git junto com `packages/860.json`, que registra o tamanho e o SHA-256
+do RAR e de cada arquivo. As cópias extraídas em `assets/860/` são locais.
+Os demais arquivos continuam nas suas pastas atuais.
+
+Num checkout novo, com o WinRAR instalado, execute da raiz:
+
+```powershell
+python -m nwoassets.client_package restore .
+```
+
+O comando valida o conteúdo antes de instalar os arquivos. Se já existir
+um DAT ou SPR diferente, guarde o par local em um backup ou use um checkout
+novo. O comando recusa sobrescrever arquivos diferentes.
+
+Depois de validar uma alteração de sprites, gere o próximo pacote:
+
+```powershell
+python -m nwoassets.client_package pack .
+```
+
+Inclua o RAR e o manifesto no mesmo commit dos OTB, XML e OTML alterados.
+O comando bloqueia a geração se o pacote exceder 100 MiB, o limite de
+arquivo do GitHub.
+
 ## Sincronização com servidor, clients e NWO-STUDIO
 
 Depois de qualquer alteração validada em `items.otb`, `items.xml`, `Tibia.dat`,

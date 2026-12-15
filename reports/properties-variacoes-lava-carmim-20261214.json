@@ -1,0 +1,489 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\pisos-bloqueantes.csv",
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261214-230616-819838",
+    "created_at": "2026-12-14T23:06:30.710430-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261214-230616-819838",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 4992661,
+        "sha256": "047494FF10021FD5D047F3E867BFB8334FCD3D6A2A9995C3684412D4A1A2F899"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 574863961,
+        "sha256": "DC8C9A5B41A0002231E5317FC60A7F13935C6D532A4A928D76C0F0F8D0400B96"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1114213,
+        "sha256": "F19D72D874B0495CAF5BB310BFAF3590D22088EACA9B8D52EF0A039A91F13BE0"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 92422246,
+        "sha256": "DE2170345FD9E91F23C3E8B29D368E619E0FDFD6B011438DBD8CEBA5F5A24D55"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261214-230616-819838\\860.rar",
+        "size": 97625443,
+        "sha256": "3A55249027B13535490E0316F8D9CF5EEAA6D7B08AE8692B8562E9DB4DFB51AA"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261214-230616-819838\\items.rar",
+        "size": 535626,
+        "sha256": "B97D690BEDF594456034CC626769D0B79580807CCE27552B966705B5E1881285"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261214-230616-819838\\world.zip",
+        "size": 22161110,
+        "sha256": "18F190A00A81DB3387FACC43E2D85546C11CB9BE4BAA13FD2542AE8B2FF5809B"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "item_count": 11,
+  "items": [
+    {
+      "sequence": 1,
+      "server_id": 27947,
+      "client_id": 27062,
+      "dat": {
+        "before": [
+          "ground",
+          "unmoveable",
+          "block_pathfind",
+          "has_light",
+          "mini_map",
+          "full_ground"
+        ],
+        "after": [
+          "ground",
+          "unmoveable",
+          "block_pathfind",
+          "has_light",
+          "mini_map",
+          "full_ground",
+          "unpassable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x03000004",
+        "after_mask": "0x03000005",
+        "before": [
+          "block_pathfind",
+          "animation",
+          "walk_stack"
+        ],
+        "after": [
+          "block_solid",
+          "block_pathfind",
+          "animation",
+          "walk_stack"
+        ]
+      }
+    },
+    {
+      "sequence": 2,
+      "server_id": 27948,
+      "client_id": 27063,
+      "dat": {
+        "before": [
+          "ground",
+          "unmoveable",
+          "block_pathfind",
+          "has_light",
+          "mini_map",
+          "full_ground"
+        ],
+        "after": [
+          "ground",
+          "unmoveable",
+          "block_pathfind",
+          "has_light",
+          "mini_map",
+          "full_ground",
+          "unpassable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x03000004",
+        "after_mask": "0x03000005",
+        "before": [
+          "block_pathfind",
+          "animation",
+          "walk_stack"
+        ],
+        "after": [
+          "block_solid",
+          "block_pathfind",
+          "animation",
+          "walk_stack"
+        ]
+      }
+    },
+    {
+      "sequence": 3,
+      "server_id": 27949,
+      "client_id": 27064,
+      "dat": {
+        "before": [
+          "ground",
+          "unmoveable",
+          "block_pathfind",
+          "has_light",
+          "mini_map",
+          "full_ground"
+        ],
+        "after": [
+          "ground",
+          "unmoveable",
+          "block_pathfind",
+          "has_light",
+          "mini_map",
+          "full_ground",
+          "unpassable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x03000004",
+        "after_mask": "0x03000005",
+        "before": [
+          "block_pathfind",
+          "animation",
+          "walk_stack"
+        ],
+        "after": [
+          "block_solid",
+          "block_pathfind",
+          "animation",
+          "walk_stack"
+        ]
+      }
+    },
+    {
+      "sequence": 4,
+      "server_id": 27950,
+      "client_id": 27065,
+      "dat": {
+        "before": [
+          "ground",
+          "unmoveable",
+          "block_pathfind",
+          "has_light",
+          "mini_map",
+          "full_ground"
+        ],
+        "after": [
+          "ground",
+          "unmoveable",
+          "block_pathfind",
+          "has_light",
+          "mini_map",
+          "full_ground",
+          "unpassable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x03000004",
+        "after_mask": "0x03000005",
+        "before": [
+          "block_pathfind",
+          "animation",
+          "walk_stack"
+        ],
+        "after": [
+          "block_solid",
+          "block_pathfind",
+          "animation",
+          "walk_stack"
+        ]
+      }
+    },
+    {
+      "sequence": 5,
+      "server_id": 27951,
+      "client_id": 27066,
+      "dat": {
+        "before": [
+          "ground",
+          "unmoveable",
+          "block_pathfind",
+          "has_light",
+          "mini_map",
+          "full_ground"
+        ],
+        "after": [
+          "ground",
+          "unmoveable",
+          "block_pathfind",
+          "has_light",
+          "mini_map",
+          "full_ground",
+          "unpassable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x03000004",
+        "after_mask": "0x03000005",
+        "before": [
+          "block_pathfind",
+          "animation",
+          "walk_stack"
+        ],
+        "after": [
+          "block_solid",
+          "block_pathfind",
+          "animation",
+          "walk_stack"
+        ]
+      }
+    },
+    {
+      "sequence": 6,
+      "server_id": 27952,
+      "client_id": 27067,
+      "dat": {
+        "before": [
+          "ground",
+          "unmoveable",
+          "has_light",
+          "mini_map",
+          "full_ground"
+        ],
+        "after": [
+          "ground",
+          "unmoveable",
+          "has_light",
+          "mini_map",
+          "full_ground",
+          "unpassable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x03000000",
+        "after_mask": "0x03000001",
+        "before": [
+          "animation",
+          "walk_stack"
+        ],
+        "after": [
+          "block_solid",
+          "animation",
+          "walk_stack"
+        ]
+      }
+    },
+    {
+      "sequence": 7,
+      "server_id": 27953,
+      "client_id": 27068,
+      "dat": {
+        "before": [
+          "ground",
+          "unmoveable",
+          "has_light",
+          "mini_map",
+          "full_ground"
+        ],
+        "after": [
+          "ground",
+          "unmoveable",
+          "has_light",
+          "mini_map",
+          "full_ground",
+          "unpassable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x03000000",
+        "after_mask": "0x03000001",
+        "before": [
+          "animation",
+          "walk_stack"
+        ],
+        "after": [
+          "block_solid",
+          "animation",
+          "walk_stack"
+        ]
+      }
+    },
+    {
+      "sequence": 8,
+      "server_id": 27954,
+      "client_id": 27069,
+      "dat": {
+        "before": [
+          "ground",
+          "unmoveable",
+          "has_light",
+          "mini_map",
+          "full_ground"
+        ],
+        "after": [
+          "ground",
+          "unmoveable",
+          "has_light",
+          "mini_map",
+          "full_ground",
+          "unpassable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x03000000",
+        "after_mask": "0x03000001",
+        "before": [
+          "animation",
+          "walk_stack"
+        ],
+        "after": [
+          "block_solid",
+          "animation",
+          "walk_stack"
+        ]
+      }
+    },
+    {
+      "sequence": 9,
+      "server_id": 27955,
+      "client_id": 27070,
+      "dat": {
+        "before": [
+          "ground",
+          "unmoveable",
+          "has_light",
+          "mini_map",
+          "full_ground"
+        ],
+        "after": [
+          "ground",
+          "unmoveable",
+          "has_light",
+          "mini_map",
+          "full_ground",
+          "unpassable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x03000000",
+        "after_mask": "0x03000001",
+        "before": [
+          "animation",
+          "walk_stack"
+        ],
+        "after": [
+          "block_solid",
+          "animation",
+          "walk_stack"
+        ]
+      }
+    },
+    {
+      "sequence": 10,
+      "server_id": 27956,
+      "client_id": 27071,
+      "dat": {
+        "before": [
+          "ground",
+          "unmoveable",
+          "has_light",
+          "mini_map",
+          "full_ground"
+        ],
+        "after": [
+          "ground",
+          "unmoveable",
+          "has_light",
+          "mini_map",
+          "full_ground",
+          "unpassable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x03000000",
+        "after_mask": "0x03000001",
+        "before": [
+          "animation",
+          "walk_stack"
+        ],
+        "after": [
+          "block_solid",
+          "animation",
+          "walk_stack"
+        ]
+      }
+    },
+    {
+      "sequence": 11,
+      "server_id": 27957,
+      "client_id": 27072,
+      "dat": {
+        "before": [
+          "ground",
+          "unmoveable",
+          "has_light",
+          "mini_map",
+          "full_ground"
+        ],
+        "after": [
+          "ground",
+          "unmoveable",
+          "has_light",
+          "mini_map",
+          "full_ground",
+          "unpassable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x03000000",
+        "after_mask": "0x03000001",
+        "before": [
+          "animation",
+          "walk_stack"
+        ],
+        "after": [
+          "block_solid",
+          "animation",
+          "walk_stack"
+        ]
+      }
+    }
+  ],
+  "transaction_committed": true,
+  "untouched_assets_preserved": true,
+  "final_validation_passed": true,
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}

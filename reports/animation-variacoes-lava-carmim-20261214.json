@@ -1,0 +1,250 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\ping-pong.csv",
+  "category": "items",
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261214-230709-446247",
+    "created_at": "2026-12-14T23:07:23.593737-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261214-230709-446247",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 4992672,
+        "sha256": "D3570EA8C94AEBA661883AA6C7651E48E4AFB0676C8698C0379BAC17D240E4ED"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 574863961,
+        "sha256": "DC8C9A5B41A0002231E5317FC60A7F13935C6D532A4A928D76C0F0F8D0400B96"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1114213,
+        "sha256": "A9404720A37A8DB1FCDD6F64EB257F6B0BBEA94D2BD5684A6A711E555A014B85"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 92422246,
+        "sha256": "DE2170345FD9E91F23C3E8B29D368E619E0FDFD6B011438DBD8CEBA5F5A24D55"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261214-230709-446247\\860.rar",
+        "size": 97629894,
+        "sha256": "1531524DDCF5E0285D9754112D922B22CC5B44CFEFA891142F66152640B0B7A2"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261214-230709-446247\\items.rar",
+        "size": 535622,
+        "sha256": "B069E847322F91100BCF0632BB8F07C5CD8F4683DEFAC1B639B67C34F63A1D4E"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261214-230709-446247\\world.zip",
+        "size": 22161110,
+        "sha256": "18F190A00A81DB3387FACC43E2D85546C11CB9BE4BAA13FD2542AE8B2FF5809B"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "changes": {
+    "27098": {
+      "before": [
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ]
+      ],
+      "after": [
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ]
+      ],
+      "animation_async": false,
+      "loop_count": -1,
+      "loop_count_before": 0,
+      "start_frame": 0
+    },
+    "27099": {
+      "before": [
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ]
+      ],
+      "after": [
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          120,
+          120
+        ]
+      ],
+      "animation_async": false,
+      "loop_count": -1,
+      "loop_count_before": 0,
+      "start_frame": 0
+    }
+  },
+  "dat_sha256": "AA99EF531BD33B04E1EF7564032A00CD7D5123B1C744DE89F63EABF66D4C5338",
+  "spr_unchanged": true,
+  "otb_unchanged": true,
+  "map_unchanged": true,
+  "final_validation_passed": true,
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}

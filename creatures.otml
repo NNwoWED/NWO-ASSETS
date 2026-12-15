@@ -370,6 +370,8 @@ creatures: // outfits
     name-displacement: -44 -26
   651 // hashirama edo tensei
   652 // tobirama edo tensei
+  655
+    name-displacement: -39 -31
   657 // gaara metade do corpo shukaku
   658 // sasuke classico traje preto
   660 // anbu male cabelo do kakashi
@@ -1658,6 +1660,8 @@ creatures: // outfits
   1530 // kankuro sanshou e3 kid
     name-displacement: -36 -19
     outfit-displacement: 32 32
+  1538
+    name-displacement: -46 -20
   1554 // naruto js
     async-outfit
     hidecreatureinfo
@@ -1668,6 +1672,22 @@ creatures: // outfits
     hidecreatureinfo
     name-displacement: -44 -26
     linked-outfit: 2252
+  1577
+    name-displacement: -45 -26
+  1572
+    name-displacement: -49 -24
+  1562
+    name-displacement: -42 -29
+  1561
+    name-displacement: -49 -39
+  1560
+    name-displacement: -51 -35
+  1559
+    name-displacement: -42 -46
+  1557
+    name-displacement: -53 -37
+  1556
+    name-displacement: -53 -35
   2000
     async-outfit
     hidecreatureinfo
@@ -1833,7 +1853,7 @@ creatures: // outfits
   2158
     name-displacement: -44 -26
   2159
-    name-displacement: -44 -26
+    name-displacement: -46 -26
   2160
     name-displacement: -44 -26
   2161
@@ -2027,6 +2047,16 @@ creatures: // outfits
     name-displacement: -44 -26
   2253
     name-displacement: -44 -26
+  2267
+    name-displacement: -44 -31
+  2266
+    name-displacement: -47 -28
+  2265
+    name-displacement: -35 -66
+  2263
+    name-displacement: -50 -24
+  2257
+    name-displacement: -43 -30
   2282 // giant turtle
     directional-offset:
       - 0 32 32

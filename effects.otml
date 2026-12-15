@@ -718,7 +718,7 @@ effects:
     isLoop
   295:
     opacity: 1.0
-    effect-displacement: -8 -8
+    effect-displacement: 32 32
     isLoop
   296:
     opacity: 1.0
@@ -2142,15 +2142,18 @@ effects:
   891:
     opacity: 1.0
     effect-displacement: -8 -8
+    isLoop
   892:
     opacity: 1.0
     effect-displacement: -8 -8
+    isLoop
   893:
     opacity: 1.0
     effect-displacement: -8 -8
   894:
     opacity: 1.0
     effect-displacement: -8 -8
+    isLoop
   895:
     opacity: 1.0
     effect-displacement: -8 -8
@@ -2160,6 +2163,7 @@ effects:
   897:
     opacity: 1.0
     effect-displacement: -8 -8
+    isLoop
   898:
     opacity: 1.0
     effect-displacement: -8 -8
@@ -3574,12 +3578,17 @@ effects:
     opacity: 1.0
     effect-displacement: 84 83
   2010:
-    opacity: 0.8
+    opacity: 1.0
+    isLoop
+    effect-displacement: 84 83
   2011:
     opacity: 0.8
   2012:
     opacity: 0.85
     draweffectorder: 2
+  2013:
+    opacity: 1.0
+    effect-displacement: 84 83
   2014:
     opacity: 0.85
     draweffectorder: 2
@@ -4650,3 +4659,16 @@ effects:
     effect-displacement: 22 22
     attached-frame-ms: 50
     over-information
+  // Missao disponivel
+  3445:
+    effect-displacement: -3 -3
+  // Missao ativa
+  3446:
+    effect-displacement: -3 -3
+  // Missao concluida
+  3447:
+    effect-displacement: -3 -3
+  3497:
+    opacity: 0.9
+    effect-displacement: 32 0
+    isLoop

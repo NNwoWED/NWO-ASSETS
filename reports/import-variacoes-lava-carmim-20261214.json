@@ -1,0 +1,1328 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\clones.csv",
+  "reference": null,
+  "item_count": 40,
+  "target_server_id_range": [
+    27947,
+    27986
+  ],
+  "target_client_id_range": [
+    27062,
+    27101
+  ],
+  "new_sprite_count": 654,
+  "sprite_id_range": [
+    344560,
+    345213
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 10143,
+      "source_client_id": 9225,
+      "target_server_id": 27947,
+      "target_client_id": 27062,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10143-carmim.png",
+      "source_sha256": "96B48E1F26E7131C0202927139351ACDB6DA4738027E5F57863CF94BFFCF9B52",
+      "image_size": [
+        32,
+        320
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 10,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 10,
+      "sprite_id_range": [
+        344560,
+        344569
+      ],
+      "sprite_hash": "D9DF5965AE8B6B195011238F99F9BA9F"
+    },
+    {
+      "sequence": 2,
+      "source_server_id": 10145,
+      "source_client_id": 9227,
+      "target_server_id": 27948,
+      "target_client_id": 27063,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10145-carmim.png",
+      "source_sha256": "02B5888DEB9BC403EC4D87E014484C94A9109607E6D47BC2BD18779DE352DE78",
+      "image_size": [
+        32,
+        320
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 10,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 10,
+      "sprite_id_range": [
+        344570,
+        344579
+      ],
+      "sprite_hash": "988246B4C64E316C622ACD09827477D9"
+    },
+    {
+      "sequence": 3,
+      "source_server_id": 10146,
+      "source_client_id": 9228,
+      "target_server_id": 27949,
+      "target_client_id": 27064,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10146-carmim.png",
+      "source_sha256": "73C4959CDBE8C9B80D9CAF4FB651B0BBC19F65D2314D2D811022B7444FD7AC99",
+      "image_size": [
+        32,
+        320
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 10,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 10,
+      "sprite_id_range": [
+        344580,
+        344589
+      ],
+      "sprite_hash": "2B9DABF15F6F5D23BABA398832D70E9A"
+    },
+    {
+      "sequence": 4,
+      "source_server_id": 10147,
+      "source_client_id": 9229,
+      "target_server_id": 27950,
+      "target_client_id": 27065,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10147-carmim.png",
+      "source_sha256": "C1918F6D90DB29AB25FB508368FE2F9B000679C5CAB4520E39BCC1B8CF26BB00",
+      "image_size": [
+        32,
+        640
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 20,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 20,
+      "sprite_id_range": [
+        344590,
+        344609
+      ],
+      "sprite_hash": "D0F2A958B71DDCD2209B2E700D93E3E0"
+    },
+    {
+      "sequence": 5,
+      "source_server_id": 10148,
+      "source_client_id": 9230,
+      "target_server_id": 27951,
+      "target_client_id": 27066,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10148-carmim.png",
+      "source_sha256": "F4328A4697885B2B55315C481E91CA0F3CB9A0188EDCAE27FB5E2A7313FFD04B",
+      "image_size": [
+        32,
+        640
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 20,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 20,
+      "sprite_id_range": [
+        344610,
+        344629
+      ],
+      "sprite_hash": "92A4842571BE8CD99959E959AEABC5FE"
+    },
+    {
+      "sequence": 6,
+      "source_server_id": 10149,
+      "source_client_id": 9231,
+      "target_server_id": 27952,
+      "target_client_id": 27067,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10149-carmim.png",
+      "source_sha256": "96B48E1F26E7131C0202927139351ACDB6DA4738027E5F57863CF94BFFCF9B52",
+      "image_size": [
+        32,
+        320
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 10,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 10,
+      "sprite_id_range": [
+        344630,
+        344639
+      ],
+      "sprite_hash": "D9DF5965AE8B6B195011238F99F9BA9F"
+    },
+    {
+      "sequence": 7,
+      "source_server_id": 10151,
+      "source_client_id": 9233,
+      "target_server_id": 27953,
+      "target_client_id": 27068,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10151-carmim.png",
+      "source_sha256": "E0C739C846D68E2DF5380E44CE059C675DDC8ADBEFF8616AC8D08B3F9C65BB2E",
+      "image_size": [
+        32,
+        640
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 20,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 20,
+      "sprite_id_range": [
+        344640,
+        344659
+      ],
+      "sprite_hash": "E85DCD62716E6DBD4297D415B90ACF85"
+    },
+    {
+      "sequence": 8,
+      "source_server_id": 10153,
+      "source_client_id": 9235,
+      "target_server_id": 27954,
+      "target_client_id": 27069,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10153-carmim.png",
+      "source_sha256": "02B5888DEB9BC403EC4D87E014484C94A9109607E6D47BC2BD18779DE352DE78",
+      "image_size": [
+        32,
+        320
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 10,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 10,
+      "sprite_id_range": [
+        344660,
+        344669
+      ],
+      "sprite_hash": "988246B4C64E316C622ACD09827477D9"
+    },
+    {
+      "sequence": 9,
+      "source_server_id": 10154,
+      "source_client_id": 9236,
+      "target_server_id": 27955,
+      "target_client_id": 27070,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10154-carmim.png",
+      "source_sha256": "73C4959CDBE8C9B80D9CAF4FB651B0BBC19F65D2314D2D811022B7444FD7AC99",
+      "image_size": [
+        32,
+        320
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 10,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 10,
+      "sprite_id_range": [
+        344670,
+        344679
+      ],
+      "sprite_hash": "2B9DABF15F6F5D23BABA398832D70E9A"
+    },
+    {
+      "sequence": 10,
+      "source_server_id": 10155,
+      "source_client_id": 9237,
+      "target_server_id": 27956,
+      "target_client_id": 27071,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10155-carmim.png",
+      "source_sha256": "C1918F6D90DB29AB25FB508368FE2F9B000679C5CAB4520E39BCC1B8CF26BB00",
+      "image_size": [
+        32,
+        640
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 20,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 20,
+      "sprite_id_range": [
+        344680,
+        344699
+      ],
+      "sprite_hash": "D0F2A958B71DDCD2209B2E700D93E3E0"
+    },
+    {
+      "sequence": 11,
+      "source_server_id": 10156,
+      "source_client_id": 9238,
+      "target_server_id": 27957,
+      "target_client_id": 27072,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10156-carmim.png",
+      "source_sha256": "F4328A4697885B2B55315C481E91CA0F3CB9A0188EDCAE27FB5E2A7313FFD04B",
+      "image_size": [
+        32,
+        640
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 20,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 20,
+      "sprite_id_range": [
+        344700,
+        344719
+      ],
+      "sprite_hash": "92A4842571BE8CD99959E959AEABC5FE"
+    },
+    {
+      "sequence": 12,
+      "source_server_id": 10112,
+      "source_client_id": 9194,
+      "target_server_id": 27958,
+      "target_client_id": 27073,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10112-carmim.png",
+      "source_sha256": "65D5DE920B4B7C4541B0BD460A7EC1EA6C47660BD5A3907279A485CD603F6D80",
+      "image_size": [
+        96,
+        192
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 6,
+      "layers": 1,
+      "pattern_x": 3,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 18,
+      "sprite_id_range": [
+        344720,
+        344737
+      ],
+      "sprite_hash": "B91FBD0EA182CB54AFF09905A394C570"
+    },
+    {
+      "sequence": 13,
+      "source_server_id": 10113,
+      "source_client_id": 9195,
+      "target_server_id": 27959,
+      "target_client_id": 27074,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10113-carmim.png",
+      "source_sha256": "C70F85D5985099786387833C7E83EFDEE65AD50FEA87DFDBA2880215C6415272",
+      "image_size": [
+        32,
+        576
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 6,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 3,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 18,
+      "sprite_id_range": [
+        344738,
+        344755
+      ],
+      "sprite_hash": "3EE8122AFDD863E6CFF7E09C419AF059"
+    },
+    {
+      "sequence": 14,
+      "source_server_id": 10114,
+      "source_client_id": 9196,
+      "target_server_id": 27960,
+      "target_client_id": 27075,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10114-carmim.png",
+      "source_sha256": "54AB8802A0ED13728F85DA0A4F0865CC0DDC2215E76CC05155ED30DA2DB69BAB",
+      "image_size": [
+        32,
+        192
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 6,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 6,
+      "sprite_id_range": [
+        344756,
+        344761
+      ],
+      "sprite_hash": "EBA1C250703A0ECD631EECCFF0B53DF0"
+    },
+    {
+      "sequence": 15,
+      "source_server_id": 10115,
+      "source_client_id": 9197,
+      "target_server_id": 27961,
+      "target_client_id": 27076,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10115-carmim.png",
+      "source_sha256": "1E87B50BC515040044A1F591BCF692A351A8B95C31BD8203743275B80374BA83",
+      "image_size": [
+        32,
+        192
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 6,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 6,
+      "sprite_id_range": [
+        344762,
+        344767
+      ],
+      "sprite_hash": "630BBEC9ADBA579ECE79F513904017B6"
+    },
+    {
+      "sequence": 16,
+      "source_server_id": 10116,
+      "source_client_id": 9198,
+      "target_server_id": 27962,
+      "target_client_id": 27077,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10116-carmim.png",
+      "source_sha256": "0EBAB67EB677339077E038189312541E8CCAA91E2DD1002C7D5EC770616B9170",
+      "image_size": [
+        32,
+        192
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 6,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 6,
+      "sprite_id_range": [
+        344768,
+        344773
+      ],
+      "sprite_hash": "964C3734ADCE0CD825F1FAAC46D93B99"
+    },
+    {
+      "sequence": 17,
+      "source_server_id": 10117,
+      "source_client_id": 9199,
+      "target_server_id": 27963,
+      "target_client_id": 27078,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10117-carmim.png",
+      "source_sha256": "233DB3EE3245C8E95DA866E196EC81B17C2EB28021D36CFFB2D9EF321783563C",
+      "image_size": [
+        32,
+        192
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 6,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 6,
+      "sprite_id_range": [
+        344774,
+        344779
+      ],
+      "sprite_hash": "C2C879E97BFAD678A15042B7ADFA67DC"
+    },
+    {
+      "sequence": 18,
+      "source_server_id": 10118,
+      "source_client_id": 9200,
+      "target_server_id": 27964,
+      "target_client_id": 27079,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10118-carmim.png",
+      "source_sha256": "F6B4F9FCD96BF6B8CFF921EAFF2CF333FCE7DEDF6284686368E32016D2DBC831",
+      "image_size": [
+        32,
+        192
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 6,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 6,
+      "sprite_id_range": [
+        344780,
+        344785
+      ],
+      "sprite_hash": "BBF6E308C1DEC126C0F4974483A9F13B"
+    },
+    {
+      "sequence": 19,
+      "source_server_id": 10119,
+      "source_client_id": 9201,
+      "target_server_id": 27965,
+      "target_client_id": 27080,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10119-carmim.png",
+      "source_sha256": "8082D30F3D8961DD641FF7C7C72D6619C951814263790A52A5373C82E8DDA1A8",
+      "image_size": [
+        32,
+        192
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 6,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 6,
+      "sprite_id_range": [
+        344786,
+        344791
+      ],
+      "sprite_hash": "A60048154834B348995C0EAEE29E8C6C"
+    },
+    {
+      "sequence": 20,
+      "source_server_id": 10120,
+      "source_client_id": 9202,
+      "target_server_id": 27966,
+      "target_client_id": 27081,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10120-carmim.png",
+      "source_sha256": "0EFC386CEE92C3DAC7D473D26ADDE5D45CD11A97AB68819D601E5E93AD46FAA2",
+      "image_size": [
+        32,
+        192
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 6,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 6,
+      "sprite_id_range": [
+        344792,
+        344797
+      ],
+      "sprite_hash": "AADEDC57706AB044B48EB9D229CDC90B"
+    },
+    {
+      "sequence": 21,
+      "source_server_id": 10121,
+      "source_client_id": 9203,
+      "target_server_id": 27967,
+      "target_client_id": 27082,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10121-carmim.png",
+      "source_sha256": "81AB31E8FDCB71847A0F2C9164B48A2C2A51AB98E0F7329F38A1D7E3A91E1B5D",
+      "image_size": [
+        32,
+        192
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 6,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 6,
+      "sprite_id_range": [
+        344798,
+        344803
+      ],
+      "sprite_hash": "878788A05FE621F8CD2CC4AB0957B035"
+    },
+    {
+      "sequence": 22,
+      "source_server_id": 10122,
+      "source_client_id": 9204,
+      "target_server_id": 27968,
+      "target_client_id": 27083,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10122-carmim.png",
+      "source_sha256": "7CA1A892913641463F0E27A72C6A53F1A213DC2B3CAC50D8F1CD3249F1DBA4A8",
+      "image_size": [
+        32,
+        192
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 6,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 6,
+      "sprite_id_range": [
+        344804,
+        344809
+      ],
+      "sprite_hash": "D1C168DA204A0FB4C27C898ACCE7A998"
+    },
+    {
+      "sequence": 23,
+      "source_server_id": 10123,
+      "source_client_id": 9205,
+      "target_server_id": 27969,
+      "target_client_id": 27084,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10123-carmim.png",
+      "source_sha256": "0E06C650840408910641953B4A45ACC8A96AE9628617A012ADAC456A8004605B",
+      "image_size": [
+        32,
+        192
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 6,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 6,
+      "sprite_id_range": [
+        344810,
+        344815
+      ],
+      "sprite_hash": "15417A4FC757972754B836D488EC7047"
+    },
+    {
+      "sequence": 24,
+      "source_server_id": 10124,
+      "source_client_id": 9206,
+      "target_server_id": 27970,
+      "target_client_id": 27085,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10124-carmim.png",
+      "source_sha256": "4392CC8FF042332CFB27320A017976C1B7805B2E1CAE95B1512DFD63A7967940",
+      "image_size": [
+        32,
+        192
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 6,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 6,
+      "sprite_id_range": [
+        344816,
+        344821
+      ],
+      "sprite_hash": "7F3F1C7643460E30E99D00B3F6268656"
+    },
+    {
+      "sequence": 25,
+      "source_server_id": 10125,
+      "source_client_id": 9207,
+      "target_server_id": 27971,
+      "target_client_id": 27086,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10125-carmim.png",
+      "source_sha256": "860730AA19EE9AAA6D486773AACFC1DD5D7CCF1848A3FDAA514294BF27D2598B",
+      "image_size": [
+        32,
+        192
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 6,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 6,
+      "sprite_id_range": [
+        344822,
+        344827
+      ],
+      "sprite_hash": "13DBE63AA322DF5B116C165D069E233F"
+    },
+    {
+      "sequence": 26,
+      "source_server_id": 10126,
+      "source_client_id": 9208,
+      "target_server_id": 27972,
+      "target_client_id": 27087,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10126-carmim.png",
+      "source_sha256": "64A99460C883A9FDB67C199625DD20E054B120CA2CE7A084C6B7375D6380DE3F",
+      "image_size": [
+        32,
+        320
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 10,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 10,
+      "sprite_id_range": [
+        344828,
+        344837
+      ],
+      "sprite_hash": "EB3087D5DB99E226BADFA64535E05109"
+    },
+    {
+      "sequence": 27,
+      "source_server_id": 10128,
+      "source_client_id": 9210,
+      "target_server_id": 27973,
+      "target_client_id": 27088,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10128-carmim.png",
+      "source_sha256": "BE45AB85A1C2BC7750CF151207FA1BE3C3C3D09EDEB9D97CD9E651839A148853",
+      "image_size": [
+        32,
+        320
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 10,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 10,
+      "sprite_id_range": [
+        344838,
+        344847
+      ],
+      "sprite_hash": "1B8D40FA32AAE698C76FA364CB526CD8"
+    },
+    {
+      "sequence": 28,
+      "source_server_id": 10129,
+      "source_client_id": 9211,
+      "target_server_id": 27974,
+      "target_client_id": 27089,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10129-carmim.png",
+      "source_sha256": "736A4948DB45AFE9BB38F3F1F77C4AFE81B6F05381734C1645995748097D9AD0",
+      "image_size": [
+        32,
+        320
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 10,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 10,
+      "sprite_id_range": [
+        344848,
+        344857
+      ],
+      "sprite_hash": "4B91B21B75C8CA966993B6A6B3542090"
+    },
+    {
+      "sequence": 29,
+      "source_server_id": 10131,
+      "source_client_id": 9213,
+      "target_server_id": 27975,
+      "target_client_id": 27090,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10131-carmim.png",
+      "source_sha256": "914562A0B08C4B9926E5ABF222A848F05175CD3D3DFCE54B30BB211CA73841EC",
+      "image_size": [
+        32,
+        320
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 10,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 10,
+      "sprite_id_range": [
+        344858,
+        344867
+      ],
+      "sprite_hash": "2A68030D0A9615C3B50CF4BA2B833D7C"
+    },
+    {
+      "sequence": 30,
+      "source_server_id": 10132,
+      "source_client_id": 9214,
+      "target_server_id": 27976,
+      "target_client_id": 27091,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10132-carmim.png",
+      "source_sha256": "8EE73C42D096185C3F5144A5B783E121A2960D51E13F2A0A762ACB8C732CD36C",
+      "image_size": [
+        128,
+        384
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 6,
+      "layers": 1,
+      "pattern_x": 2,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 48,
+      "sprite_id_range": [
+        344868,
+        344915
+      ],
+      "sprite_hash": "49410C135FEFAD50902DD4FEB8958320"
+    },
+    {
+      "sequence": 31,
+      "source_server_id": 10133,
+      "source_client_id": 9215,
+      "target_server_id": 27977,
+      "target_client_id": 27092,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10133-carmim.png",
+      "source_sha256": "07B70F524FB34C7998648D9C3200BFCD05FEC29AB59503A1A747DBB33E58C23E",
+      "image_size": [
+        128,
+        384
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 6,
+      "layers": 1,
+      "pattern_x": 2,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": true,
+      "sprite_id_count": 48,
+      "sprite_id_range": [
+        344916,
+        344963
+      ],
+      "sprite_hash": "9D250E964C2A9FF2A1624F473FB9E033"
+    },
+    {
+      "sequence": 32,
+      "source_server_id": 10134,
+      "source_client_id": 9216,
+      "target_server_id": 27978,
+      "target_client_id": 27093,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10134-carmim.png",
+      "source_sha256": "987FBA9192ABF9FB1B5D47AE752019BAA3DD8BCD26897A59FC1D35B735ADA82F",
+      "image_size": [
+        256,
+        384
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 3,
+      "layers": 1,
+      "pattern_x": 4,
+      "pattern_y": 2,
+      "pattern_z": 1,
+      "frame_duration_ms": 500,
+      "animation_async": true,
+      "sprite_id_count": 48,
+      "sprite_id_range": [
+        344964,
+        345011
+      ],
+      "sprite_hash": "4E66DE5717090D16E0E5B255BF5498E4"
+    },
+    {
+      "sequence": 33,
+      "source_server_id": 10135,
+      "source_client_id": 9217,
+      "target_server_id": 27979,
+      "target_client_id": 27094,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10135-carmim.png",
+      "source_sha256": "F55546E44331FB9E9E09DF77E4DE6CFCD7BD24F36A205E85E8280F8253E71EDE",
+      "image_size": [
+        64,
+        512
+      ],
+      "frame_size": [
+        64,
+        32
+      ],
+      "frames": 16,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 120,
+      "animation_async": true,
+      "sprite_id_count": 32,
+      "sprite_id_range": [
+        345012,
+        345043
+      ],
+      "sprite_hash": "9F936F9C649034A565CC9C13E20178F1"
+    },
+    {
+      "sequence": 34,
+      "source_server_id": 10136,
+      "source_client_id": 9218,
+      "target_server_id": 27980,
+      "target_client_id": 27095,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10136-carmim.png",
+      "source_sha256": "1A1D11D4995F9753D4FFBA33C9B6D5F6FEE0901A6CB8405FA378DE517F60838E",
+      "image_size": [
+        32,
+        1024
+      ],
+      "frame_size": [
+        32,
+        64
+      ],
+      "frames": 16,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 120,
+      "animation_async": true,
+      "sprite_id_count": 32,
+      "sprite_id_range": [
+        345044,
+        345075
+      ],
+      "sprite_hash": "F8A419D30593F140E14E30CC934E0B4C"
+    },
+    {
+      "sequence": 35,
+      "source_server_id": 10137,
+      "source_client_id": 9219,
+      "target_server_id": 27981,
+      "target_client_id": 27096,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10137-carmim.png",
+      "source_sha256": "3740FB733C061400BE3DE2E989BADEBD048AFF2841B5E92A040435BA69541FC5",
+      "image_size": [
+        64,
+        512
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 200,
+      "animation_async": false,
+      "sprite_id_count": 24,
+      "sprite_id_range": [
+        345076,
+        345099
+      ],
+      "sprite_hash": "6E9543694B02B5362F1CAD23A59FD1E6"
+    },
+    {
+      "sequence": 36,
+      "source_server_id": 10138,
+      "source_client_id": 9220,
+      "target_server_id": 27982,
+      "target_client_id": 27097,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10138-carmim.png",
+      "source_sha256": "71A49514CF535493054FD190567C7A4E329C9E5AAD89AD5D5EC6258225F767A1",
+      "image_size": [
+        64,
+        512
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 200,
+      "animation_async": false,
+      "sprite_id_count": 24,
+      "sprite_id_range": [
+        345100,
+        345123
+      ],
+      "sprite_hash": "D98C1631BEFE5DA73CA854DC3B878216"
+    },
+    {
+      "sequence": 37,
+      "source_server_id": 10139,
+      "source_client_id": 9221,
+      "target_server_id": 27983,
+      "target_client_id": 27098,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10139-carmim.png",
+      "source_sha256": "C400B819EF418810D0667D58433D9A0CF3A9A2F268ACB4A15B75D9161EE71C36",
+      "image_size": [
+        64,
+        576
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 9,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 120,
+      "animation_async": false,
+      "sprite_id_count": 27,
+      "sprite_id_range": [
+        345124,
+        345150
+      ],
+      "sprite_hash": "8F0BCFF9FD40DE6A2AB92F254D9ED95B"
+    },
+    {
+      "sequence": 38,
+      "source_server_id": 10140,
+      "source_client_id": 9222,
+      "target_server_id": 27984,
+      "target_client_id": 27099,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10140-carmim.png",
+      "source_sha256": "35D4AD210400E35144F218D981B928D09AED5EA054E80B95EDB5D46896F3F4E5",
+      "image_size": [
+        64,
+        576
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 9,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 120,
+      "animation_async": false,
+      "sprite_id_count": 27,
+      "sprite_id_range": [
+        345151,
+        345177
+      ],
+      "sprite_hash": "182273111766E09DC3CA11D4C2882126"
+    },
+    {
+      "sequence": 39,
+      "source_server_id": 10141,
+      "source_client_id": 9223,
+      "target_server_id": 27985,
+      "target_client_id": 27100,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10141-carmim.png",
+      "source_sha256": "0A239CA6CE3EF8753D4E7C479CF2C6E1C5CE1DB8BDF8E978B15F45774D79B030",
+      "image_size": [
+        96,
+        192
+      ],
+      "frame_size": [
+        32,
+        64
+      ],
+      "frames": 3,
+      "layers": 1,
+      "pattern_x": 3,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 500,
+      "animation_async": true,
+      "sprite_id_count": 18,
+      "sprite_id_range": [
+        345178,
+        345195
+      ],
+      "sprite_hash": "B8C6CD792AEEBA360C51D798ACA755AA"
+    },
+    {
+      "sequence": 40,
+      "source_server_id": 10142,
+      "source_client_id": 9224,
+      "target_server_id": 27986,
+      "target_client_id": 27101,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lava-carmim-variacoes-20261214\\sid-10142-carmim.png",
+      "source_sha256": "EAAA75BE3365B232FB3094583BCBDFA964AAB1B3BDA268CEB68C1F27A375DD91",
+      "image_size": [
+        64,
+        288
+      ],
+      "frame_size": [
+        64,
+        32
+      ],
+      "frames": 3,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 3,
+      "pattern_z": 1,
+      "frame_duration_ms": 500,
+      "animation_async": true,
+      "sprite_id_count": 18,
+      "sprite_id_range": [
+        345196,
+        345213
+      ],
+      "sprite_hash": "C3732032045FD514FBF0935769B9D3BF"
+    }
+  ],
+  "xml": {
+    "source_definitions": 16,
+    "target_definitions_written": 16,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      27963,
+      27964,
+      27965,
+      27966,
+      27969,
+      27970,
+      27971,
+      27972,
+      27978,
+      27979,
+      27980,
+      27981,
+      27982,
+      27983,
+      27984,
+      27985
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 9011993,
+    "item_nodes_scanned": 2473886
+  },
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261214-230514-923860",
+    "created_at": "2026-12-14T23:05:30.394745-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261214-230514-923860",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 4985926,
+        "sha256": "48B8CC56F9F2F9765FA81D5E3FB6CB25162D24B1D74C9A8652EDC5B1F32EEE3D"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 573403619,
+        "sha256": "BDA83A26CDE8BF493D5300A377651C9D9805A5D234CE6EFD99EA92EB6C3B6EAA"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1112413,
+        "sha256": "5B8B5D74F2466C8FBA207B6DA2D32D98CECF42B0CDA1A4B663611DD19DAC3644"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 92422246,
+        "sha256": "DE2170345FD9E91F23C3E8B29D368E619E0FDFD6B011438DBD8CEBA5F5A24D55"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261214-230514-923860\\860.rar",
+        "size": 97428867,
+        "sha256": "9AA66117B3553B8C3BACE4069BE902D7606C2841F12DB6E8BC8ACD9C53DF1F0B"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261214-230514-923860\\items.rar",
+        "size": 534824,
+        "sha256": "CE1122D637DA6E2EFF2F64D47E51490C71E96BE30A63C005E26DB06BA358C8F1"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261214-230514-923860\\world.zip",
+        "size": 22161110,
+        "sha256": "18F190A00A81DB3387FACC43E2D85546C11CB9BE4BAA13FD2542AE8B2FF5809B"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "transaction_committed": true,
+  "old_dat_records_preserved": true,
+  "old_otb_nodes_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "final_validation_passed": true,
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,97 @@
+﻿TEMPOS DAS SPRITE SHEETS VERTICAIS
+
+Cada PNG tem uma coluna de quadros de 32 × 32 px. O sprite 1 fica no topo.
+Leia cada sequência de cima para baixo e repita a partir da primeira linha.
+A seta inclui os dois extremos. Por exemplo, 3 → 1 toca 3, 2 e 1.
+Quando um número volta a aparecer, reutilize o mesmo sprite do PNG.
+As pausas de quadros idênticos seguidos já estão somadas.
+
+MAÇOS DE CARTAS
+  Maço de cartas Branca.png
+  17 sprites por folha  |  2570 ms por ciclo
+
+  Sprite 1             1150 ms
+  Sprite 2             90 ms
+  Sprites 3 → 4        85 ms cada
+  Sprites 5 → 14       80 ms cada
+  Sprites 15 → 16      85 ms cada
+  Sprite 17            90 ms
+  Sprite 1             100 ms
+
+  Na virada do loop, o sprite 1 soma 1250 ms entre o fim e o início.
+
+MAÇOS DE CARTAS
+  Maço de cartas Azul.png
+  Maço de cartas Vermelha.png
+  18 sprites por folha  |  2570 ms por ciclo
+
+  Sprite 1             1150 ms
+  Sprite 2             90 ms
+  Sprites 3 → 4        85 ms cada
+  Sprites 5 → 14       80 ms cada
+  Sprites 15 → 16      85 ms cada
+  Sprite 17            90 ms
+  Sprite 18            100 ms
+
+ESSÊNCIAS FRAGMENTADAS
+  Boots Forge Essence.png
+  Gloves Forge Essence.png
+  Legs Forge Essence.png
+  Mask Forge Essence.png
+  Ring Forge Essence.png
+  Vest Forge Essence.png
+  Weapon Forge Essence.png
+  80 sprites por folha  |  11200 ms por ciclo
+
+  Sprites 1 → 79       70 ms cada
+  Sprite 80            140 ms
+  Sprites 79 → 1       70 ms cada
+
+  Na virada do loop, o sprite 1 soma 140 ms entre o fim e o início.
+
+ESSÊNCIAS FRAGMENTADAS
+  Collar Forge Essence.png
+  79 sprites por folha  |  11200 ms por ciclo
+
+  Sprite 1             140 ms
+  Sprites 2 → 78       70 ms cada
+  Sprite 79            140 ms
+  Sprites 78 → 2       70 ms cada
+  Sprite 1             140 ms
+
+  Na virada do loop, o sprite 1 soma 280 ms entre o fim e o início.
+
+ESSÊNCIAS COMPLETAS
+  Gloves Forge Essence.png
+  Weapon Forge Essence.png
+  93 sprites por folha  |  7450 ms por ciclo
+
+  Sprites 1 → 80       70 ms cada
+  Sprites 81 → 82      80 ms cada
+  Sprites 83 → 84      70 ms cada
+  Sprites 85 → 87      60 ms cada
+  Sprite 88            840 ms
+  Sprite 87            60 ms
+  Sprite 89            60 ms
+  Sprites 90 → 91      70 ms cada
+  Sprite 92            80 ms
+  Sprite 93            90 ms
+  Sprite 1             100 ms
+
+  Na virada do loop, o sprite 1 soma 170 ms entre o fim e o início.
+
+EXEMPLO
+  Carta individual.png
+  10 sprites por folha  |  1500 ms por ciclo
+
+  Sprites 1 → 9        100 ms cada
+  Sprite 10            600 ms
+
+Origem dos tempos
+Os maços usam as durações do projeto Aseprite. As essências usam os tempos
+dos quadros correspondentes nas animações originais. A volta dos fragmentos
+repete os tempos da ida em ordem inversa. Para a carta de exemplo, foi
+adotado o valor sugerido de 100 ms por quadro original.
+
+No CSV, passo é a ordem de reprodução, sprite é a posição na folha e y_px
+é a coordenada vertical em pixels, com origem em zero.

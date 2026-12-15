@@ -13617,7 +13617,7 @@
 		<attribute key="weight" value="30" />
 	</item>
 	<item id="11480" article="a" name="Chakra Guard Pill" plural="Chakra Guard Pills">
-		<attribute key="description" value="Por 60 segundos, aumenta Genjutsu em 15 no combate e reduz em 10% o chakra drenado por inimigos." />
+		<attribute key="description" value="Por 60 segundos, aumenta Genjutsu em 15 no combate e reduz em 25% o consumo de chakra das habilidades." />
 		<attribute key="weight" value="30" />
 	</item>
 	<item id="11481" article="a" name="Shunshin Pill" plural="Shunshin Pills">
@@ -13631,13 +13631,13 @@
 	<item id="11483" article="a" name="Box Juugo">
 		<attribute key="weight" value="30" />
 	</item>
-	<item id="11484" article="a" name="Box Zabuza">
+	<item id="11484" article="a" name="Nin-Amulet">
 		<attribute key="weight" value="30" />
 	</item>
-	<item id="11485" article="a" name="Magic Wall Field">
-		<attribute key="type" value="magicfield" />
+	<item id="11485" article="a" name="Isha-Amulet">
+		<attribute key="weight" value="30" />
 	</item>
-	<item id="11486" article="a" name="Box Sarada">
+	<item id="11486" article="a" name="Goju-Amulet">
 		<attribute key="weight" value="30" />
 	</item>
 	<item id="11945" article="a" name="..."/>
@@ -18103,6 +18103,7 @@
 	</item>
 	<!-- beds end -->
 
+	<item id="17961" article="a" name="Caixa de Empurrar" />
 	<item fromid="17993" toid="18005" article="a" name="Sign">
 		<attribute key="writeable" value="1" />
 		<attribute key="maxTextLen" value="1024" />
@@ -19555,11 +19556,11 @@
 	</item>
 	<item id="14615" name="Sardinha" />
 	<item id="14616" name="TP Home" />
-	<item id="14617" name="TP Iwa" />
-	<item id="14618" name="TP Kiri" />
-	<item id="14619" name="TP Konoha" />
-	<item id="14620" name="TP Kumo" />
-	<item id="14621" name="TP Suna" />
+	<item id="14617" name="Pergaminho de Retorno a Iwa"><attribute key="description" value="Transporta o usuário para Iwagakure, a Vila Oculta da Pedra. Requer 5 segundos de preparação, sem movimento ou combate. Consumido após o teleporte. Cooldown compartilhado com todos os pergaminhos de TP: 2 horas para contas comuns e 1 hora para VIP." /></item>
+	<item id="14618" name="Pergaminho de Retorno a Kiri"><attribute key="description" value="Transporta o usuário para Kirigakure, a Vila Oculta da Névoa. Requer 5 segundos de preparação, sem movimento ou combate. Consumido após o teleporte. Cooldown compartilhado com todos os pergaminhos de TP: 2 horas para contas comuns e 1 hora para VIP." /></item>
+	<item id="14619" name="Pergaminho de Retorno a Konoha"><attribute key="description" value="Transporta o usuário para Konohagakure, a Vila Oculta da Folha. Requer 5 segundos de preparação, sem movimento ou combate. Consumido após o teleporte. Cooldown compartilhado com todos os pergaminhos de TP: 2 horas para contas comuns e 1 hora para VIP." /></item>
+	<item id="14620" name="Pergaminho de Retorno a Kumo"><attribute key="description" value="Transporta o usuário para Kumogakure, a Vila Oculta da Nuvem. Requer 5 segundos de preparação, sem movimento ou combate. Consumido após o teleporte. Cooldown compartilhado com todos os pergaminhos de TP: 2 horas para contas comuns e 1 hora para VIP." /></item>
+	<item id="14621" name="Pergaminho de Retorno a Suna"><attribute key="description" value="Transporta o usuário para Sunagakure, a Vila Oculta da Areia. Requer 5 segundos de preparação, sem movimento ou combate. Consumido após o teleporte. Cooldown compartilhado com todos os pergaminhos de TP: 2 horas para contas comuns e 1 hora para VIP." /></item>
 	<item id="14622" name="Peixe-Gato" />
 	<item id="14623" name="Prata" />
 	<item id="14624" name="Cobre" />
@@ -20280,24 +20281,24 @@
 	<item id="26937" article="a" name="Chave de Ouro da Serpente" plural="Chaves de Ouro da Serpente">
 		<attribute key="description" value="Chave utilizada para abrir um dos covis do Orochimaru." />
 	</item>
-	<item id="26938" article="a" name="Boots Forge Essence" plural="Black cloths">
-		<attribute key="description" value="Tecido negro usado na fabricação de roupas e equipamentos." />
+	<item id="26938" article="a" name="Boots Forge Essence" plural="Boots Forge Essences">
+		<attribute key="description" value="Essência de forja obtida ao desintegrar calçados." />
 		<attribute key="market" value="1" />
 	</item>
-	<item id="26939" article="a" name="Collar Forge Essence" plural="Black cloths">
-		<attribute key="description" value="Tecido negro usado na fabricação de roupas e equipamentos." />
+	<item id="26939" article="a" name="Collar Forge Essence" plural="Collar Forge Essences">
+		<attribute key="description" value="Essência de forja obtida ao desintegrar colares." />
 		<attribute key="market" value="1" />
 	</item>
-	<item id="26940" article="a" name="Ring Forge Essence" plural="Black cloths">
-		<attribute key="description" value="Tecido negro usado na fabricação de roupas e equipamentos." />
+	<item id="26940" article="a" name="Ring Forge Essence" plural="Ring Forge Essences">
+		<attribute key="description" value="Essência de forja obtida ao desintegrar anéis." />
 		<attribute key="market" value="1" />
 	</item>
-	<item id="26941" article="a" name="Gloves Forge Essence" plural="Black cloths">
-		<attribute key="description" value="Tecido negro usado na fabricação de roupas e equipamentos." />
+	<item id="26941" article="a" name="Gloves Forge Essence" plural="Gloves Forge Essences">
+		<attribute key="description" value="Essência de forja obtida ao desintegrar luvas." />
 		<attribute key="market" value="1" />
 	</item>
-	<item id="26942" article="a" name="Weapon Forge Essence" plural="Black cloths">
-		<attribute key="description" value="Tecido negro usado na fabricação de roupas e equipamentos." />
+	<item id="26942" article="a" name="Weapon Forge Essence" plural="Weapon Forge Essences">
+		<attribute key="description" value="Essência de forja obtida ao desintegrar armas." />
 		<attribute key="market" value="1" />
 	</item>
 	<item id="26943" article="a" name="Isha Talisman" plural="Isha Talismans">
@@ -20319,11 +20320,11 @@
 	<item id="26948" article="an" name="Project EXP Potion 30%">
 		<attribute key="weight" value="100" />
 	</item>
-	<item id="26949" article="a" name="Teleport Scroll Konoha"><attribute key="description" value="Leva ao TC de Konoha. Consumido no uso." /></item>
-	<item id="26950" article="a" name="Teleport Scroll Sunagakure"><attribute key="description" value="Leva ao TC de Sunagakure. Consumido no uso." /></item>
-	<item id="26951" article="a" name="Teleport Scroll Iwagakure"><attribute key="description" value="Leva ao TC de Iwagakure. Consumido no uso." /></item>
-	<item id="26952" article="a" name="Teleport Scroll Kumogakure"><attribute key="description" value="Leva ao TC de Kumogakure. Consumido no uso." /></item>
-	<item id="26953" article="a" name="Teleport Scroll Kirigakure"><attribute key="description" value="Leva ao TC de Kirigakure. Consumido no uso." /></item>
+	<item id="26949" article="a" name="Pergaminho de Retorno a Konoha"><attribute key="description" value="Transporta o usuário para Konohagakure, a Vila Oculta da Folha. Requer 5 segundos de preparação, sem movimento ou combate. Consumido após o teleporte. Cooldown compartilhado com todos os pergaminhos de TP: 2 horas para contas comuns e 1 hora para VIP." /></item>
+	<item id="26950" article="a" name="Pergaminho de Retorno a Suna"><attribute key="description" value="Transporta o usuário para Sunagakure, a Vila Oculta da Areia. Requer 5 segundos de preparação, sem movimento ou combate. Consumido após o teleporte. Cooldown compartilhado com todos os pergaminhos de TP: 2 horas para contas comuns e 1 hora para VIP." /></item>
+	<item id="26951" article="a" name="Pergaminho de Retorno a Iwa"><attribute key="description" value="Transporta o usuário para Iwagakure, a Vila Oculta da Pedra. Requer 5 segundos de preparação, sem movimento ou combate. Consumido após o teleporte. Cooldown compartilhado com todos os pergaminhos de TP: 2 horas para contas comuns e 1 hora para VIP." /></item>
+	<item id="26952" article="a" name="Pergaminho de Retorno a Kumo"><attribute key="description" value="Transporta o usuário para Kumogakure, a Vila Oculta da Nuvem. Requer 5 segundos de preparação, sem movimento ou combate. Consumido após o teleporte. Cooldown compartilhado com todos os pergaminhos de TP: 2 horas para contas comuns e 1 hora para VIP." /></item>
+	<item id="26953" article="a" name="Pergaminho de Retorno a Kiri"><attribute key="description" value="Transporta o usuário para Kirigakure, a Vila Oculta da Névoa. Requer 5 segundos de preparação, sem movimento ou combate. Consumido após o teleporte. Cooldown compartilhado com todos os pergaminhos de TP: 2 horas para contas comuns e 1 hora para VIP." /></item>
 	<item id="26954" article="a" name="Teleport Scroll Nami no Kuni"><attribute key="description" value="Leva ao TC de Nami no Kuni. Consumido no uso." /></item>
 	<item id="26955" article="a" name="Fast Pill" plural="Simple Life Potions">
 		<attribute key="market" value="1" />
@@ -20341,17 +20342,17 @@
 		<attribute key="weight" value="1300" />
 	  <attribute key="description" value="Um volume que reúne informações históricas sobre as cinco grandes vilas ninja. Pertence à biblioteca de Yumi."/>
 </item>
-	<item id="26959" article="a" name="Pintura Incompleta I">
+	<item id="26959" article="a" name="Referência Incompleta I">
 		<attribute key="weight" value="1300" />
-	  <attribute key="description" value="Emiko — Monumento Hokage. Apar?ncia provis?ria para valida??o da miss?o."/>
+	  <attribute key="description" value="Uma referência de paisagem de Emiko. Clique com o botão direito para observá-la. Abra a referência no local retratado para completá-la."/>
 </item>
-	<item id="26960" article="a" name="Pintura Incompleta II">
+	<item id="26960" article="a" name="Referência Incompleta II">
 		<attribute key="weight" value="1300" />
-	  <attribute key="description" value="Emiko — Prédio Hokage. Apar?ncia provis?ria para valida??o da miss?o."/>
+	  <attribute key="description" value="Uma referência de paisagem de Emiko. Clique com o botão direito para observá-la. Abra a referência no local retratado para completá-la."/>
 </item>
-	<item id="26961" article="a" name="Pintura Incompleta III">
+	<item id="26961" article="a" name="Referência Incompleta III">
 		<attribute key="weight" value="1300" />
-	  <attribute key="description" value="Emiko — Cemitério. Apar?ncia provis?ria para valida??o da miss?o."/>
+	  <attribute key="description" value="Uma referência de paisagem de Emiko. Clique com o botão direito para observá-la. Abra a referência no local retratado para completá-la."/>
 </item>
 	<item id="26962" article="a" name="Baú Amaldiçoado">
 	  <attribute key="description" value="Velho Pescador — recipiente da missão. Apar?ncia provis?ria para valida??o da miss?o."/>
@@ -20426,20 +20427,20 @@
 		<attribute key="description" value="Mayu — item-chave permanente do Codex. Apar?ncia provis?ria para valida??o da miss?o."/>
 		<attribute key="weight" value="30" />
 	</item>
-	<item id="26981" article="a" name="Scrap Cloth" plural="Black cloths">
-		<attribute key="description" value="Tecido negro usado na fabricação de roupas e equipamentos." />
+	<item id="26981" article="a" name="Scrap Cloth" plural="Scrap Cloths">
+		<attribute key="description" value="Retalhos de tecido obtidos ao desintegrar equipamentos dropáveis." />
 		<attribute key="market" value="1" />
 	</item>
-	<item id="26982" article="a" name="Mask Forge Essence" plural="Black cloths">
-		<attribute key="description" value="Tecido negro usado na fabricação de roupas e equipamentos." />
+	<item id="26982" article="a" name="Mask Forge Essence" plural="Mask Forge Essences">
+		<attribute key="description" value="Essência de forja obtida ao desintegrar máscaras." />
 		<attribute key="market" value="1" />
 	</item>
-	<item id="26983" article="a" name="Vest Forge Essence" plural="Black cloths">
-		<attribute key="description" value="Tecido negro usado na fabricação de roupas e equipamentos." />
+	<item id="26983" article="a" name="Vest Forge Essence" plural="Vest Forge Essences">
+		<attribute key="description" value="Essência de forja obtida ao desintegrar coletes." />
 		<attribute key="market" value="1" />
 	</item>
-	<item id="26984" article="a" name="Legs Forge Essence" plural="Black cloths">
-		<attribute key="description" value="Tecido negro usado na fabricação de roupas e equipamentos." />
+	<item id="26984" article="a" name="Legs Forge Essence" plural="Legs Forge Essences">
+		<attribute key="description" value="Essência de forja obtida ao desintegrar peças para as pernas." />
 		<attribute key="market" value="1" />
 	</item>
 <item id="26985" article="an" name="Archway" />
@@ -21403,4 +21404,229 @@
 	<item id="27792" article="uma" name="Fenda Magmática Resfriada">
 		<attribute key="description" value="Uma fenda magmática temporariamente apagada pela água." />
 	</item>
+	<item id="27793" article="a" name="Referência Completa I">
+		<attribute key="weight" value="1300" />
+	  <attribute key="description" value="Uma referência de Emiko com o local confirmado. Clique com o botão direito para rever a paisagem. Entregue as três Referências Completas a Emiko."/>
+</item>
+	<item id="27794" article="a" name="Referência Completa II">
+		<attribute key="weight" value="1300" />
+	  <attribute key="description" value="Uma referência de Emiko com o local confirmado. Clique com o botão direito para rever a paisagem. Entregue as três Referências Completas a Emiko."/>
+</item>
+	<item id="27795" article="a" name="Referência Completa III">
+		<attribute key="weight" value="1300" />
+	  <attribute key="description" value="Uma referência de Emiko com o local confirmado. Clique com o botão direito para rever a paisagem. Entregue as três Referências Completas a Emiko."/>
+</item>
+	<item id="27796" article="um" name="Presente de Natal">
+		<attribute key="description" value="Só pode abrir no Natal." />
+	</item>
+	<item id="27797" article="um" name="Presente de Natal">
+		<attribute key="description" value="Só pode abrir no Natal." />
+	</item>
+	<item id="27798" article="um" name="Presente de Natal">
+		<attribute key="description" value="Só pode abrir no Natal." />
+	</item>
+	<item id="27799" article="um" name="Montinho de Neve">
+		<attribute key="description" value="A primeira neve do ano." />
+	</item>
+	<item id="27800" article="um" name="Cordão de Pisca-Pisca">
+		<attribute key="description" value="Luzinhas de Natal." />
+	</item>
+	<item id="27801" article="um" name="Cordão de Pisca-Pisca">
+		<attribute key="description" value="Luzinhas de Natal." />
+	</item>
+	<item id="27802" name="neve" />
+	<item id="27803" name="neve" />
+	<item id="27804" name="neve" />
+	<item id="27805" name="neve" />
+	<item id="27806" name="neve" />
+	<item id="27807" name="neve" />
+	<item id="27808" name="neve" />
+	<item id="27809" name="neve" />
+	<item id="27810" name="neve" />
+	<item id="27811" name="specialjump" />
+	<item id="27812" name="specialjump" />
+	<item id="27813" name="specialjump" />
+	<item id="27814" name="specialjump" />
+	<item id="27815" name="roof" />
+	<item id="27816" name="specialjump" />
+	<item id="27817" name="roof" />
+	<item id="27818" name="roof" />
+	<item id="27819" name="roof" />
+	<item id="27820" name="roof" />
+	<item id="27821" name="roof" />
+	<item id="27822" name="roof" />
+	<item id="27823" name="roof" />
+	<item id="27824" name="roof" />
+	<item id="27825" name="specialjump" />
+	<item id="27826" name="specialjump" />
+	<item id="27827" name="specialjump" />
+	<item id="27828" name="specialjump" />
+	<item id="27829" name="roof" />
+	<item id="27830" name="specialjump" />
+	<item id="27831" name="roof" />
+	<item id="27832" name="roof" />
+	<item id="27833" name="roof" />
+	<item id="27834" name="roof" />
+	<item id="27835" name="roof" />
+	<item id="27836" name="roof" />
+	<item id="27837" name="roof" />
+	<item id="27838" name="specialjump" />
+	<item id="27839" name="specialjump" />
+	<item id="27840" name="specialjump" />
+	<item id="27841" name="specialjump" />
+	<item id="27842" name="roof" />
+	<item id="27843" name="specialjump" />
+	<item id="27844" name="roof" />
+	<item id="27845" name="roof" />
+	<item id="27846" name="roof" />
+	<item id="27847" name="roof" />
+	<item id="27848" name="roof" />
+	<item id="27849" name="roof" />
+	<item id="27850" name="roof" />
+	<item id="27851" name="roof" />
+	<item id="27852" name="specialjump" />
+	<item id="27853" name="specialjump" />
+	<item id="27854" name="specialjump" />
+	<item id="27855" name="specialjump" />
+	<item id="27856" name="roof" />
+	<item id="27857" name="specialjump" />
+	<item id="27858" name="roof" />
+	<item id="27859" name="roof" />
+	<item id="27860" name="roof" />
+	<item id="27861" name="roof" />
+	<item id="27862" name="roof" />
+	<item id="27863" name="roof" />
+	<item id="27864" name="specialjump" />
+	<item id="27865" name="specialjump" />
+	<item id="27866" name="specialjump" />
+	<item id="27867" name="specialjump" />
+	<item id="27868" name="roof" />
+	<item id="27869" name="specialjump" />
+	<item id="27870" name="roof" />
+	<item id="27871" name="roof" />
+	<item id="27872" name="roof" />
+	<item id="27873" name="roof" />
+	<item id="27874" name="roof" />
+	<item id="27875" name="roof" />
+	<item id="27876" name="roof" />
+	<item id="27877" name="roof" />
+	<item id="27878" name="specialjump" />
+	<item id="27879" name="specialjump" />
+	<item id="27880" name="specialjump" />
+	<item id="27881" name="specialjump" />
+	<item id="27882" name="roof" />
+	<item id="27883" name="specialjump" />
+	<item id="27884" name="roof" />
+	<item id="27885" name="roof" />
+	<item id="27886" name="roof" />
+	<item id="27887" name="roof" />
+	<item id="27888" name="roof" />
+	<item id="27889" name="roof" />
+	<item id="27890" name="roof" />
+	<item id="27891" article="uma" name="Árvore de Natal">
+		<attribute key="description" value="Enfeitada pela vila inteira. Feliz Natal!" />
+	</item>
+	<item id="27892" article="um" name="Boneco de Neve">
+		<attribute key="description" value="Alguém caprichou no gorro." />
+	</item>
+	<item id="27893" article="uma" name="Pilha de Presentes">
+		<attribute key="description" value="Só pode abrir no Natal." />
+	</item>
+<item id="27894" article="a" name="Green tree" />
+	<item id="27895" article="a" name="Green tree" />
+<item id="27896" article="a" name="Green tree" />
+<item id="27897" article="a" name="Green tree" />
+	<item id="27898" article="a" name="Green tree" />
+<item id="27901" article="a" name="Trollhair plants" />
+<item id="27902" article="a" name="Plant's hedge" />
+<item id="27903" name="Grass Bush" />
+<item id="27904" name="Grass Bush" />
+<item id="27905" name="Grass Bush" />
+<item id="27906" name="Grass Bush" />
+<item id="27911" article="a" name="Railing" />
+<item id="27912" article="a" name="Railing" />
+	<item id="27913" article="a" name="Day Lampost">
+		<attribute key="duration" value="6600" />
+		<attribute key="decayTo" value="20637" />
+	</item>
+<item id="27914" article="uma" name="Placa de Pressão de Fogo Levantada">
+		<attribute key="description" value="It seems to be a switch." />
+	</item>
+<item id="27915" article="uma" name="Placa de Pressão de Fogo Descendo">
+		<attribute key="description" value="It seems to be a switch." />
+	</item>
+<item id="27916" article="uma" name="Placa de Pressão de Fogo Pressionada">
+		<attribute key="description" value="It seems to be a switch." />
+	</item>
+<item id="27917" article="uma" name="Placa de Pressão de Fogo Subindo">
+		<attribute key="description" value="It seems to be a switch." />
+	</item>
+<item id="27918" article="uma" name="Saída Horizontal da Armadilha de Fogo" />
+<item id="27919" article="uma" name="Saída Vertical da Armadilha de Fogo" />
+	<item id="27920" article="um" name="Pilar de Madeira" />
+	<item id="27921" article="um" name="Totem com Fogo" />
+	<item id="27922" article="um" name="Token Natalino" plural="Tokens Natalinos">
+	</item>
+	<item id="27923" article="uma" name="Mochila Natalina" plural="Mochilas Natalinas">
+		<attribute key="containerSize" value="30" />
+		<attribute key="slotType" value="backpack" />
+	</item>
+<item id="27924" article="uma" name="Parede de Magma Horizontal" />
+<item id="27925" article="uma" name="Parede de Magma Vertical" />
+<item id="27926" article="um" name="Canto de Parede de Magma" />
+<item id="27927" article="uma" name="Extremidade Horizontal de Parede de Magma" />
+<item id="27928" article="uma" name="Extremidade Vertical de Parede de Magma" />
+	<item id="27929" article="a" name="Naruto Fragment">
+		<attribute key="description" value="Fragmento de personagem de Naruto." />
+		<attribute key="marketInfo" value="Character" />
+		<attribute key="market" value="1" />
+	</item>
+	<item id="27930" article="a" name="Sasuke Fragment">
+		<attribute key="description" value="Fragmento de personagem de Sasuke." />
+		<attribute key="marketInfo" value="Character" />
+		<attribute key="market" value="1" />
+	</item>
+	<item id="27931" article="a" name="Sakura Fragment">
+		<attribute key="description" value="Fragmento de personagem de Sakura." />
+		<attribute key="marketInfo" value="Character" />
+		<attribute key="market" value="1" />
+	</item>
+	<item id="27932" article="a" name="Shikamaru Fragment">
+		<attribute key="description" value="Fragmento de personagem de Shikamaru." />
+		<attribute key="marketInfo" value="Character" />
+		<attribute key="market" value="1" />
+	</item>
+	<item id="27933" article="a" name="Choji Fragment">
+		<attribute key="description" value="Fragmento de personagem de Choji." />
+		<attribute key="marketInfo" value="Character" />
+		<attribute key="market" value="1" />
+	</item>
+	<item id="27935" article="a" name="Wall" />
+	<item id="27936" article="a" name="Wall" />
+	<item id="27937" article="a" name="Wall" />
+	<item id="27938" article="a" name="Wall" />
+	<item id="27939" article="a" name="Wall" />
+	<item id="27940" article="a" name="Wall" />
+	<item id="27941" article="a" name="Wall" />
+	<item id="27942" article="a" name="Wall" />
+	<item id="27943" article="a" name="Wall" />
+	<item id="27944" article="a" name="Wall" />
+	<item id="27945" article="a" name="Wall" />
+	<item id="27946" article="a" name="Wall" />
+	<item id="27963" article="a" name="Wall" />
+	<item id="27964" article="a" name="Wall" />
+	<item id="27965" article="a" name="Wall" />
+	<item id="27966" article="a" name="Wall" />
+	<item id="27969" article="a" name="Wall" />
+	<item id="27970" article="a" name="Wall" />
+	<item id="27971" article="a" name="Wall" />
+	<item id="27972" article="a" name="Wall" />
+	<item id="27978" article="a" name="Wall" />
+	<item id="27979" article="a" name="Wall" />
+	<item id="27980" article="a" name="Wall" />
+	<item id="27981" article="a" name="Wall" />
+	<item id="27982" article="a" name="Wall" />
+	<item id="27983" article="a" name="Wall" />
+	<item id="27984" article="a" name="Wall" />
+	<item id="27985" article="a" name="Wall" />
 </items>

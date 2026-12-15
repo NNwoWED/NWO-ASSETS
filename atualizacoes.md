@@ -1,5 +1,123 @@
 # Atualizacoes
 
+## 14/12/2026 - Variações da lava carmim
+
+- Importados 40 itens nos SIDs 27947–27986 / CIDs 27062–27101, incluindo 11 pisos bloqueantes e 29 fissuras, transições e detalhes. O piso 27934 permanece como a variante carmim do SID 10144.
+- As folhas preservam transparência, quadros, padrões, propriedades e ritmos das referências. Os SIDs 27983 e 27984 mantêm a animação de ida e volta.
+- Reexportação conferida pixel a pixel, mapa oficial preservado e sincronização de 37 destinos aprovada. PNGs originais, folhas importadas e manifestos em `importados/lava-carmim-variacoes-20261214/`. Relatórios `import-variacoes-lava-carmim-20261214.json`, `verify-variacoes-lava-carmim-20261214.json` e `sync-runtime-variacoes-lava-carmim-20261214.json`.
+- Backups em `versions/20261214-230514-923860/`, `versions/20261214-230616-819838/` e `versions/20261214-230709-446247/`.
+
+## 14/12/2026 - Figurinha Rara amarela
+
+- Substituída a aparência da Figurinha Rara (SID 27728 / CID 26843) por `Maço_de_cartas_Amarela.png`. A animação de 18 quadros de 32 × 32 segue o ciclo de 2.570 ms dos maços azul e vermelho.
+- IDs, definição XML e propriedades de movimentação e coleta preservados. O bit de animação no OTB foi ativado. A reexportação confere com a folha fornecida e a validação profunda e a sincronização dos 37 destinos foram aprovadas.
+- Fonte, versão anterior da sprite e manifesto em `importados/figurinha-rara-amarela-20261214/`. Backup em `versions/20261214-223456-508022/`. Relatórios `import-figurinha-rara-amarela-20261214.json`, `verify-figurinha-rara-amarela-20261214.json` e `sync-runtime-figurinha-rara-amarela-20261214.json`.
+
+## 14/12/2026 - Padrão XY nas paredes de magma
+
+- SIDs 27924 e 27925 / CIDs 27039 e 27040 passaram ao padrão `X=3`, `Y=3`, `Z=1`. As três aparências de 64 × 64 alternam na ordem ABC, BCA e CAB nas linhas consecutivas. O SPR e as propriedades dos itens foram preservados.
+- A reexportação corresponde à prévia aprovada. Validação profunda e sincronização com verificação dos destinos aprovadas. Fontes e manifesto em `importados/paredes-magma-patterns-20261214/`, backup em `versions/20261214-203938-737385/` e relatórios `repair-patterns-paredes-magma-20261214.json`, `verify-patterns-paredes-magma-20261214.json` e `sync-runtime-patterns-paredes-magma-20261214.json`.
+
+## 14/12/2026 - Lava carmim e bordas
+
+- Piso baseado no SID 10144 cadastrado no SID 27934 / CID 27049. O recolor carmim aprovado tem 20 quadros de 32 × 32 a 150 ms e bloqueia passagem no cliente (`unpassable`) e no servidor (`block_solid`).
+- As 12 bordas e quinas SIDs 10100–10111 foram clonadas para 27935–27946 / CIDs 27050–27061 na mesma ordem. Mantêm propriedades, transparência, padrões e 10 quadros a 150 ms.
+- Pixels reexportados e mapa oficial conferidos. Validação profunda e sincronização de 37 destinos aprovadas. Fontes e manifestos em `importados/lava-carmim-20261214/`; relatórios `import-bordas-lava-carmim-20261214.json`, `import-piso-lava-carmim-20261214.json`, `verify-lava-carmim-20261214.json` e `sync-runtime-lava-carmim-20261214.json` em `reports/`.
+- Backups dos ajustes finais em `versions/20261214-201617-271621/` e `versions/20261214-201719-678514/`.
+
+## 14/12/2026 - Ritmo dos indicadores de missão
+
+- Efeitos 3445, 3446 e 3447 com quatro quadros de 120 ms, mantendo os ciclos originais. Versão 20261214-152534-720220. Relatórios em `reports/*npc-120ms-20261214.json`.
+
+## 14/12/2026 - Efeito +UP
+
+- Adicionado o Effect ID 3497 com texto +UP. A folha de 96 × 1152 mantém 12 quadros de 96 × 96 a 75 ms, com a opacidade, o deslocamento e o loop do efeito 1243.
+- Os pixels reexportados correspondem à folha aprovada. A validação profunda e a sincronização de 37 destinos passaram. O Effect ID 1243 foi preservado.
+- PNGs e manifesto em `importados/efeito-up-20261214/`. Backup validado em `versions/20261214-022654-040335/`. Relatórios `import-efeito-up-20261214.json`, `validation-efeito-up-20261214.json` e `sync-runtime-efeito-up-20261214.json` em `reports/`.
+
+## 12/12/2026 - Fragmentos de Naruto, Sasuke, Sakura, Shikamaru e Choji
+
+- Cadastrados os cinco fragmentos empilháveis de inventário nos SIDs 27929 a 27933 e CIDs 27044 a 27048. Os PNGs estáticos de 32 x 32 px usam as propriedades DAT e OTB do Kabuto Fragment (17241/16356).
+- Os pixels reexportados correspondem aos originais e o mapa canônico manteve seu hash. A validação profunda e a sincronização de 37 destinos foram aprovadas.
+- PNGs e manifesto em `importados/fragmentos-iniciais-20261212/`. Versão anterior `20261212-055407-387763`. Relatórios em `reports/import-fragmentos-iniciais-20261212.json`, `reports/verify-fragmentos-iniciais-20261212.json` e `reports/sync-runtime-fragmentos-iniciais-20261212.json`.
+
+## 12/12/2026 - Lote restante de itens, efeitos e projétil
+
+- Adicionados os SIDs 27914 a 27928 e CIDs 27029 a 27043. O Token Natalino 27922 usa a Kurama Silver Coin como base. A Mochila Natalina 27923 usa a mochila 1988 e tem 30 espaços. O Totem com Fogo 27921 usa o SID 1486 e mantém sua luz, elevação e animação de 75 ms por quadro.
+- Substituída a arte da Tinta 11525. Adicionados os efeitos de areia 3493 a 3496 e o projétil 111. Ferrão 207, efeito do boss 3467 e tubarão 1481 identificados como duplicatas.
+- Os originais, manifestos e arquivos preparados foram arquivados em importados/restantes-20261212/. A validação profunda e a sincronização dos assets foram concluídas com o mapa canônico preservado.
+- Versões de backup: 20261212-040111-672707, 20261212-040208-412009, 20261212-040306-590766, 20261212-040359-558324.
+
+## 12/12/2026 - Forge Essences e figurinhas animadas
+
+- Substituídas as oito Forge Essences e as figurinhas Comum (27726), Incomum (27727) e Muito Rara (27729). A Figurinha Rara (27728) manteve a arte laranja. Foram preservados os IDs e as regras dos itens.
+- Importados 692 sprites para 1.324 passos com os tempos de Sequencias.csv. Quadros repetidos reutilizam o mesmo Sprite ID. Validação de pixels, durações e cópias concluída.
+- Versão anterior em versions/20261212-032428-175793/. PNGs e manifesto em importados/animados-20261212/. Relatórios import-animados-20261212.json, verify-animados-20261212.json e sync-runtime-animados-20261212.json em reports/.
+
+## 12/12/2026 - Assets de Natal da viper-sistemas
+
+- Foram adicionados 118 itens com SIDs 27796 a 27913 e CIDs 26911 a 27028. A árvore, o boneco de neve e a pilha de presentes ficaram em 27891, 27892 e 27893.
+- Os 1.856 sprites foram anexados depois do último Sprite ID da main. As aparências antigas, as propriedades, os quadros e os pixels foram conferidos.
+- Origem e manifesto em importados/natal-viper-20261212/. Auditoria em reports/import-natal-viper-main-20261212.json, reports/verify-natal-viper-main-20261212.json e reports/sync-runtime-natal-viper-main-20261212.json.
+
+## 11/12/2026 - Textos do Scrap Cloth e das Forge Essences
+
+- Corrigidos os plurais e as descrições do Scrap Cloth e das oito Forge Essences no XML canônico e no catálogo gerado do servidor.
+- A validação profunda passou sem erros ou avisos. A sincronização verificou 37 destinos, com atualização do XML no servidor, RME e NWO-STUDIO. A versão anterior é 20261211-075244-421927.
+- Relatórios em reports/desintegracao-textos-20261211.json, reports/validation-final-desintegracao-textos-20261211.json e reports/sync-runtime-desintegracao-textos-20261211.json.
+
+## 11/12/2026 - Scrap Cloth e Forge Essences
+
+- Substituída a aparência do Scrap Cloth no SID 26981 / CID 26096, em 32 × 32 estático. As oito Forge Essences receberam folhas verticais de 32 × 192 com seis quadros de 32 × 32 a 100 ms. Os IDs, propriedades e modos de animação foram preservados.
+- Originais, folhas importadas e manifesto em importados/desintegracao-20261211/. Backup imutável em versions/20261211-074410-002418/. As nove aparências reexportadas coincidem pixel a pixel com as folhas aprovadas.
+- A cópia operacional do mapa foi alinhada ao OTBM oficial preservando o arquivo do servidor. A validação profunda passou sem erros ou avisos. A sincronização conferiu 37 destinos por SHA-256 e testou três RARs.
+- Relatórios em reports/import-desintegracao-20261211.json, reports/verify-pixels-desintegracao-20261211.json, reports/validation-final-desintegracao-20261211.json e reports/sync-runtime-desintegracao-20261211.json.
+
+## 10/12/2026 - Referências Completas de Emiko
+
+- Importada a sprite estática pintura completa.png, 32 × 32, nos SIDs 27793–27795 e CIDs 26908–26910. Foram clonadas as propriedades de 26959–26961, renomeados para Referência Incompleta I, II e III.
+- Fonte original, arquivos usados na importação e manifesto em importados/emiko-referencias-20261210/. Versão imutável anterior em versions/20261210-024212-378176/.
+- Pixels e SpriteHash conferidos. Validação final e sincronização de 37 destinos aprovadas. Relatórios em reports/import-emiko-referencias-20261210.json, reports/validation-emiko-referencias-20261210.json e reports/sync-runtime-emiko-referencias-20261210.json.
+
+## 10/12/2026 - Saída alternativa de O Caminho Silencioso
+
+- Rope Spot SID 384 adicionado ao SQM (2725, 840, 8) no mapa oficial. A pilha original e a flag da área foram mantidas.
+- Versão anterior imutável 20261210-022051-015642. Mapa sincronizado com o servidor e o NWO-STUDIO. O mapanovo.zip do servidor contém somente o OTBM atualizado, com SHA-256 d22b97212b06cfa6a941d384f297cef16edf6bbf02f37bc5db27922745e37b99.
+- Relatórios em reports/position-before-silent-rope-20261210.json, reports/position-after-silent-rope-20261210.json e reports/sync-runtime-silent-rope-20261210.json.
+
+## 08/12/2026 - Lote de efeitos da pasta sprites
+
+- Importados 45 efeitos nos IDs 3448 a 3492, com 100 ms por quadro. A folha de dash foi separada em quatro direcoes. As folhas da Bala de Ar tiveram somente margens transparentes ajustadas, com compensacao de ancoragem.
+- O Tubarao corresponde ao efeito 1481 ja existente.
+- Originais, folhas preparadas e manifesto em `importados/efeitos-20261208/`. Versao imutavel `versions/20261208-173820-092362/`.
+- Relatorios `npc-effect-batch-inventory-20261208.json`, `import-effects-batch-20261208.json`, `validation-effects-batch-20261208.json` e `sync-runtime-effects-batch-20261208.json`.
+
+
+## 08/12/2026 - Indicadores de missao nos NPCs
+
+- Novos Effect IDs 3445 (exclamacao), 3446 (interrogacao cinza) e 3447 (interrogacao dourada).
+- Cada efeito tem quatro frames de 96x96, com 100 ms por frame. A exclamacao e o cinza repetem, e o dourado tem um ciclo.
+- Fontes e manifesto em `importados/npc-quest-effects-20261208/`. Backup validado em `versions/20261208-171117-082067/`.
+- Relatorios `import-npc-quest-effects-20261208.json`, `validation-npc-quest-effects-20261208.json` e `sync-runtime-npc-quest-effects-20261208.json`.
+
+
+## 07/12/2026 - Pergaminhos de Kiri e efeitos das Pills
+
+- Pergaminho de Retorno a Kiri: SID 14618 / CID 13739 e SID 26953 / CID 26068, com nome e descricao de uso atualizados.
+- Chakra Guard Pill: SID 11480 / CID 10596, com a reducao de 25% no custo de chakra das habilidades descrita no XML.
+- Vitality Pill: SID 11479 / CID 10595, com as propriedades de item empilhavel e de uso direto verificadas no DAT/OTB.
+- Os efeitos 891, 892, 894 e 897 foram configurados para repetir enquanto anexados. Cada ciclo tem oito frames de 100 ms.
+- Preservados os cadastros de Nin-Amulet, Isha-Amulet e Goju-Amulet ja publicados no XML do servidor (SIDs 11484 a 11486).
+- Relatorios: validation-development-corrections-20261207.json e sync-runtime-development-corrections-20261207.json.
+
+## 03/12/2026 - Recast cancelavel do E1 do Neji
+
+- Confirmado que os Effect IDs 2010 e 2013 nao eram usados por spells, helpers ou configuracoes de efeitos do servidor e dos clients; ocorrencias numericas em itens, storages, outfits e sons pertencem a namespaces distintos.
+- O efeito longo 2009 foi dividido em inicio (2009, 4 frames), loop (2010, 3 frames) e encerramento (2013, 3 frames), todos com 100 ms por frame e `effect-displacement: 84 83`; o efeito 2010 foi configurado com `isLoop`.
+- O E1 do Neji pode ser recastado depois de 1 segundo para cancelar o visual, self-snare, imunidade, reflect e pulsos pendentes. O encerramento natural continua ocorrendo em 5 segundos.
+- Backup imutavel: `versions/20261203-050654-163055/`. Fontes, manifesto e efeito 2009 original de 51 frames: `importados/neji-e1-effects-20261203/`.
+- Relatorios: `reports/import-neji-e1-effects-dry-run.json`, `reports/import-neji-e1-effects.json`, `reports/export-neji-e1-effects-after.json`, `reports/validation-neji-e1-effects-final.json` e `reports/sync-runtime-neji-e1-effects.json`.
+
 ## 01/12/2026 - Descricao da Vitality Pill
 
 - A descricao do SID 11479 / CID 10595 informa +15 de Medicine em combate por 60 segundos e a reducao da penalidade de cura por sangramento de 50% para 40%.
@@ -440,6 +558,97 @@ Retiradas dez portas compartilhadas na área x2712-2766/y856-896/z8, substituíd
 
 Fluxo dirigido ampliado com `item_removals`: remoções exatas de nós simples, com auditoria que rejeita alterações de flags, atributos ou outros objetos. Sincronização aceita `expected_server_map_hash` para impedir sobrescrita de uma atualização externa durante a preparação. Vinte e um testes da ferramenta aprovados, incluindo proteção de tiles e sincronização; validações profundas aprovadas e 37 destinos/3 RARs conferidos. O ZIP do servidor foi recriado/testado pelo arquivador do NWO-ASSETS. DAT, SPR, OTB e XML de itens permanecem preservados nesta alteração de mapa.
 
+## 26/11/2026 - Pisos recoloridos
+
+Adicionados dois itens estáticos 32x32 clonando integralmente as propriedades DAT/OTB do piso SID 7348/CID 7348: `Piso Recolor com Luz e Sombra Atenuados` no SID 27755/CID 26870 e `Piso Recolor sem Luz e Sombra Atenuados` no SID 27756/CID 26871. Acrescentados os Sprite IDs 330579–330580.
+
+Versão imutável testada `20261126-181544-018082`. Dry-run, pixels reexportados, registros antigos, mapa, validação profunda e sincronização de 37 destinos aprovados. Fontes, manifesto e reexportações arquivados em `importados/piso-recolor-20261126/`; relatórios preservados em `reports/*piso-recolor*20261126*.json`.
+
+## 27/11/2026 - Substituição das palmeiras 2725 e 2726
+
+Substituída somente a aparência do SID 2726/CID 3640 por `palmeira_01_64x64.png` e do SID 2725/CID 3639 por `palmeira_02_64x64.png`. Os dois itens permanecem estáticos em 64x64, com propriedades DAT/OTB preservadas. Acrescentados os Sprite IDs 330581–330588.
+
+Versão imutável testada `20261127-164228-165926`. Pixels visíveis, transparência, registros não alvo, mapa e validação profunda foram aprovados; a sincronização oficial concluiu 37 cópias para servidor, PC, mobile, RME-NARUTO e NWO-STUDIO. Fontes, manifesto e reexportações arquivados em `importados/palmeiras-2725-2726-20261127/`; relatórios preservados em `reports/*palmeiras-2725-2726*20261127*.json`.
+
+## 27/11/2026 - Outfits 1551–1553 normalizadas
+
+Removidos de `creatures.otml` os blocos antigos de animação `Naruto JS` que ainda ocupavam as outfits 1551 (Alma Afogada Quest), 1552 (Bikochu) e 1553 (Scarab 2). Foram eliminados `async-outfit`, `hidecreatureinfo`, `linked-outfit` e os deslocamentos herdados, permitindo que as três aparências se comportem como outfits normais. Os registros 1554 e 1555 foram preservados.
+
+DAT, SPR, OTB, XML de itens e mapa permaneceram inalterados. Validação profunda e sincronização oficial aprovadas, com 37 destinos conferidos e catálogos idênticos no PC, mobile e NWO-STUDIO. Relatórios preservados em `reports/*normal-outfits-1551-1553*20261127*.json`.
+
+## 27/11/2026 - Sete outfits estáticas de NPCs
+
+Preenchidos os slots reservados 1556 (Apicultor Chefe), 1557 (Apicultores), 1558 (Cidadão Pofado Direita), 1559 (Cidadão Pofado Front), 1560 (Daigo Ishikawa), 1561 (Genzo Ishikawa) e 1562 (Renji). Os PNGs originais RGBA de 64x64 foram repetidos deterministicamente nas quatro direções, sem redimensionamento ou alteração de pixels, usando a outfit estática 1514 como referência estrutural.
+
+Cada outfit possui um grupo e um frame, sem `async-outfit`, `hidecreatureinfo`, `linked-outfit` ou qualquer entrada em `creatures.otml`. Versão imutável testada `20261127-203903-227241`; acrescentados 104 Sprite IDs no intervalo 330589–330692. Reexportações, validação profunda e sincronização oficial de 37 destinos aprovadas. Fontes, folhas efetivamente importadas, manifesto e reexportações arquivados em `importados/static-npc-outfits-1556-1562-20261127/`.
+
+## 27/11/2026 - Outfits de Iwagakure, abelhas e personagens 01–03
+
+Preenchidos 22 slots reservados contíguos: 1563 (Boss Shinobi Iwagakure), 1564 (Cidadão Andando), 1565 (Larva Abelha), 1566 (Mini Boss da Hunt de Abelha), 1567–1572 (Personagem 01 nas paletas Carmim, Oliva, Azul Petróleo, Violeta, Areia e Cinza Gelo), 1573–1578 (Personagem 02 nas mesmas paletas) e 1579–1584 (Personagem 03 nas mesmas paletas).
+
+Todas usam a estrutura da outfit 2034: quatro direções, dois grupos de oito frames de 64x64 e 100 ms por frame, sem entradas ou flags em `creatures.otml`. O Boss Shinobi teve removida somente uma coluna direita totalmente transparente; a Larva recebeu duas colunas transparentes à direita para completar 256 px. Nenhum pixel visível foi redimensionado ou alterado.
+
+Versão imutável testada `20261127-212355-119682`; acrescentados 5.440 Sprite IDs no intervalo 330693–336132. As 22 folhas não duplicam as 518 outfits compatíveis existentes. Reexportações, validação profunda e sincronização de 37 destinos aprovadas. Fontes, folhas efetivamente importadas, manifesto e reexportações arquivados em `importados/iwa-bee-character-outfits-1563-1584-20261127/`.
+
+## 27/11/2026 - Itens apícolas, pílulas, selos, talismãs e fendas magmáticas
+
+Substituídas 22 aparências existentes nos Server IDs 11469–11490: sete itens estáticos e quinze itens animados, preservando as propriedades DAT/OTB existentes. A ferramenta apícola aprimorada usa quatro frames, com 300 ms no primeiro e 100 ms nos demais; todas as outras animações usam 100 ms por frame.
+
+Criados oito itens novos de fendas magmáticas nos Server IDs 27757–27764 e Client IDs 26872–26879, clonando as propriedades do SID 25871/CID 24986. As quatro versões sem bafo são estáticas em 96x96; as quatro com bafo possuem dez frames de 96x96. Foram preservadas as propriedades de bloqueio sólido, bloqueio de pathfinding e ordenação visual da referência, mantendo a flag de animação somente nas versões animadas.
+
+Versões imutáveis testadas `20261127-225636-213968`, `20261127-225922-852813`, `20261127-230031-264084`, `20261127-230312-649788` e `20261127-230429-117655`. Acrescentados 656 Sprite IDs no intervalo 336133–336788. Os 30 PNGs reexportados conservaram exatamente transparência e pixels visíveis; dois arquivos tiveram apenas RGB invisível sob alpha zero normalizado. Validação profunda e sincronização oficial aprovadas. Fontes, manifestos e reexportações arquivados em `importados/items-sprites-20261127/`.
+
+## 27/11/2026 - Kankuro Kid / Kankuro Clássico
+
+Substituída somente a aparência da Outfit ID 37, usada pelo Kankuro Clássico/Kid. A folha `kankuro_kid-Sheet.png` corresponde exatamente à estrutura existente: 256x1024, dois grupos de oito frames, quatro direções e frames de 64x64. Grupos, durações, flags e referências da vocação foram preservados.
+
+Versão imutável testada `20261127-232956-819185`; acrescentados 256 Sprite IDs no intervalo 336789–337044. A reexportação dos dois grupos recomposta em uma única folha permaneceu pixel a pixel idêntica ao PNG original, incluindo transparência. Validação profunda e sincronização de 37 destinos aprovadas. Fonte, manifesto e exportações anterior/posterior arquivados em `importados/kankuro-kid-37-20261127/`.
+
+## 28/11/2026 - Cortinas invertidas em seis cores
+
+Criados 12 itens estáticos novos nos Server IDs 27765–27776 e Client IDs 26880–26891. Os seis itens horizontais em 64x32 clonam, respectivamente, as propriedades dos SIDs 20489, 20491, 20493, 20495, 20497 e 20499; os seis itens verticais em 32x64 clonam as propriedades dos SIDs 20503, 20505, 20507, 20509, 20511 e 20513. As variações são roxo, vermelho, marrom, verde, preto e cinza, preservando exatamente a geometria e a transparência dos modelos aprovados.
+
+Versão imutável testada `20261128-012617-934444`; acrescentados 24 Sprite IDs no intervalo 337045–337068. Os 12 itens reexportados permaneceram pixel a pixel idênticos aos PNGs efetivamente importados. Validação profunda e sincronização oficial de 37 destinos aprovadas para servidor, client PC, mobile, RME-NARUTO e NWO-STUDIO. Fontes, manifesto e reexportações arquivados em `importados/cortinas-invertidas-novas-20261128/`.
+
+## 28/11/2026 - Pergaminhos de missão da Kasumi
+
+Criados Pergaminho de Técnicas Doton (SID 27777, CID 26892) e Pergaminho de Selamentos de Iwa (SID 27778, CID 26893) a partir dos CIDs 3173 e 3174. Sprites estáticas de 32 × 32 px com sombras e luz nas dobras, lacres e extremidades. Transparência, silhueta e propriedades das referências preservadas.
+
+Versão imutável testada 20261128-183638-449335. Sprite IDs 337069 e 337070. Validação dos pixels, dos SpriteHashes e das cópias concluída em 37 destinos, incluindo os RARs. PNGs de base, PNGs usados e manifesto em importados/kasumi-scrolls-20261128/.
+
+## 28/11/2026 - Sincronização do mapa oficial de 27/11
+
+Adotado no NWO-ASSETS o mapa de 27/11 extraído pelo usuário em data/world do servidor. O OTBM operacional, o OTBM do NWO-STUDIO e o conteúdo do RAR do Studio passaram a ter o mesmo SHA-256 do OTBM e do ZIP do servidor, FC11764A178D1150A58DC7AEA8D7B712707E429CA13695C958A179BD889C10E2.
+
+Versão anterior arquivada e testada em 20261128-231348-434729. Validação profunda sem erros ou avisos, 37 destinos conferidos e RAR testado. Relatórios adopt-server-map-20261127-sync-20261128.json, sync-runtime-server-map-20261127-sync-20261128.json e verify-server-map-20261127-sync-20261128.json.
+
+## 29/11/2026 — Pergaminho de Água, Diário de Renji e portais da Magma Dungeon
+
+Adicionados o Pergaminho de Água (SID 27779, CID 26894) e o Diário de Renji (SID 27780, CID 26895). O pergaminho usa a aparência provisória do item 14470 e o diário usa a aparência preparada no item 11470. As fontes e os manifestos estão em `importados/renji-itens-20261129/`.
+
+Os quatro pisos de entrada e os quatro de saída da Magma Dungeon usam o Action ID 45125 e as animações já usadas nos outros portais. O mapa do servidor foi conferido com o ZIP e as cópias do NWO-ASSETS e do NWO-STUDIO. As versões 20261129-144141-768114 e 20261129-145410-551984 preservam as duas etapas de importação. A sincronização conferiu 37 destinos e a validação profunda passou sem erros.
+
+## 29/11/2026 — Cadastro das cinco Pills com as artes já importadas
+
+Foram usados os SIDs e CIDs Kai 11477/10593, Vitality 11479/10595, Chakra Guard 11480/10596, Shunshin 11481/10597 e Soldier 11482/10598. As PNGs originais e as animações estão em `importados/items-sprites-20261127/`.
+
+A Kai passou a funcionar com uso direto e pilha. Nome e descrição foram cadastrados no XML das cinco Pills. Os máximos do catálogo seguem SID 27780 e CID 26895. O SPR mantém o SHA-256 `9b53827762b97066e4305d212a3bbf6e286d6ea45d175f30d5a69f6c29078d23`.
+
+O NWO-ASSETS restaurou a versão anterior ao lote duplicado antes da sincronização. A auditoria está em `reports/pills-reuse-rollback-20261129.json`, a alteração da Kai em `reports/pills-kai-properties-20261129.json` e a sincronização em `reports/pills-sync-runtime-20261129.json`.
+
+
+## 30/11/2026 — Aparência do TP Nami no Kuni
+
+Aplicada a sprite em azul-petróleo e verde-água ao Teleport Scroll Nami no Kuni (SID 26954, CID 26069). O layout original de 32 × 32 e as propriedades DAT/OTB foram preservados.
+
+O PNG e o manifesto estão em importados/tp-nami-no-kuni-20261130/. A versão 20261130-113429-692059 foi testada antes da importação. A sincronização conferiu os hashes de 37 cópias e testou os três pacotes RAR. Os relatórios estão em reports/import-tp-nami-no-kuni-20261130.json e reports/sync-runtime-tp-nami-no-kuni-20261130.json.
+
+## 30/11/2026 — Novas aparências do baú enterrado
+
+Substituídas somente as aparências dos Server IDs 27719–27725, vinculados aos Client IDs 26834–26840. As sete etapas permanecem estáticas em 96 × 96 px, preservando integralmente as propriedades DAT/OTB, os registros não alvo e o mapa.
+
+Versão imutável testada `20261130-130840-122705`; acrescentados 63 Sprite IDs no intervalo 337076–337138. As sete reexportações ficaram pixel a pixel idênticas aos PNGs aprovados. Validação profunda e sincronização oficial de 37 destinos aprovadas para servidor, client PC, mobile, RME-NARUTO e NWO-STUDIO. Fontes, manifesto e reexportações arquivados em `importados/bau-enterrado-remakes-20261130/`.
+
 ## 01/12/2026 — Loot e escadas de Iwagakure
 
 - Importados Fighter Tails (27781), Wanderer's Hat (27782) e Honey Pot (27783) com as propriedades das referências e os PNGs conferidos. A cauda original dos lagartos foi restaurada e a Stonewalker Shoes pode ser coletada. O degrau 25327 usa floorchange northex nas 17 posições do mapa oficial.
@@ -481,3 +690,32 @@ Validação profunda e sincronização em `reports/sync-runtime-escadas-25326-25
 - Adicionadas as outfits reservadas Caolho (1585), Nagi (1586), Jin (1587), Rykon (1588) e Gantetsu (1589). As folhas separadas de frente/lado foram compostas deterministicamente, sem interpolação ou suavização.
 - O Pergaminho de Água agora transforma temporariamente o SID 25871 no novo SID 27792. As versões imutáveis são `20261203-040901-655203`, `20261203-041039-001611` e `20261203-041157-495792`.
 - Os PNGs reexportados ficaram pixel a pixel idênticos às fontes efetivamente importadas. Validação profunda sem erros ou avisos e sincronização oficial de 37 destinos aprovadas em `reports/validation-final-items-outfits-20261203.json` e `reports/sync-runtime-items-outfits-20261203.json`.
+
+## 03/12/2026 — Selo da passagem dos Kamizuru
+
+- O Selo na Parede, SID 27791 e CID 26906, foi colocado em (561, 256, 9) sobre a parede existente da missão O Aroma do Enxame. A auditoria encontrou uma única posição modificada. A entrada leva a (561, 256, 10). A corda já existente em (560, 256, 10) recebeu o destino (561, 257, 9) pelo script do servidor.
+- A versão do mapa anterior à inclusão é `20261203-061821-533653`. O mapa oficial, a cópia operacional, o mapa do Studio e o OTBM contido no ZIP do servidor foram conferidos com SHA-256 `0c413448aa3f74c02fb20d6fda00cbc9462f9a2547afa3407ebe7122cac8ef4a`. Os relatórios são `reports/publication-enxame-selo-20261203.json`, `reports/validation-enxame-selo-20261203.json`, `reports/sync-runtime-enxame-selo-20261203.json` e `reports/server-zip-enxame-selo-20261203.json`.
+
+
+## 03/12/2026 — Pergaminhos de Retorno
+
+- Substituídos os nomes e as descrições no XML de oito itens existentes. Konoha (14619/13740 e 26949/26064), Suna (14621/13742 e 26950/26065), Iwa (14617/13738 e 26951/26066) e Kumo (14620/13741 e 26952/26067). Os pares indicam Server ID/Client ID. A finalidade permanece o teleporte regional e o catálogo do servidor foi atualizado.
+- A operação usa as aparências originais, sem PNG de entrada ou alteração de formato, dimensões, propriedades DAT/OTB ou mapa.
+- A validação profunda e a sincronização oficial foram aprovadas em reports/validation-return-scrolls-20261203.json e reports/sync-runtime-return-scrolls-20261203.json.
+
+- Configurado o deslocamento de 32 × 32 pixels para o efeito 295 da canalização dos Pergaminhos de Retorno. O `effects.otml` foi sincronizado com PC, mobile e NWO-STUDIO. Validação profunda e sincronização em `reports/validation-effect-295-offset-final.json` e `reports/sync-runtime-effect-295-offset.json`.
+
+## 04/12/2026 — Passagem dos Kamizuru em O Aroma do Enxame
+
+O mapa oficial do servidor recebeu o selo 27791 (CID 26906) em (561, 256, 9) e a sala original de 1.444 SQMs no andar 10, com chegada em (561, 256, 10) e corda em (560, 256, 10). A auditoria confirmou a integridade dos 8.764.521 SQMs fora da edição e dos metadados. O ZIP do servidor e o mapa do NWO-STUDIO foram sincronizados e conferidos.
+
+Versão anterior à edição `20261204-013952-092559`. Resultado em [relatório de validação e sincronização](reports/resultado-enxame-passagem-20261204-013455-620187.json).
+
+## 08/12/2026 — Descrições das pinturas de Emiko
+
+- Atualizado somente o texto das Pinturas Incompletas I, II e III. Os pares SID/CID são 26959/26074, 26960/26075 e 26961/26076. As descrições trazem pistas sem revelar os locais.
+- Validação profunda e sincronização aprovada nos relatórios `reports/validation-emiko-qa-20261208.json` e `reports/sync-runtime-emiko-qa-20261208.json`.
+
+## 13/12/2026 — Nomes e efeitos dos NPCs de missão
+
+- Ajustados os nomes de 16 outfits em `creatures.otml` e deslocados os três indicadores de missão em `effects.otml`. Os metadados sincronizados foram conferidos em PC, mobile e NWO-STUDIO. Relatórios em `reports/validation-npc-mission-alignment-final-20261213.json` e `reports/sync-npc-mission-alignment-metadata-20261213.json`.
