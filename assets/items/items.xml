@@ -21547,7 +21547,7 @@
 <item id="27912" article="a" name="Railing" />
 	<item id="27913" article="a" name="Day Lampost">
 		<attribute key="duration" value="6600" />
-		<attribute key="decayTo" value="20637" />
+		<attribute key="decayTo" value="28018" />
 	</item>
 <item id="27914" article="uma" name="Placa de Pressão de Fogo Levantada">
 		<attribute key="description" value="It seems to be a switch." />
@@ -21707,5 +21707,20 @@
 	</item>
 	<item id="28008" article="um" name="Anel da Colmeia">
 		<attribute key="slotType" value="ring" />
+	</item>
+	<item id="28009" name="Pegadas na Neve - Diagonal" />
+	<item id="28010" name="Pegadas na Neve - Diagonal Oposta" />
+	<item id="28011" name="Pegadas na Neve - Horizontal" />
+	<item id="28012" name="Pegadas na Neve - Vertical" />
+	<item id="28013" name="Pegadas na Neve - Passos Curtos" />
+	<item id="28014" name="Pegadas na Neve - Passada Longa" />
+	<item id="28015" name="Pegadas na Neve - Curva" />
+	<item id="28016" name="Pegadas na Neve - Neve Funda" />
+	<item id="28017" article="uma" name="Árvore de Natal para Interiores">
+		<attribute key="description" value="Enfeitada pela vila inteira. Feliz Natal!" />
+	</item>
+	<item id="28018" article="a" name="Poste de Natal Aceso">
+		<attribute key="duration" value="7800" />
+		<attribute key="decayTo" value="27913" />
 	</item>
 </items>

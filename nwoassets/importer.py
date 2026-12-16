@@ -190,10 +190,18 @@ def prepare_preserved_appearance(
     if entry.client_id != source_span.thing_id:
         raise FormatError("preserve_layout: Client ID diverge do registro DAT")
     appearance = source_span.appearances[0]
+    cell_width = appearance.width * otfi.sprite_size
+    cell_height = appearance.height * otfi.sprite_size
+    if max(cell_width, cell_height) > MAX_ITEM_DIMENSION:
+        raise FormatError("preserve_layout: tamanho do quadro excede o limite de item")
+    if len(appearance.sprite_ids) > otfi.sprite_data_size:
+        raise FormatError("preserve_layout: quantidade de sprites excede o perfil OTFI")
+    sheet_width = cell_width * appearance.layers * appearance.pattern_x
+    sheet_height = cell_height * appearance.frames * appearance.pattern_y * appearance.pattern_z
     image = normalize_rgba(read_png_rgba(
         entry.source_path,
-        max_width=MAX_ITEM_DIMENSION,
-        max_height=MAX_ITEM_DIMENSION * appearance.frames,
+        max_width=sheet_width,
+        max_height=sheet_height,
     ))
     groups = split_appearance_sheet(
         image, sprite_size=otfi.sprite_size,

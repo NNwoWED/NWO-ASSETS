@@ -1,0 +1,169 @@
+{
+  "passed": true,
+  "transaction_committed": true,
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261216-035045-008216",
+    "created_at": "2026-12-16T03:50:58.159197-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261216-035045-008216",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 4999000,
+        "sha256": "D7B985DBDB6919627B8A7707874114F55F2825B977EDBF2D7D826D49725EF7B1"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 577084227,
+        "sha256": "1825CBDA3F1C95C9100FA1C66BF1AC4A543D78ED05E1C8CEEB2B44290CFCB93F"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1115425,
+        "sha256": "5B4D44D96C9592E9D927C4450E11378797DED72665F3E84A39E9EE189E7FECC0"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 92580997,
+        "sha256": "0DBB82DEE7F70E14384AD7F361CBAA90559D31708137621DFBF9508FF0362BE0"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261216-035045-008216\\860.rar",
+        "size": 97600225,
+        "sha256": "8C5291060793F79AD8D613E0BB31C05DBB2962E2E4E2A4AB1A086DD917E3B580"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261216-035045-008216\\items.rar",
+        "size": 536145,
+        "sha256": "819733BBA41CAF4D24B0BEF6BC8C4EC70B44A8C30877650C9E3BBDB2E4FED813"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261216-035045-008216\\world.zip",
+        "size": 22213016,
+        "sha256": "EC7F8E3B948D921451326C3730C1B574521FDE26F8CF6C3C03381FBB14A07C79"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "light_items": [
+    {
+      "server_id": 27800,
+      "client_id": 26915,
+      "reference_server_id": 6494,
+      "intensity": 1,
+      "color": 206
+    },
+    {
+      "server_id": 27801,
+      "client_id": 26916,
+      "reference_server_id": 6494,
+      "intensity": 1,
+      "color": 206
+    }
+  ],
+  "footprint_overlay": [
+    {
+      "server_id": 28009,
+      "client_id": 27124,
+      "before": 1,
+      "after": 2,
+      "reference_server_id": 1308
+    },
+    {
+      "server_id": 28010,
+      "client_id": 27125,
+      "before": 1,
+      "after": 2,
+      "reference_server_id": 1308
+    },
+    {
+      "server_id": 28011,
+      "client_id": 27126,
+      "before": 1,
+      "after": 2,
+      "reference_server_id": 1308
+    },
+    {
+      "server_id": 28012,
+      "client_id": 27127,
+      "before": 1,
+      "after": 2,
+      "reference_server_id": 1308
+    },
+    {
+      "server_id": 28013,
+      "client_id": 27128,
+      "before": 1,
+      "after": 2,
+      "reference_server_id": 1308
+    },
+    {
+      "server_id": 28014,
+      "client_id": 27129,
+      "before": 1,
+      "after": 2,
+      "reference_server_id": 1308
+    },
+    {
+      "server_id": 28015,
+      "client_id": 27130,
+      "before": 1,
+      "after": 2,
+      "reference_server_id": 1308
+    },
+    {
+      "server_id": 28016,
+      "client_id": 27131,
+      "before": 1,
+      "after": 2,
+      "reference_server_id": 1308
+    }
+  ],
+  "xml_items": [
+    27913,
+    28009,
+    28010,
+    28011,
+    28012,
+    28013,
+    28014,
+    28015,
+    28016,
+    28017,
+    28018
+  ],
+  "postes": {
+    "diurno": 27913,
+    "noturno": 28018
+  },
+  "unchanged_spr": true,
+  "map_sha256": "0DBB82DEE7F70E14384AD7F361CBAA90559D31708137621DFBF9508FF0362BE0",
+  "errors": []
+}

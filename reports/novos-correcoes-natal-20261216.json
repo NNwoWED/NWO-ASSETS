@@ -1,0 +1,422 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\manifests\\correcoes-natal-20261216-novos.csv",
+  "reference": null,
+  "item_count": 10,
+  "target_server_id_range": [
+    28009,
+    28018
+  ],
+  "target_client_id_range": [
+    27124,
+    27133
+  ],
+  "new_sprite_count": 340,
+  "sprite_id_range": [
+    346248,
+    346587
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 27802,
+      "source_client_id": 26917,
+      "target_server_id": 28009,
+      "target_client_id": 27124,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\correcoes-natal-20261216\\png\\pegadas-01-diagonal-original.png",
+      "source_sha256": "4FD7134A6E6629C95E38D22538C4FC03FDF5BFAE469ECBD46A3461A909DC280C",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346248,
+        346248
+      ],
+      "sprite_hash": "02269E222B2A901905A4DD7CE6EB2D18"
+    },
+    {
+      "sequence": 2,
+      "source_server_id": 27802,
+      "source_client_id": 26917,
+      "target_server_id": 28010,
+      "target_client_id": 27125,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\correcoes-natal-20261216\\png\\pegadas-02-diagonal-oposta.png",
+      "source_sha256": "996CB94049ED4CB243A5707223E8F43B0A1D8BEF7BEEECA28B2625EF91C752C0",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346249,
+        346249
+      ],
+      "sprite_hash": "F5BD193F0469AC83F62DF9D6793673BC"
+    },
+    {
+      "sequence": 3,
+      "source_server_id": 27802,
+      "source_client_id": 26917,
+      "target_server_id": 28011,
+      "target_client_id": 27126,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\correcoes-natal-20261216\\png\\pegadas-03-horizontal.png",
+      "source_sha256": "03EA90FE009602214E493B295FBA78C26B4FB69ACED0E11F18A3E96881D6E58D",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346250,
+        346250
+      ],
+      "sprite_hash": "1C669600AB0717823580C20FF62D73BD"
+    },
+    {
+      "sequence": 4,
+      "source_server_id": 27802,
+      "source_client_id": 26917,
+      "target_server_id": 28012,
+      "target_client_id": 27127,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\correcoes-natal-20261216\\png\\pegadas-04-vertical.png",
+      "source_sha256": "8F91FFB39F453180D4B334A3E47F259315512DC195CAD51EB44E3328E735D92C",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346251,
+        346251
+      ],
+      "sprite_hash": "85733C5DC5C0CCEA5B10CE45DA8ADBD8"
+    },
+    {
+      "sequence": 5,
+      "source_server_id": 27802,
+      "source_client_id": 26917,
+      "target_server_id": 28013,
+      "target_client_id": 27128,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\correcoes-natal-20261216\\png\\pegadas-05-passos-curtos.png",
+      "source_sha256": "F1D9CBACC331BA3672A754277A540B48AD6CF06BD65638D2FD6C161D0361CA45",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346252,
+        346252
+      ],
+      "sprite_hash": "6061C6B91F3EEEEFD3A4C03D644A4D68"
+    },
+    {
+      "sequence": 6,
+      "source_server_id": 27802,
+      "source_client_id": 26917,
+      "target_server_id": 28014,
+      "target_client_id": 27129,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\correcoes-natal-20261216\\png\\pegadas-06-passada-longa.png",
+      "source_sha256": "BF88E736FBD457D8709A6D498850C1EF1F451DA186A3A898B5E99FEC268B476A",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346253,
+        346253
+      ],
+      "sprite_hash": "19DBF42A277E290A1BA7F9779E257587"
+    },
+    {
+      "sequence": 7,
+      "source_server_id": 27802,
+      "source_client_id": 26917,
+      "target_server_id": 28015,
+      "target_client_id": 27130,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\correcoes-natal-20261216\\png\\pegadas-07-curva.png",
+      "source_sha256": "AFD0D33589F6AB7460DB3DB977C4E9D90FE5CF3788EDA73760CE991A488722F6",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346254,
+        346254
+      ],
+      "sprite_hash": "614F48DB5E51A763964DD04C9493C7AF"
+    },
+    {
+      "sequence": 8,
+      "source_server_id": 27802,
+      "source_client_id": 26917,
+      "target_server_id": 28016,
+      "target_client_id": 27131,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\correcoes-natal-20261216\\png\\pegadas-08-neve-funda.png",
+      "source_sha256": "08758C8040552554EF1F2FBBE8D51CA7F523B57CFB57B4A69427E7978E85AC31",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346255,
+        346255
+      ],
+      "sprite_hash": "5BB73F77CB929F11A5F9DCC8D353818A"
+    },
+    {
+      "sequence": 9,
+      "source_server_id": 27891,
+      "source_client_id": 27006,
+      "target_server_id": 28017,
+      "target_client_id": 27132,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\correcoes-natal-20261216\\png\\arvore-interna-4-quadros.png",
+      "source_sha256": "FE03846B2CE5C21BB8CF8B41F62DA4C321FF032A2F367820A7C289E0169C2B18",
+      "image_size": [
+        160,
+        640
+      ],
+      "frame_size": [
+        160,
+        160
+      ],
+      "frames": 4,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 420,
+      "animation_async": false,
+      "sprite_id_count": 76,
+      "sprite_id_range": [
+        346256,
+        346331
+      ],
+      "sprite_hash": "EEF93F0B15C58F5D3F50F2739CD26B37"
+    },
+    {
+      "sequence": 10,
+      "source_server_id": 20637,
+      "source_client_id": 19752,
+      "target_server_id": 28018,
+      "target_client_id": 27133,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\correcoes-natal-20261216\\png\\poste-noturno-natal-4x4-4-quadros.png",
+      "source_sha256": "275269CBF79C0CD4AEB6502A50EB5227B6C133EBEA18C33F5DCF206F5C22C3E6",
+      "image_size": [
+        256,
+        1024
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 4,
+      "layers": 1,
+      "pattern_x": 4,
+      "pattern_y": 4,
+      "pattern_z": 1,
+      "frame_duration_ms": 150,
+      "animation_async": false,
+      "sprite_id_count": 256,
+      "sprite_id_range": [
+        346332,
+        346587
+      ],
+      "sprite_hash": "01E556C972B1C3FC3A70D552918E14B0"
+    }
+  ],
+  "xml": {
+    "source_definitions": 3,
+    "target_definitions_written": 10,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      28009,
+      28010,
+      28011,
+      28012,
+      28013,
+      28014,
+      28015,
+      28016,
+      28017,
+      28018
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 9018320,
+    "item_nodes_scanned": 2491536
+  },
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261216-034941-706916",
+    "created_at": "2026-12-16T03:49:56.710174-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261216-034941-706916",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 4997349,
+        "sha256": "5BD7B6E87E6A40875998563FEB5DACCFD9090FE0EE25E5D3D1AA8634ECAB0E00"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 576464447,
+        "sha256": "A02B6262BD1011FFEE9E66F8E06AAFC7FC29CC193E41FB6CC57A4602FA7F7A72"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1115016,
+        "sha256": "48BFC00D0C4502E3B6D9AAF5F84866EF2DE98B1D5E750ACA06DEDFFAD4748C90"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 92580997,
+        "sha256": "0DBB82DEE7F70E14384AD7F361CBAA90559D31708137621DFBF9508FF0362BE0"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261216-034941-706916\\860.rar",
+        "size": 97575675,
+        "sha256": "9E51FF6C53E7F635B64BBFF06BB4030045826AC0A643550798FD8F1A450A2BDF"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261216-034941-706916\\items.rar",
+        "size": 535911,
+        "sha256": "F7BDB883A3285AE3531407910D731928A4F7546AA7C0B98E92262D79D1B30741"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261216-034941-706916\\world.zip",
+        "size": 22213016,
+        "sha256": "EC7F8E3B948D921451326C3730C1B574521FDE26F8CF6C3C03381FBB14A07C79"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "transaction_committed": true,
+  "old_dat_records_preserved": true,
+  "old_otb_nodes_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "final_validation_passed": true,
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}

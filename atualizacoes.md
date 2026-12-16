@@ -1,5 +1,14 @@
 # Atualizacoes
 
+## 16/12/2026 - Correções e decoração de Natal
+
+- Redistribuídos os patterns 4×4 da vegetação 27894–27906. Os bancos 27907–27910 agora usam uma aparência nevada por peça em uma grade 1×1×1.
+- Neutralizados os pixels verdes das bordas 27803–27810. Os pisca-piscas 27800 e 27801 receberam luz 1/206 da referência 6494 no DAT e no OTB e mantiveram os dois quadros a 600 ms.
+- Adicionados oito itens de pegadas nos SIDs 28009–28016 (CIDs 27124–27131) como sobreposições caminháveis de 32×32 com ordem de desenho superior à neve. A árvore para interiores, SID 28017/CID 27132, mantém os quatro quadros de 420 ms e a luz da referência.
+- O poste de Natal 27913 alterna com o estado noturno 28018/CID 27133. A fase noturna mantém a distribuição de neve por coordenada e tem quatro quadros a 150 ms.
+- Reexportação conferida, validação profunda aprovada e 37 destinos sincronizados. A cópia operacional do mapa foi alinhada à origem oficial 0DBB82DEE7F7. Fontes em importados/correcoes-natal-20261216 e relatórios em reports/.
+- Versões verificadas. Padrões 20261216-034724-336422, aparências 20261216-034813-224610, novos itens 20261216-034941-706916 e propriedades 20261216-035045-008216.
+
 ## 15/12/2026 - Placas de Pressão de Fogo sobre o piso
 
 - Reclassificadas as placas SIDs 27914 a 27917 e CIDs 27029 a 27032 como sobreposições caminháveis e fixas, com a mesma ordem de desenho do tapete SID 1794. As placas deixam de definir o piso e a cor de minimapa do tile.
