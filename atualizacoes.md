@@ -1,5 +1,15 @@
 # Atualizacoes
 
+## 17/12/2026 - Restauro da passagem dos Kamizuru
+
+- Recuperados 285 SQMs de PZ no andar 9, o selo 27791 em (561, 256, 9) e os 1.444 SQMs originais da sala no andar 10. Chegada em (561, 256, 10) e corda em (560, 256, 10).
+- Preservados os bytes do mapa fora das 1.729 posições previstas. Mapa oficial, ZIP do servidor e mapa do NWO-STUDIO conferidos. Versão anterior 20261217-014445-979803. Relatório em reports/resultado-restauro-kamizuru-20261217.json.
+
+## 17/12/2026 - Pilar Grande da Colmeia
+
+- Importado o Pilar Grande da Colmeia no SID 28019 / CID 27134, com duas peças sobrepostas em um quadro de 128 × 128. O item usa as propriedades do SID 27987, incluindo colisão e ordem de desenho.
+- Conferidos pixels, dimensões DAT, SpriteHash, mapeamento OTB, nome XML e 37 destinos sincronizados. Versão 20261217-012147-251922. Fontes em importados/pilar-sobreposto-20261217.
+
 ## 16/12/2026 - Correções e decoração de Natal
 
 - Redistribuídos os patterns 4×4 da vegetação 27894–27906. Os bancos 27907–27910 agora usam uma aparência nevada por peça em uma grade 1×1×1.

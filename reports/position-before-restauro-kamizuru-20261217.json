@@ -1,0 +1,60 @@
+{
+  "map_sha256": "8A554EE0FD751CF10F121E124B135449BD222D9B67C9EAD76842532AB7277845",
+  "positions": [
+    {
+      "map": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\Server-Data-Nwo\\data\\world\\mapanovo.otbm",
+      "position": {
+        "x": 561,
+        "y": 256,
+        "z": 9
+      },
+      "found": true,
+      "items": [
+        {
+          "server_id": 26334,
+          "nested_depth": 0,
+          "stack_position": 1,
+          "stack_position_zero_based": 0
+        },
+        {
+          "server_id": 27229,
+          "nested_depth": 0,
+          "stack_position": 2,
+          "stack_position_zero_based": 1
+        }
+      ],
+      "tile_areas_examined": 13331,
+      "matching_tile_areas": 49,
+      "tiles_examined": 773,
+      "node_type": "tile",
+      "house_id": null,
+      "tile_flags": "0x00000000"
+    },
+    {
+      "map": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\Server-Data-Nwo\\data\\world\\mapanovo.otbm",
+      "position": {
+        "x": 560,
+        "y": 256,
+        "z": 10
+      },
+      "found": false,
+      "items": [],
+      "tile_areas_examined": 414844,
+      "matching_tile_areas": 8,
+      "tiles_examined": 43
+    },
+    {
+      "map": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\Server-Data-Nwo\\data\\world\\mapanovo.otbm",
+      "position": {
+        "x": 561,
+        "y": 256,
+        "z": 10
+      },
+      "found": false,
+      "items": [],
+      "tile_areas_examined": 414844,
+      "matching_tile_areas": 8,
+      "tiles_examined": 43
+    }
+  ]
+}

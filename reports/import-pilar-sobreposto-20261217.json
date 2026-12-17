@@ -1,0 +1,143 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\manifests\\pilar-sobreposto-20261217.csv",
+  "reference": null,
+  "item_count": 1,
+  "target_server_id_range": [
+    28019,
+    28019
+  ],
+  "target_client_id_range": [
+    27134,
+    27134
+  ],
+  "new_sprite_count": 9,
+  "sprite_id_range": [
+    346588,
+    346596
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 27987,
+      "source_client_id": 27102,
+      "target_server_id": 28019,
+      "target_client_id": 27134,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\pilar-sobreposto-20261217\\pilar-duas-pecas-128x128.png",
+      "source_sha256": "376BEEAB5FFEAE2AECC32665A7D6F691ECFD756FB583084B0FC27A588145E4F7",
+      "image_size": [
+        128,
+        128
+      ],
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 9,
+      "sprite_id_range": [
+        346588,
+        346596
+      ],
+      "sprite_hash": "13EF5FBDC999E33F6FA4B3516772ACD3"
+    }
+  ],
+  "xml": {
+    "source_definitions": 1,
+    "target_definitions_written": 1,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      28019
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 9018968,
+    "item_nodes_scanned": 2503093
+  },
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261217-012147-251922",
+    "created_at": "2026-12-17T01:22:01.088348-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261217-012147-251922",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 4999010,
+        "sha256": "FC859E6ACD30A73D5222E43D4A13B3BCAB5DB61EE1EC0761CC60D46144EBA8C6"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 577084227,
+        "sha256": "1825CBDA3F1C95C9100FA1C66BF1AC4A543D78ED05E1C8CEEB2B44290CFCB93F"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1115439,
+        "sha256": "D262F6A734450D069583CB084FC70254CA2FA3B2C9E3D9AD404932140CA06301"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 92643411,
+        "sha256": "8A554EE0FD751CF10F121E124B135449BD222D9B67C9EAD76842532AB7277845"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261217-012147-251922\\860.rar",
+        "size": 97603796,
+        "sha256": "875A37B9AC7A7559271EFAE88A3FBBC20B83FAB26AC3DF94C097F6C743AA679A"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261217-012147-251922\\items.rar",
+        "size": 536150,
+        "sha256": "9EAE9F3E6CB0BB27E38EB82AA3424726CE70F2CC5E851576D733F37D02E8A4A8"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261217-012147-251922\\world.zip",
+        "size": 22234613,
+        "sha256": "F58FAE5C98B3322D5D207C03B865356070F268A1E03F2219CEC4E3996890062E"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "transaction_committed": true,
+  "old_dat_records_preserved": true,
+  "old_otb_nodes_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "final_validation_passed": true,
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}

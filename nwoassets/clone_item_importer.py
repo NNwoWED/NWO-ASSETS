@@ -355,7 +355,8 @@ def import_cloned_items(
         exact_size = None
         width_tiles = entry.frame_width // 32
         height_tiles = entry.frame_height // 32
-        if width_tiles > 1 or height_tiles > 1:
+        source_size = (source_appearance.width, source_appearance.height)
+        if (width_tiles, height_tiles) == source_size and max(width_tiles, height_tiles) > 1:
             exact_size = source_appearance.exact_size or 32
         appearance = encode_item_appearance(
             width_tiles,
