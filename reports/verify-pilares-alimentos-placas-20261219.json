@@ -1,0 +1,155 @@
+{
+  "passed": true,
+  "replacement_items": [
+    27987,
+    28019
+  ],
+  "replacement_outfit": 1554,
+  "old_properties_preserved": true,
+  "new_items": [
+    {
+      "server_id": 28040,
+      "client_id": 27142,
+      "name": "Pilar destruído (variante)",
+      "reference": 27989,
+      "frames": 1,
+      "dat_flags": [
+        "on_bottom",
+        "unpassable",
+        "unmoveable",
+        "mini_map"
+      ],
+      "otb_flags": [
+        "block_solid",
+        "always_on_top"
+      ],
+      "pixels_match": true
+    },
+    {
+      "server_id": 28041,
+      "client_id": 27143,
+      "name": "Peixe Grelhado",
+      "reference": 14654,
+      "frames": 1,
+      "dat_flags": [
+        "stackable",
+        "multi_use",
+        "pickupable"
+      ],
+      "otb_flags": [
+        "usable",
+        "pickupable",
+        "movable",
+        "stackable"
+      ],
+      "pixels_match": true
+    },
+    {
+      "server_id": 28042,
+      "client_id": 27144,
+      "name": "Sashimi de Fugu",
+      "reference": 14654,
+      "frames": 1,
+      "dat_flags": [
+        "stackable",
+        "multi_use",
+        "pickupable"
+      ],
+      "otb_flags": [
+        "usable",
+        "pickupable",
+        "movable",
+        "stackable"
+      ],
+      "pixels_match": true
+    },
+    {
+      "server_id": 28043,
+      "client_id": 27145,
+      "name": "Unagi ao Molho",
+      "reference": 14654,
+      "frames": 1,
+      "dat_flags": [
+        "stackable",
+        "multi_use",
+        "pickupable"
+      ],
+      "otb_flags": [
+        "usable",
+        "pickupable",
+        "movable",
+        "stackable"
+      ],
+      "pixels_match": true
+    },
+    {
+      "server_id": 28044,
+      "client_id": 27146,
+      "name": "Placa de Pressão de Fogo Levantada (Variante)",
+      "reference": 27914,
+      "frames": 1,
+      "dat_flags": [
+        "unmoveable",
+        "ground_border"
+      ],
+      "otb_flags": [
+        "always_on_top"
+      ],
+      "pixels_match": true
+    },
+    {
+      "server_id": 28045,
+      "client_id": 27147,
+      "name": "Placa de Pressão de Fogo Descendo (Variante)",
+      "reference": 27915,
+      "frames": 3,
+      "dat_flags": [
+        "unmoveable",
+        "ground_border"
+      ],
+      "otb_flags": [
+        "always_on_top",
+        "animation"
+      ],
+      "pixels_match": true
+    },
+    {
+      "server_id": 28046,
+      "client_id": 27148,
+      "name": "Placa de Pressão de Fogo Pressionada (Variante)",
+      "reference": 27916,
+      "frames": 1,
+      "dat_flags": [
+        "unmoveable",
+        "ground_border"
+      ],
+      "otb_flags": [
+        "always_on_top"
+      ],
+      "pixels_match": true
+    },
+    {
+      "server_id": 28047,
+      "client_id": 27149,
+      "name": "Placa de Pressão de Fogo Subindo (Variante)",
+      "reference": 27917,
+      "frames": 3,
+      "dat_flags": [
+        "unmoveable",
+        "ground_border"
+      ],
+      "otb_flags": [
+        "always_on_top",
+        "animation"
+      ],
+      "pixels_match": true
+    }
+  ],
+  "sprite_hash_verified": true,
+  "map_sha256": "42ACE78216E67D2081547CDB827A09282DF4F2B895F018EB7E3B79FDF98109B8",
+  "versions": [
+    "20261219-203135-158115",
+    "20261219-203238-542484",
+    "20261219-203500-670776"
+  ]
+}

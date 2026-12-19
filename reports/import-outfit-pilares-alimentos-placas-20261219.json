@@ -1,0 +1,135 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\manifests\\pilares-alimentos-placas-20261219-outfit.csv",
+  "profile": "tibia-860-v2-custom-extended",
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261219-203238-542484",
+    "created_at": "2026-12-19T20:32:51.321122-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261219-203238-542484",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 5000321,
+        "sha256": "13B41E5051C68DB9F9F35A5AAB03DD8342641701E56F660179DD8E7C171A63EA"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 577389367,
+        "sha256": "0816D22C7E9017F8F733767BB41C9C1402FE0168A97AE92358BE592724538905"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1116261,
+        "sha256": "12CDEDA2DA58FA459568D3ECDC0BDAD4D682ADCB9FE14BAAD466FAF54C4F3BFD"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 93461295,
+        "sha256": "42ACE78216E67D2081547CDB827A09282DF4F2B895F018EB7E3B79FDF98109B8"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261219-203238-542484\\860.rar",
+        "size": 97551962,
+        "sha256": "E5977E72986380308870DD16A90E4AC765361A85FA867779E5B99CF75FE27655"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261219-203238-542484\\items.rar",
+        "size": 536402,
+        "sha256": "49C2502250DB69788B02FEE5BB9F99AD27CAF9BB07B1E9B56D55BD44B7CD27AA"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261219-203238-542484\\world.zip",
+        "size": 22331118,
+        "sha256": "CA3635E77A456FE157BAB51AAD37A9E02AF4F969C22931CD5827B316C459ADBF"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "outfit_count": 1,
+  "new_sprite_count": 16,
+  "sprite_id_range": [
+    346880,
+    346895
+  ],
+  "outfits": [
+    {
+      "sequence": 1,
+      "operation": "replace",
+      "outfit_id": 1554,
+      "reference_outfit_id": 1554,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\pilares-alimentos-placas-20261219\\pilar-outfit-1554.png",
+      "file_sha256": "09CFADE8F2A51181235CFCDD25A4CF66ADC85F3C5A3E3249B4A25F28BF9C5E34",
+      "pixels_sha256": "E13DA39E7FD14FA52A44C9BAE534018600204E00A4C00E1BABC58CD400BA1987",
+      "image_width": 256,
+      "image_height": 64,
+      "frame_groups": 1,
+      "frames_per_group": [
+        1
+      ],
+      "frame_duration_ms": null,
+      "frame_durations_per_group": null,
+      "dat_add_flags": [],
+      "sprite_ids": [
+        [
+          346880,
+          346881,
+          346882,
+          346883,
+          346884,
+          346885,
+          346886,
+          346887,
+          346888,
+          346889,
+          346890,
+          346891,
+          346892,
+          346893,
+          346894,
+          346895
+        ]
+      ]
+    }
+  ],
+  "transaction_committed": true,
+  "output_hashes": {
+    "dat": "1D1AEFB851F598CD45D0C86A1D204B3599C33B5A8F7F2C89BD55E8B02DDC989D",
+    "spr": "C18B113DD21ACEC723999569AB34DA9D50AA26FC00AACAFCBE98A79A8038B974"
+  },
+  "dat_non_targets_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "untouched_files_preserved": true,
+  "final_validation_passed": true,
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,219 @@
+{
+  "map_hash": "42ACE78216E67D2081547CDB827A09282DF4F2B895F018EB7E3B79FDF98109B8",
+  "png_hashes": {
+    "image (11).png": "6E6948E6E709B50927BD0F0DEA5E940AF45250665BA65D95CE9BE00BF92B265B",
+    "item_12989_destruido_64x64.png": "9B0168E3B7197CEEA4CED2F37F3902AD20C35071312287F6A16E93B47D83F4B2",
+    "Peixe_Grelhado.png": "50CD0B110F0D9DA81D16C4D9D5229CFDB3C8DA6114855FDD884C2F8B72BCE3DD",
+    "Sashimi_de_Fugu.png": "8CC63052E47BAE4C463C614DD022518EE246162B1C01ADDCE315C297C7BE2FF0",
+    "Unagi_ao_Molho.png": "AE977ED8A64C78DE0ECF4B77A8687952CDDF826432A6B509C6D2E7D607897D24",
+    "01 - Levantado.png": "A8DFF278EA2CA1AB7A955DA2842BECEB5A9918A2BFB8A5CDD675965963570481",
+    "02 - Descendo.png": "C7BDF4BFC1254AE5CB9292B3E3053387C505587818FD352ECF0D2170B07FC5BE",
+    "03 - Pressionado.png": "CEDE4E77FFC1D4F8FABBF7AEF65A848F6FC542A05E607E7E03F659A9A97F3E3B",
+    "04 - Subindo.png": "2AED4E570B304F3874A1B9726C6FF03617E3F4B1DD501535281A08138305A751"
+  },
+  "replacement_items": [
+    {
+      "server_id": 27987,
+      "client_id": 27102,
+      "source": "image (11).png",
+      "purpose": "Pilar da Colmeia"
+    },
+    {
+      "server_id": 28019,
+      "client_id": 27134,
+      "source": "pilares-alimentos-placas-20261219/pilar-grande.png",
+      "purpose": "Pilar Grande da Colmeia",
+      "composition": [
+        [
+          64,
+          64
+        ],
+        [
+          28,
+          28
+        ]
+      ]
+    }
+  ],
+  "outfit": {
+    "id": 1554,
+    "reference": 1554,
+    "source": "pilares-alimentos-placas-20261219/pilar-outfit-1554.png",
+    "direction_count": 4
+  },
+  "new_items": [
+    {
+      "sequence": 1,
+      "source_server_id": 27989,
+      "source_client_id": 27104,
+      "target_server_id": 28040,
+      "target_client_id": 27142,
+      "source_path": "../sprites/item_12989_destruido_64x64.png",
+      "frame_width": 64,
+      "frame_height": 64,
+      "frames": 1,
+      "frame_duration_ms": "",
+      "animation_async": 0,
+      "name": "Pilar destruído (variante)",
+      "plural": "Pilares destruídos (variante)",
+      "article": "um",
+      "purpose": "Decorative variant",
+      "source_flags": [
+        "block_solid",
+        "always_on_top"
+      ]
+    },
+    {
+      "sequence": 2,
+      "source_server_id": 14654,
+      "source_client_id": 13775,
+      "target_server_id": 28041,
+      "target_client_id": 27143,
+      "source_path": "../sprites/Peixe_Grelhado.png",
+      "frame_width": 32,
+      "frame_height": 32,
+      "frames": 1,
+      "frame_duration_ms": "",
+      "animation_async": 0,
+      "name": "Peixe Grelhado",
+      "plural": "Peixes Grelhados",
+      "article": "um",
+      "purpose": "Culinary consumable",
+      "source_flags": [
+        "usable",
+        "pickupable",
+        "movable",
+        "stackable"
+      ]
+    },
+    {
+      "sequence": 3,
+      "source_server_id": 14654,
+      "source_client_id": 13775,
+      "target_server_id": 28042,
+      "target_client_id": 27144,
+      "source_path": "../sprites/Sashimi_de_Fugu.png",
+      "frame_width": 32,
+      "frame_height": 32,
+      "frames": 1,
+      "frame_duration_ms": "",
+      "animation_async": 0,
+      "name": "Sashimi de Fugu",
+      "plural": "Sashimis de Fugu",
+      "article": "um",
+      "purpose": "Culinary consumable",
+      "source_flags": [
+        "usable",
+        "pickupable",
+        "movable",
+        "stackable"
+      ]
+    },
+    {
+      "sequence": 4,
+      "source_server_id": 14654,
+      "source_client_id": 13775,
+      "target_server_id": 28043,
+      "target_client_id": 27145,
+      "source_path": "../sprites/Unagi_ao_Molho.png",
+      "frame_width": 32,
+      "frame_height": 32,
+      "frames": 1,
+      "frame_duration_ms": "",
+      "animation_async": 0,
+      "name": "Unagi ao Molho",
+      "plural": "Unagis ao Molho",
+      "article": "um",
+      "purpose": "Culinary consumable",
+      "source_flags": [
+        "usable",
+        "pickupable",
+        "movable",
+        "stackable"
+      ]
+    },
+    {
+      "sequence": 5,
+      "source_server_id": 27914,
+      "source_client_id": 27029,
+      "target_server_id": 28044,
+      "target_client_id": 27146,
+      "source_path": "../sprites/01 - Levantado.png",
+      "frame_width": 32,
+      "frame_height": 32,
+      "frames": 1,
+      "frame_duration_ms": "",
+      "animation_async": 0,
+      "name": "Placa de Pressão de Fogo Levantada (Variante)",
+      "plural": "Placas de Pressão de Fogo Levantadas (Variante)",
+      "article": "uma",
+      "purpose": "Pressure plate variant",
+      "source_flags": [
+        "always_on_top"
+      ]
+    },
+    {
+      "sequence": 6,
+      "source_server_id": 27915,
+      "source_client_id": 27030,
+      "target_server_id": 28045,
+      "target_client_id": 27147,
+      "source_path": "../sprites/pilares-alimentos-placas-20261219/placa-descendo-vertical.png",
+      "frame_width": 32,
+      "frame_height": 32,
+      "frames": 3,
+      "frame_duration_ms": 100,
+      "animation_async": 0,
+      "name": "Placa de Pressão de Fogo Descendo (Variante)",
+      "plural": "Placas de Pressão de Fogo Descendo (Variante)",
+      "article": "uma",
+      "purpose": "Pressure plate variant",
+      "source_flags": [
+        "always_on_top",
+        "animation"
+      ]
+    },
+    {
+      "sequence": 7,
+      "source_server_id": 27916,
+      "source_client_id": 27031,
+      "target_server_id": 28046,
+      "target_client_id": 27148,
+      "source_path": "../sprites/03 - Pressionado.png",
+      "frame_width": 32,
+      "frame_height": 32,
+      "frames": 1,
+      "frame_duration_ms": "",
+      "animation_async": 0,
+      "name": "Placa de Pressão de Fogo Pressionada (Variante)",
+      "plural": "Placas de Pressão de Fogo Pressionadas (Variante)",
+      "article": "uma",
+      "purpose": "Pressure plate variant",
+      "source_flags": [
+        "always_on_top"
+      ]
+    },
+    {
+      "sequence": 8,
+      "source_server_id": 27917,
+      "source_client_id": 27032,
+      "target_server_id": 28047,
+      "target_client_id": 27149,
+      "source_path": "../sprites/pilares-alimentos-placas-20261219/placa-subindo-vertical.png",
+      "frame_width": 32,
+      "frame_height": 32,
+      "frames": 3,
+      "frame_duration_ms": 100,
+      "animation_async": 0,
+      "name": "Placa de Pressão de Fogo Subindo (Variante)",
+      "plural": "Placas de Pressão de Fogo Subindo (Variante)",
+      "article": "uma",
+      "purpose": "Pressure plate variant",
+      "source_flags": [
+        "always_on_top",
+        "animation"
+      ]
+    }
+  ],
+  "property_policy": "Existing items and outfit: preserve properties. New: clone reference, update new XML names and articles; foods preserve usability and stackability; omit reference-specific healing description."
+}

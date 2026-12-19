@@ -1,0 +1,331 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\manifests\\cloth-drops-iwa-import-20261219.csv",
+  "reference": null,
+  "item_count": 7,
+  "target_server_id_range": [
+    28033,
+    28039
+  ],
+  "target_client_id_range": [
+    27135,
+    27141
+  ],
+  "new_sprite_count": 7,
+  "sprite_id_range": [
+    346853,
+    346859
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 27718,
+      "source_client_id": 26833,
+      "target_server_id": 28033,
+      "target_client_id": 27135,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Tecido_Vermelho.png",
+      "source_sha256": "256C67576BD090D5AEFEF5B32439D4FF3F096E294A232270A47AD84787D90370",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346853,
+        346853
+      ],
+      "sprite_hash": "3353C7945BF9C6A4B41A03128C285801"
+    },
+    {
+      "sequence": 2,
+      "source_server_id": 27718,
+      "source_client_id": 26833,
+      "target_server_id": 28034,
+      "target_client_id": 27136,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Tecido_Azul.png",
+      "source_sha256": "ACBF762C043AB7A8C71AB52C46E5D6A9C920F0B14B31F85AA6B770250CF263C4",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346854,
+        346854
+      ],
+      "sprite_hash": "8D47457A1F151443039D9034127FE8CC"
+    },
+    {
+      "sequence": 3,
+      "source_server_id": 27718,
+      "source_client_id": 26833,
+      "target_server_id": 28035,
+      "target_client_id": 27137,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Tecido_Marrom.png",
+      "source_sha256": "9F49D71D47199417D599159FB80F434DCF8F64E3D23AE3E3DB4E71A529BACBC1",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346855,
+        346855
+      ],
+      "sprite_hash": "54BCB1EE83EF2AD2BB5EA5D51D4FF5B4"
+    },
+    {
+      "sequence": 4,
+      "source_server_id": 27718,
+      "source_client_id": 26833,
+      "target_server_id": 28036,
+      "target_client_id": 27138,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Tecido_Preto.png",
+      "source_sha256": "E0F8B9E197E9731BD6E5AF5516274393A4E47D8281580B3AED29BA6F7FE76DBC",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346856,
+        346856
+      ],
+      "sprite_hash": "3D75353DAC9C616DE2F477C659975421"
+    },
+    {
+      "sequence": 5,
+      "source_server_id": 27718,
+      "source_client_id": 26833,
+      "target_server_id": 28037,
+      "target_client_id": 27139,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Tecido_Amarelo.png",
+      "source_sha256": "0963EA8D234A21F15D99925E6804B69ECF45623492A779064137485B11F45ABE",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346857,
+        346857
+      ],
+      "sprite_hash": "A6B7DBD3378FCACE41DCC1E6EE0FA907"
+    },
+    {
+      "sequence": 6,
+      "source_server_id": 27718,
+      "source_client_id": 26833,
+      "target_server_id": 28038,
+      "target_client_id": 27140,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Cera_de_Abelha.png",
+      "source_sha256": "C656C670F20B9B96C8DBCB831195447CA9B46903ED6BD299DCF2E4D11A2133C5",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346858,
+        346858
+      ],
+      "sprite_hash": "B7C6B67871224FAC46CE518F37A7EB6F"
+    },
+    {
+      "sequence": 7,
+      "source_server_id": 27718,
+      "source_client_id": 26833,
+      "target_server_id": 28039,
+      "target_client_id": 27141,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Katana_fragmentada.png",
+      "source_sha256": "1CD059A38D6C0D01E2BF86CC236F8E3C1AC5BFA9D3B0A6E5AD903C1243136345",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346859,
+        346859
+      ],
+      "sprite_hash": "9D1D9E3A46D4A368C3E49F9C4702A02F"
+    }
+  ],
+  "xml": {
+    "source_definitions": 1,
+    "target_definitions_written": 7,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      28033,
+      28034,
+      28035,
+      28036,
+      28037,
+      28038,
+      28039
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 9043404,
+    "item_nodes_scanned": 2515216
+  },
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261219-200336-049192",
+    "created_at": "2026-12-19T20:03:49.863707-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261219-200336-049192",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 5000223,
+        "sha256": "A57F5A81399DF3424D33854CEF0ACB00950CE538601B91D6D7BF9A063B3EADA2"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 577349752,
+        "sha256": "B69EE9AADF6F690BB5694B0956DF31EFA0CA3CE0891C71842449DE9B6530BFCB"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1116008,
+        "sha256": "6B6EA75E9E1DE695DB53BEFF1C40FCC5B4987763F25BFE4ACDF17CD748D5E318"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 93461295,
+        "sha256": "42ACE78216E67D2081547CDB827A09282DF4F2B895F018EB7E3B79FDF98109B8"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261219-200336-049192\\860.rar",
+        "size": 97583203,
+        "sha256": "B6D6D6E8380ABD0E99FECC75C49107DC75BF3A645F59CE3606B65AA8D1160C77"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261219-200336-049192\\items.rar",
+        "size": 536252,
+        "sha256": "FD489D0813171CDDDA549515F785ED8BB82830AF9D44EB70F32033083854D4F0"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261219-200336-049192\\world.zip",
+        "size": 22331118,
+        "sha256": "CA3635E77A456FE157BAB51AAD37A9E02AF4F969C22931CD5827B316C459ADBF"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "transaction_committed": true,
+  "old_dat_records_preserved": true,
+  "old_otb_nodes_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "final_validation_passed": true,
+  "warnings": [
+    "foram encontradas 2 variantes distintas de mapa"
+  ],
+  "errors": [],
+  "passed": true
+}

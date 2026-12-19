@@ -784,3 +784,15 @@ Versão anterior à edição `20261204-013952-092559`. Resultado em [relatório 
 
 - Removidos os metadados herdados de Naruto JS (`async-outfit`, `hidecreatureinfo` e `linked-outfit: 2252`) que trocavam a aparência ao final da animação. Ajustado `name-displacement: -36 -71` conforme os pixels. Os seis frames de 140 ms por grupo, ciclo contínuo e os binários DAT, SPR, OTB, XML e OTBM foram preservados.
 - Validação profunda e 37 destinos conferidos, incluindo desktop, mobile e NWO-STUDIO. Relatórios `reports/correction-boneco-neve-1555-20261219.json`, `reports/validation-final-boneco-neve-1555-20261219.json` e `reports/sync-runtime-boneco-neve-1555-20261219.json`.
+
+## 19/12/2026 — Materiais de Iwagakure
+
+- Importados sete materiais empilháveis como IDs novos a partir de Stone Dust (SID 27718/CID 26833): Red Piece of Cloth 28033/27135, Blue Piece of Cloth 28034/27136, Brown Piece of Cloth 28035/27137, Black Piece of Cloth 28036/27138, Yellow Piece of Cloth 28037/27139, Cera de Abelha 28038/27140 e Fragmento de Katana 28039/27141. Todos são coletáveis, comercializáveis e usam PNGs originais de 32 × 32. Preservados os registros anteriores do DAT/OTB e o payload de sprites antigos; os nomes, plurais e artigos XML foram definidos apenas nos novos itens.
+- Versão imutável `20261219-200336-049192`. Dry-run, pixels reexportados, SpriteHash, propriedades, mapa e validação profunda aprovados sem erros ou avisos. Os 37 destinos, RARs e ZIPs derivados do mapa oficial foram conferidos. Originais e manifestos em `importados/cloth-drops-iwa-20261219/`; relatórios `reports/import-cloth-drops-iwa-20261219.json`, `reports/verify-cloth-drops-iwa-20261219.json`, `reports/validation-final-cloth-drops-iwa-20261219.json`, `reports/sync-runtime-cloth-drops-iwa-20261219.json` e `reports/sync-map-zip-cloth-drops-iwa-20261219.json`.
+
+## 19/12/2026 — Remake dos pilares e novos alimentos e placas de fogo
+
+- Substituídos o Pilar da Colmeia (SID 27987/CID 27102), a outfit estática 1554 e o Pilar Grande (SID 28019/CID 27134). A versão grande preservou a composição de duas peças e prioridade On Top, assim como as propriedades DAT/OTB e o comportamento existente.
+- Criados oito itens novos: pilar destruído 28040/27142 (base 27989, sólido e fixo); Peixe Grelhado 28041/27143, Sashimi de Fugu 28042/27144 e Unagi ao Molho 28043/27145 (base 14654, empilhável e utilizável, sem descrição de cura herdada); variantes das placas 28044–28047/27146–27149 (bases 27914–27917, animações de três frames a 100 ms onde aplicável).
+- Versões imutáveis 20261219-203135-158115, 20261219-203238-542484, 20261219-203500-670776. Pixels, SpriteHash, propriedades, mapa e validação profunda conferidos sem erros ou avisos. Sincronização dos 37 destinos concluída. Originais e manifestos arquivados em `importados/pilares-alimentos-placas-20261219/`. Relatórios `reports/verify-pilares-alimentos-placas-20261219.json`, `reports/validation-final-pilares-alimentos-placas-20261219.json` e `reports/sync-runtime-pilares-alimentos-placas-20261219.json`.
+

@@ -1,0 +1,360 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\manifests\\pilares-alimentos-placas-20261219-new-items.csv",
+  "reference": null,
+  "item_count": 8,
+  "target_server_id_range": [
+    28040,
+    28047
+  ],
+  "target_client_id_range": [
+    27142,
+    27149
+  ],
+  "new_sprite_count": 14,
+  "sprite_id_range": [
+    346896,
+    346909
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 27989,
+      "source_client_id": 27104,
+      "target_server_id": 28040,
+      "target_client_id": 27142,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\item_12989_destruido_64x64.png",
+      "source_sha256": "9B0168E3B7197CEEA4CED2F37F3902AD20C35071312287F6A16E93B47D83F4B2",
+      "image_size": [
+        64,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 3,
+      "sprite_id_range": [
+        346896,
+        346898
+      ],
+      "sprite_hash": "39D205D514EFB630515FE7C649886EE9"
+    },
+    {
+      "sequence": 2,
+      "source_server_id": 14654,
+      "source_client_id": 13775,
+      "target_server_id": 28041,
+      "target_client_id": 27143,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Peixe_Grelhado.png",
+      "source_sha256": "50CD0B110F0D9DA81D16C4D9D5229CFDB3C8DA6114855FDD884C2F8B72BCE3DD",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346899,
+        346899
+      ],
+      "sprite_hash": "AE217CEDB2F6E1EE4E460A3EBE17E6A5"
+    },
+    {
+      "sequence": 3,
+      "source_server_id": 14654,
+      "source_client_id": 13775,
+      "target_server_id": 28042,
+      "target_client_id": 27144,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Sashimi_de_Fugu.png",
+      "source_sha256": "8CC63052E47BAE4C463C614DD022518EE246162B1C01ADDCE315C297C7BE2FF0",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346900,
+        346900
+      ],
+      "sprite_hash": "8130E75A5BDC48B1D71E66A2A55150FE"
+    },
+    {
+      "sequence": 4,
+      "source_server_id": 14654,
+      "source_client_id": 13775,
+      "target_server_id": 28043,
+      "target_client_id": 27145,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Unagi_ao_Molho.png",
+      "source_sha256": "AE977ED8A64C78DE0ECF4B77A8687952CDDF826432A6B509C6D2E7D607897D24",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346901,
+        346901
+      ],
+      "sprite_hash": "4E99F0BCFF1532B66F0E5C56BC62F61A"
+    },
+    {
+      "sequence": 5,
+      "source_server_id": 27914,
+      "source_client_id": 27029,
+      "target_server_id": 28044,
+      "target_client_id": 27146,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\01 - Levantado.png",
+      "source_sha256": "A8DFF278EA2CA1AB7A955DA2842BECEB5A9918A2BFB8A5CDD675965963570481",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346902,
+        346902
+      ],
+      "sprite_hash": "6BE8811A7A784890E4DD4E487DC97EA2"
+    },
+    {
+      "sequence": 6,
+      "source_server_id": 27915,
+      "source_client_id": 27030,
+      "target_server_id": 28045,
+      "target_client_id": 27147,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\pilares-alimentos-placas-20261219\\placa-descendo-vertical.png",
+      "source_sha256": "962F5334AE8C7A593923DBFE6BCC64ACAF8B21F812649BB724B8429E8C455737",
+      "image_size": [
+        32,
+        96
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 3,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 100,
+      "animation_async": false,
+      "sprite_id_count": 3,
+      "sprite_id_range": [
+        346903,
+        346905
+      ],
+      "sprite_hash": "1367B60B2061FF23C74C286F3C40BBD9"
+    },
+    {
+      "sequence": 7,
+      "source_server_id": 27916,
+      "source_client_id": 27031,
+      "target_server_id": 28046,
+      "target_client_id": 27148,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\03 - Pressionado.png",
+      "source_sha256": "CEDE4E77FFC1D4F8FABBF7AEF65A848F6FC542A05E607E7E03F659A9A97F3E3B",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        346906,
+        346906
+      ],
+      "sprite_hash": "ADB6C6842EA9178CEED31C16186BEBB9"
+    },
+    {
+      "sequence": 8,
+      "source_server_id": 27917,
+      "source_client_id": 27032,
+      "target_server_id": 28047,
+      "target_client_id": 27149,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\pilares-alimentos-placas-20261219\\placa-subindo-vertical.png",
+      "source_sha256": "EE604106EEC39F5E7F9AD158B55E603E4737EE8D6B84E399554CBE67DEF8DBBD",
+      "image_size": [
+        32,
+        96
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 3,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 100,
+      "animation_async": false,
+      "sprite_id_count": 3,
+      "sprite_id_range": [
+        346907,
+        346909
+      ],
+      "sprite_hash": "0F9EDF53765F87B573E82763AF9101C7"
+    }
+  ],
+  "xml": {
+    "source_definitions": 6,
+    "target_definitions_written": 8,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      28040,
+      28041,
+      28042,
+      28043,
+      28044,
+      28045,
+      28046,
+      28047
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 9043404,
+    "item_nodes_scanned": 2515216
+  },
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261219-203500-670776",
+    "created_at": "2026-12-19T20:35:14.809070-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261219-203500-670776",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 5000321,
+        "sha256": "1D1AEFB851F598CD45D0C86A1D204B3599C33B5A8F7F2C89BD55E8B02DDC989D"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 577422999,
+        "sha256": "C18B113DD21ACEC723999569AB34DA9D50AA26FC00AACAFCBE98A79A8038B974"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1116261,
+        "sha256": "12CDEDA2DA58FA459568D3ECDC0BDAD4D682ADCB9FE14BAAD466FAF54C4F3BFD"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 93461295,
+        "sha256": "42ACE78216E67D2081547CDB827A09282DF4F2B895F018EB7E3B79FDF98109B8"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261219-203500-670776\\860.rar",
+        "size": 97672656,
+        "sha256": "6041D70DFEE98D8C7B749E3A5AB7C5B0E4A57C6079E053392A3822B628959ACF"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261219-203500-670776\\items.rar",
+        "size": 536402,
+        "sha256": "49C2502250DB69788B02FEE5BB9F99AD27CAF9BB07B1E9B56D55BD44B7CD27AA"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261219-203500-670776\\world.zip",
+        "size": 22331118,
+        "sha256": "CA3635E77A456FE157BAB51AAD37A9E02AF4F969C22931CD5827B316C459ADBF"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "transaction_committed": true,
+  "old_dat_records_preserved": true,
+  "old_otb_nodes_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "final_validation_passed": true,
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}

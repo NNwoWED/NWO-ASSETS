@@ -1,0 +1,178 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\manifests\\pilares-alimentos-placas-20261219-replace-items.csv",
+  "profile": "tibia-860-v2-custom-extended",
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261219-203135-158115",
+    "created_at": "2026-12-19T20:31:48.313194-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261219-203135-158115",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 5000321,
+        "sha256": "75EB4A4C6911075C551EAE6031465B7D5685D6E4DE8920542B74AABA1E0E4205"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 577366483,
+        "sha256": "F70B7C8B339FCF821771FE3A940EEEBEFFBE2C89E0F3B91782BD3D99CB1A2E19"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1116261,
+        "sha256": "64F2FF802CF95E97895A1D01EE9F16D54BC966D0061EBA869FEE0B4AB59E1323"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 93461295,
+        "sha256": "42ACE78216E67D2081547CDB827A09282DF4F2B895F018EB7E3B79FDF98109B8"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261219-203135-158115\\860.rar",
+        "size": 97596199,
+        "sha256": "76AA1366B7252E39070901A523EF6068C77D197D0CF4113AE3E4A23229BE46DD"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261219-203135-158115\\items.rar",
+        "size": 536402,
+        "sha256": "4EFD32B906C22010CFAA8F748B72529ABF161E653A11F4847D59DA1E366CAB10"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261219-203135-158115\\world.zip",
+        "size": 22331118,
+        "sha256": "CA3635E77A456FE157BAB51AAD37A9E02AF4F969C22931CD5827B316C459ADBF"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "sprite_hash_gate": {
+    "sample_count": 64,
+    "mismatch_count": 0,
+    "mismatches": [],
+    "passed": true
+  },
+  "item_count": 2,
+  "new_sprite_count": 20,
+  "sprite_id_range": [
+    346860,
+    346879
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "client_id": 27102,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\image (11).png",
+      "file_sha256": "6E6948E6E709B50927BD0F0DEA5E940AF45250665BA65D95CE9BE00BF92B265B",
+      "pixels_sha256": "2E5B3F0E9CB9A45E0F6D5366702B7D3F596A4756041403752B006932F48DE96F",
+      "image_width": 64,
+      "image_height": 64,
+      "width_tiles": 2,
+      "height_tiles": 2,
+      "frames": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_ids": [
+        346860,
+        346861,
+        346862,
+        346863
+      ],
+      "sprite_hash": "85D7F1769C7DEF8A93C6A14436BD0BC1",
+      "layout_preserved": false,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_sequence": [],
+      "frame_durations_ms": []
+    },
+    {
+      "sequence": 2,
+      "client_id": 27134,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\pilares-alimentos-placas-20261219\\pilar-grande.png",
+      "file_sha256": "6798CEA6D940512D5B86A41E1B3EE0CF36619EB6C56410F585F13C8EBEE40DFF",
+      "pixels_sha256": "CC3F7EA27603753A313F7CD7063D4D739F36061ED6785342ABCC1D21B8092EE7",
+      "image_width": 128,
+      "image_height": 128,
+      "width_tiles": 4,
+      "height_tiles": 4,
+      "frames": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_ids": [
+        346864,
+        346865,
+        346866,
+        346867,
+        346868,
+        346869,
+        346870,
+        346871,
+        346872,
+        346873,
+        346874,
+        346875,
+        346876,
+        346877,
+        346878,
+        346879
+      ],
+      "sprite_hash": "C98E6EB009C4A346A8B1B09EF4E3E8A6",
+      "layout_preserved": false,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_sequence": [],
+      "frame_durations_ms": []
+    }
+  ],
+  "otb_nodes_updated": {
+    "27102": 1,
+    "27134": 1
+  },
+  "transaction_committed": true,
+  "output_hashes": {
+    "dat": "13B41E5051C68DB9F9F35A5AAB03DD8342641701E56F660179DD8E7C171A63EA",
+    "spr": "0816D22C7E9017F8F733767BB41C9C1402FE0168A97AE92358BE592724538905",
+    "otb": "12CDEDA2DA58FA459568D3ECDC0BDAD4D682ADCB9FE14BAAD466FAF54C4F3BFD"
+  },
+  "dat_non_targets_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "layout_preserved_client_ids": [],
+  "untouched_files_preserved": true,
+  "map_byte_equal": true,
+  "final_validation_passed": true,
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}

@@ -15810,7 +15810,10 @@
 		<attribute key="classe" value="2" />
 	</item>
 	<item id="24302" article="a" name="Mist Assassin Helmet">
-		<attribute key="armor" value="90" />
+		<attribute key="armor" value="80" />
+		<attribute key="attack" value="75" />
+		<attribute key="healthGain" value="20" />
+		<attribute key="healthTicks" value="1000" />
 		<attribute key="manaGain" value="20" />
 		<attribute key="manaTicks" value="3000" />
 		<attribute key="showattributes" value="1" />
@@ -15818,7 +15821,10 @@
 		<attribute key="classe" value="2" />
 	</item>
 	<item id="24303" article="a" name="Mist Assassin Cloth">
-		<attribute key="armor" value="180" />
+		<attribute key="armor" value="170" />
+		<attribute key="attack" value="150" />
+		<attribute key="healthGain" value="35" />
+		<attribute key="healthTicks" value="1000" />
 		<attribute key="manaGain" value="50" />
 		<attribute key="manaTicks" value="3000" />
 		<attribute key="showattributes" value="1" />
@@ -15827,6 +15833,9 @@
 	</item>
 	<item id="24304" article="a" name="Mist Assassin Legs">
 		<attribute key="armor" value="120" />
+		<attribute key="attack" value="100" />
+		<attribute key="healthGain" value="35" />
+		<attribute key="healthTicks" value="1000" />
 		<attribute key="manaGain" value="40" />
 		<attribute key="manaTicks" value="3000" />
 		<attribute key="showattributes" value="1" />
@@ -15834,7 +15843,9 @@
 		<attribute key="classe" value="2" />
 	</item>
 	<item id="24305" article="a" name="Mist Assassin Boots">
-		<attribute key="armor" value="80" />
+		<attribute key="armor" value="150" />
+		<attribute key="healthGain" value="10" />
+		<attribute key="healthTicks" value="1000" />
 		<attribute key="manaGain" value="20" />
 		<attribute key="manaTicks" value="3000" />
 		<attribute key="showattributes" value="1" />
@@ -15952,26 +15963,34 @@
 		<attribute key="market" value="1" />
 	</item>
 	<item id="24293" article="a" name="Mist Survivor Hood">
-		<attribute key="armor" value="110" />
+		<attribute key="armor" value="170" />
+		<attribute key="absorbPercentAll" value="4" />
+		<attribute key="description" value="+4% Protect All" />
 		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="head" />
 		<attribute key="classe" value="2" />
 	</item>
 	<item id="24294" article="a" name="Mist Survivor Armor">
-		<attribute key="armor" value="220" />
+		<attribute key="armor" value="340" />
+		<attribute key="absorbPercentAll" value="5" />
+		<attribute key="description" value="+5% Protect All" />
 		<attribute key="penetration" value="220" />
 		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="body" />
 		<attribute key="classe" value="2" />
 	</item>
 	<item id="24295" article="a" name="Mist Survivor Legs">
-		<attribute key="armor" value="150" />
+		<attribute key="armor" value="240" />
+		<attribute key="absorbPercentAll" value="3" />
+		<attribute key="description" value="+3% Protect All" />
 		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="legs" />
 		<attribute key="classe" value="2" />
 	</item>
 	<item id="24296" article="a" name="Mist Survivor Boots">
-		<attribute key="armor" value="100" />
+		<attribute key="armor" value="150" />
+		<attribute key="absorbPercentAll" value="3" />
+		<attribute key="description" value="+3% Protect All" />
 		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="feet" />
 		<attribute key="classe" value="2" />
@@ -21166,6 +21185,41 @@
 		<attribute key="market" value="1" />
 		<attribute key="defense" value="160" />
 	</item>
+	<item id="24356" article="a" name="Iwa Hybrid Hood">
+		<attribute key="armor" value="120" />
+		<attribute key="attack" value="120" />
+		<attribute key="showattributes" value="1" />
+		<attribute key="slotType" value="head" />
+		<attribute key="classe" value="4" />
+		<attribute key="market" value="1" />
+		<attribute key="description" value="Iwa Hybrid (4/4): +650 Healing Power e +100 por Tier da peça de menor Tier." />
+	</item>
+	<item id="24357" article="a" name="Iwa Hybrid Vest">
+		<attribute key="armor" value="210" />
+		<attribute key="attack" value="240" />
+		<attribute key="showattributes" value="1" />
+		<attribute key="slotType" value="body" />
+		<attribute key="classe" value="4" />
+		<attribute key="market" value="1" />
+		<attribute key="description" value="Iwa Hybrid (4/4): +650 Healing Power e +100 por Tier da peça de menor Tier." />
+	</item>
+	<item id="24358" article="a" name="Iwa Hybrid Legs">
+		<attribute key="armor" value="150" />
+		<attribute key="attack" value="160" />
+		<attribute key="showattributes" value="1" />
+		<attribute key="slotType" value="legs" />
+		<attribute key="classe" value="4" />
+		<attribute key="market" value="1" />
+		<attribute key="description" value="Iwa Hybrid (4/4): +650 Healing Power e +100 por Tier da peça de menor Tier." />
+	</item>
+	<item id="24359" article="a" name="Iwa Hybrid Boots">
+		<attribute key="armor" value="120" />
+		<attribute key="showattributes" value="1" />
+		<attribute key="slotType" value="feet" />
+		<attribute key="classe" value="4" />
+		<attribute key="market" value="1" />
+		<attribute key="description" value="Iwa Hybrid (4/4): +650 Healing Power e +100 por Tier da peça de menor Tier." />
+	</item>
 	<item id="24306" article="a" name="Iwa Amulet">
 		<attribute key="penetration" value="200" />
 		<attribute key="slotType" value="necklace" />
@@ -21725,4 +21779,44 @@
 	</item>
 	<item id="28019" article="um" name="Pilar Grande da Colmeia" />
 	<item fromid="28020" toid="28032" name="Poça de Mel" />
+	<item id="28033" article="a" name="Red Piece of Cloth" plural="Red Pieces of Cloth">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="28034" article="a" name="Blue Piece of Cloth" plural="Blue Pieces of Cloth">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="28035" article="a" name="Brown Piece of Cloth" plural="Brown Pieces of Cloth">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="28036" article="a" name="Black Piece of Cloth" plural="Black Pieces of Cloth">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="28037" article="a" name="Yellow Piece of Cloth" plural="Yellow Pieces of Cloth">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="28038" article="uma" name="Cera de Abelha" plural="Ceras de Abelha">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="28039" article="um" name="Fragmento de Katana" plural="Fragmentos de Katana">
+		<attribute key="market" value="1" />
+	</item>
+	<item id="28040" article="um" name="Pilar destruído (variante)"  plural="Pilares destruídos (variante)"/>
+	<item id="28041" article="um" name="Peixe Grelhado" plural="Peixes Grelhados">
+	</item>
+	<item id="28042" article="um" name="Sashimi de Fugu" plural="Sashimis de Fugu">
+	</item>
+	<item id="28043" article="um" name="Unagi ao Molho" plural="Unagis ao Molho">
+	</item>
+<item id="28044" article="uma" name="Placa de Pressão de Fogo Levantada (Variante)" plural="Placas de Pressão de Fogo Levantadas (Variante)">
+		<attribute key="description" value="It seems to be a switch." />
+	</item>
+<item id="28045" article="uma" name="Placa de Pressão de Fogo Descendo (Variante)" plural="Placas de Pressão de Fogo Descendo (Variante)">
+		<attribute key="description" value="It seems to be a switch." />
+	</item>
+<item id="28046" article="uma" name="Placa de Pressão de Fogo Pressionada (Variante)" plural="Placas de Pressão de Fogo Pressionadas (Variante)">
+		<attribute key="description" value="It seems to be a switch." />
+	</item>
+<item id="28047" article="uma" name="Placa de Pressão de Fogo Subindo (Variante)" plural="Placas de Pressão de Fogo Subindo (Variante)">
+		<attribute key="description" value="It seems to be a switch." />
+	</item>
 </items>
