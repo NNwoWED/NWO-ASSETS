@@ -1667,11 +1667,8 @@ creatures: // outfits
     hidecreatureinfo
     name-displacement: -44 -26
     linked-outfit: 2116
-  1555 // naruto js
-    async-outfit
-    hidecreatureinfo
-    name-displacement: -44 -26
-    linked-outfit: 2252
+  1555 // Boss Boneco de Neve
+    name-displacement: -36 -71
   1577
     name-displacement: -45 -26
   1572
@@ -2126,6 +2123,8 @@ creatures: // outfits
     name-displacement: -10 -22
   1052 // Iwagane Samurai
     name-displacement: -13 -33
+  1053 // Golem Magma
+    name-displacement: -12 -28
   1539 // Abelha Filhote
     name-displacement: -10 -24
   1540 // Bee Boss

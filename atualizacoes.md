@@ -773,3 +773,14 @@ Versão anterior à edição `20261204-013952-092559`. Resultado em [relatório 
 - Corrigido `name-displacement` de 157 outfits e de dois itens usados como aparência de monstro (159 aparências, 240 registros de formas normais/estreladas). Os offsets foram medidos pelos pixels das sprites e pela fórmula de posicionamento dos clients. Os nomes de Akamaru e Koji compartilham estas aparências. Os valores foram ajustados para manter margem mínima de 3 pixels nos frames auditados.
 - Incorporada a propriedade `floor-span: 2` do CID 27134 já publicada nos clients. Na auditoria final, as 243 formas visíveis com pixels ficaram dentro da faixa, 19 têm informações ocultas e `narutosummon` (192) não tem pixels na aparência.
 - A validação profunda e a sincronização dos 37 destinos passaram. Manifesto `manifests/name-displacement-mobs-20261219.csv`; relatórios `reports/aplicacao-name-displacement-mobs-20261219.json`, `reports/verify-name-displacement-mobs-20261219.json` e `reports/sync-runtime-name-displacement-mobs-20261219.json`.
+
+
+## 19/12/2026 — Outfit Golem Magma
+
+- Importado o Outfit ID 1053, com referência de layout 1032, 64 × 64 por frame, quatro direções, oito frames por grupo e duração de 100 ms. Ajustado `name-displacement: -12 -28`. O PNG original foi importado sem transformações e arquivado em `importados/golem-magma-20261219/`.
+- Versão `20261219-175429-451384`. Pixels, transparência e outros registros DAT preservados. Validação profunda e sincronização dos 37 destinos aprovadas. Relatórios `reports/import-golem-magma-20261219.json`, `reports/verify-golem-magma-20261219.json`, `reports/validation-final-golem-magma-20261219.json` e `reports/sync-runtime-golem-magma-20261219.json`.
+
+## 19/12/2026 — Normalização da outfit Boss Boneco de Neve (1555)
+
+- Removidos os metadados herdados de Naruto JS (`async-outfit`, `hidecreatureinfo` e `linked-outfit: 2252`) que trocavam a aparência ao final da animação. Ajustado `name-displacement: -36 -71` conforme os pixels. Os seis frames de 140 ms por grupo, ciclo contínuo e os binários DAT, SPR, OTB, XML e OTBM foram preservados.
+- Validação profunda e 37 destinos conferidos, incluindo desktop, mobile e NWO-STUDIO. Relatórios `reports/correction-boneco-neve-1555-20261219.json`, `reports/validation-final-boneco-neve-1555-20261219.json` e `reports/sync-runtime-boneco-neve-1555-20261219.json`.

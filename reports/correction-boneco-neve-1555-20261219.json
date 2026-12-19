@@ -1,0 +1,23 @@
+{
+  "outfit_id": 1555,
+  "before": "  1555 // naruto js\n    async-outfit\n    hidecreatureinfo\n    name-displacement: -44 -26\n    linked-outfit: 2252\n",
+  "after": "  1555 // Boss Boneco de Neve\n    name-displacement: -36 -71\n",
+  "metadata_sha256_before": "5F5FD58CD02D7BA0C77E843FFDE728B9DFC730B5D21408C9DC3AF273EE5C8DCF",
+  "metadata_sha256_after": "0E074666551F71F6646C57A578191EA9F2C9647464564B6E5A5FB5FDD78BF4F3",
+  "protected_hashes": {
+    "assets/860/Tibia.dat": "A57F5A81399DF3424D33854CEF0ACB00950CE538601B91D6D7BF9A063B3EADA2",
+    "assets/860/Tibia.spr": "B69EE9AADF6F690BB5694B0956DF31EFA0CA3CE0891C71842449DE9B6530BFCB",
+    "assets/items/items.otb": "6B6EA75E9E1DE695DB53BEFF1C40FCC5B4987763F25BFE4ACDF17CD748D5E318",
+    "assets/items/items.xml": "9FCD89907DB785C0E045C2A388ECBC8DBB331E8D8919CFAE6F11B2C93CE1E086",
+    "assets/world/mapanovo.otbm": "60998B339CC32BB5D13EBAE1E683D59C8EA4FF3AC85CCDC568FEF85954CC151F"
+  },
+  "dat_frames_per_group": [
+    6,
+    6
+  ],
+  "frame_duration_ms": 140,
+  "loop_count": 0,
+  "dat_animate_always_preserved": true,
+  "destinations_verified": 37,
+  "passed": true
+}
