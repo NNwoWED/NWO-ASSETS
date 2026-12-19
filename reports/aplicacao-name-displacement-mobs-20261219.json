@@ -1,0 +1,4229 @@
+{
+  "passed": true,
+  "transaction_committed": true,
+  "unique_appearances": 159,
+  "outfits": 157,
+  "item_appearances": 2,
+  "affected_monster_forms": 240,
+  "before_audit": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\reports\\auditoria-name-displacement-mobs-20261219-aplicacao.json",
+  "changes": [
+    {
+      "category": "outfits",
+      "client_id": 2245,
+      "registered_looktypes": [
+        2245
+      ],
+      "mobs": [
+        "Orochimaru Infected"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -12,
+        -24
+      ],
+      "new": [
+        -12,
+        -24
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2127,
+      "registered_looktypes": [
+        2127
+      ],
+      "mobs": [
+        "Comandante Raizen",
+        "Daimyo Kurogane",
+        "Dirt Swordsman",
+        "Ronin Desonrado"
+      ],
+      "records": 4,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -11,
+        -21
+      ],
+      "new": [
+        -11,
+        -21
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 751,
+      "registered_looktypes": [
+        751
+      ],
+      "mobs": [
+        "Boxer"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -2,
+        -10
+      ],
+      "new": [
+        -2,
+        -10
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1299,
+      "registered_looktypes": [
+        1299
+      ],
+      "mobs": [
+        "Kage",
+        "Trainer",
+        "sample"
+      ],
+      "records": 3,
+      "configured": true,
+      "old": [
+        -46,
+        -36
+      ],
+      "preview_proposal": [
+        -9,
+        -22
+      ],
+      "new": [
+        -9,
+        -22
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2041,
+      "registered_looktypes": [
+        2041
+      ],
+      "mobs": [
+        "Dummy South",
+        "Suspeito",
+        "Verificacao"
+      ],
+      "records": 3,
+      "configured": true,
+      "old": [
+        -44,
+        -44
+      ],
+      "preview_proposal": [
+        -5,
+        -25
+      ],
+      "new": [
+        -5,
+        -25
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2043,
+      "registered_looktypes": [
+        2043
+      ],
+      "mobs": [
+        "Dummy East"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -66,
+        -22
+      ],
+      "preview_proposal": [
+        -9,
+        -19
+      ],
+      "new": [
+        -9,
+        -19
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2102,
+      "registered_looktypes": [
+        2102
+      ],
+      "mobs": [
+        "deidarasummon"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        0,
+        -5
+      ],
+      "new": [
+        0,
+        -7
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_em_algumas_posicoes"
+    },
+    {
+      "category": "outfits",
+      "client_id": 434,
+      "registered_looktypes": [
+        434
+      ],
+      "mobs": [
+        "kibasummon"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -3,
+        -9
+      ],
+      "new": [
+        -3,
+        -9
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1358,
+      "registered_looktypes": [
+        1358
+      ],
+      "mobs": [
+        "tayuyasummon_a"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -111,
+        -102
+      ],
+      "preview_proposal": [
+        -32,
+        -59
+      ],
+      "new": [
+        -32,
+        -59
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1359,
+      "registered_looktypes": [
+        1359
+      ],
+      "mobs": [
+        "tayuyasummon_b"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -111,
+        -102
+      ],
+      "preview_proposal": [
+        -36,
+        -70
+      ],
+      "new": [
+        -36,
+        -70
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1322,
+      "registered_looktypes": [
+        1322
+      ],
+      "mobs": [
+        "sakurasummon"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -36,
+        -24
+      ],
+      "preview_proposal": [
+        -14,
+        -60
+      ],
+      "new": [
+        -14,
+        -63
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1022,
+      "registered_looktypes": [
+        1022
+      ],
+      "mobs": [
+        "Kankuro Karasu",
+        "Karasu Ascendant"
+      ],
+      "records": 2,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -15,
+        -26
+      ],
+      "new": [
+        -15,
+        -26
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1023,
+      "registered_looktypes": [
+        1023
+      ],
+      "mobs": [
+        "Kankuro Kuroari"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -40
+      ],
+      "preview_proposal": [
+        -17,
+        -34
+      ],
+      "new": [
+        -17,
+        -34
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1024,
+      "registered_looktypes": [
+        1024
+      ],
+      "mobs": [
+        "Kankuro Sanshou"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -36,
+        -19
+      ],
+      "preview_proposal": [
+        2,
+        -38
+      ],
+      "new": [
+        2,
+        -38
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1011,
+      "registered_looktypes": [
+        1011
+      ],
+      "mobs": [
+        "Adorador Shukaku Boss",
+        "Worshiper Ascendant"
+      ],
+      "records": 2,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -10,
+        -21
+      ],
+      "new": [
+        -10,
+        -21
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1012,
+      "registered_looktypes": [
+        1012
+      ],
+      "mobs": [
+        "Alma Afogada Boss",
+        "Soul Ascendant"
+      ],
+      "records": 3,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -13,
+        -31
+      ],
+      "new": [
+        -13,
+        -31
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1013,
+      "registered_looktypes": [
+        1013
+      ],
+      "mobs": [
+        "Assassin Ascendant",
+        "Simple Assassin Boss"
+      ],
+      "records": 8,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -12,
+        -25
+      ],
+      "new": [
+        -12,
+        -25
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1014,
+      "registered_looktypes": [
+        1014
+      ],
+      "mobs": [
+        "Duna Ascendant",
+        "Duna Boss"
+      ],
+      "records": 2,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -9,
+        -27
+      ],
+      "new": [
+        -9,
+        -27
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1015,
+      "registered_looktypes": [
+        1015
+      ],
+      "mobs": [
+        "Marionete Boss",
+        "Puppet Ascendant"
+      ],
+      "records": 2,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -12,
+        -29
+      ],
+      "new": [
+        -12,
+        -29
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1016,
+      "registered_looktypes": [
+        1016
+      ],
+      "mobs": [
+        "Nomad Ascendant",
+        "Nomade Perdido Boss"
+      ],
+      "records": 2,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -4,
+        -14
+      ],
+      "new": [
+        -4,
+        -14
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1017,
+      "registered_looktypes": [
+        1017
+      ],
+      "mobs": [
+        "Predador da Nevoa Profunda Boss",
+        "Predator Ascendant"
+      ],
+      "records": 3,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -12,
+        -24
+      ],
+      "new": [
+        -12,
+        -25
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1018,
+      "registered_looktypes": [
+        1018
+      ],
+      "mobs": [
+        "Disaster Ascendant",
+        "Sand Disaster Boss"
+      ],
+      "records": 2,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -9,
+        -40
+      ],
+      "new": [
+        -9,
+        -40
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1019,
+      "registered_looktypes": [
+        1019
+      ],
+      "mobs": [
+        "Scorpion Ascendant",
+        "Scorpion Boss"
+      ],
+      "records": 2,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -11,
+        -38
+      ],
+      "new": [
+        -11,
+        -38
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1020,
+      "registered_looktypes": [
+        1020
+      ],
+      "mobs": [
+        "Shukaku Ascendant",
+        "Shukaku Fragment Boss"
+      ],
+      "records": 2,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -12,
+        -24
+      ],
+      "new": [
+        -12,
+        -24
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1021,
+      "registered_looktypes": [
+        1021
+      ],
+      "mobs": [
+        "Mestre Ninja Boss",
+        "Ninja Ascendant"
+      ],
+      "records": 3,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -13,
+        -27
+      ],
+      "new": [
+        -13,
+        -27
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "items",
+      "client_id": 27102,
+      "registered_looktypes": [
+        27987
+      ],
+      "mobs": [
+        "Pilar da Colmeia"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -17,
+        -39
+      ],
+      "new": [
+        -17,
+        -39
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "items",
+      "client_id": 26365,
+      "registered_looktypes": [
+        27250
+      ],
+      "mobs": [
+        "Pilar de Mel"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -16,
+        -39
+      ],
+      "new": [
+        -16,
+        -39
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1539,
+      "registered_looktypes": [
+        1539
+      ],
+      "mobs": [
+        "Abelha Filhote",
+        "Kamizuru Bee"
+      ],
+      "records": 2,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -10,
+        -22
+      ],
+      "new": [
+        -10,
+        -24
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 707,
+      "registered_looktypes": [
+        707
+      ],
+      "mobs": [
+        "Bandido das Ruinas",
+        "Bandit",
+        "Bandit100"
+      ],
+      "records": 3,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -2,
+        -10
+      ],
+      "new": [
+        -2,
+        -10
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1031,
+      "registered_looktypes": [
+        1031
+      ],
+      "mobs": [
+        "Bandit Ascendant"
+      ],
+      "records": 3,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -11,
+        -28
+      ],
+      "new": [
+        -11,
+        -28
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 643,
+      "registered_looktypes": [
+        643
+      ],
+      "mobs": [
+        "Bandit Sword"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -10,
+        -22
+      ],
+      "new": [
+        -10,
+        -22
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 664,
+      "registered_looktypes": [
+        664
+      ],
+      "mobs": [
+        "Strong Bandit"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -36,
+        -30
+      ],
+      "preview_proposal": [
+        -11,
+        -18
+      ],
+      "new": [
+        -11,
+        -18
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 655,
+      "registered_looktypes": [
+        655
+      ],
+      "mobs": [
+        "Bandit Shinobi"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -39,
+        -31
+      ],
+      "preview_proposal": [
+        -11,
+        -20
+      ],
+      "new": [
+        -11,
+        -20
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2003,
+      "registered_looktypes": [
+        2003
+      ],
+      "mobs": [
+        "Bear"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -12,
+        12
+      ],
+      "preview_proposal": [
+        -2,
+        -16
+      ],
+      "new": [
+        -2,
+        -16
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1047,
+      "registered_looktypes": [
+        1047
+      ],
+      "mobs": [
+        "Bear Ascendant"
+      ],
+      "records": 2,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -5,
+        -23
+      ],
+      "new": [
+        -5,
+        -23
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2007,
+      "registered_looktypes": [
+        2007
+      ],
+      "mobs": [
+        "Enraged Bear"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -16,
+        12
+      ],
+      "preview_proposal": [
+        -4,
+        -23
+      ],
+      "new": [
+        -4,
+        -23
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2036,
+      "registered_looktypes": [
+        2036
+      ],
+      "mobs": [
+        "Boar"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -6,
+        26
+      ],
+      "preview_proposal": [
+        2,
+        -7
+      ],
+      "new": [
+        2,
+        -7
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1033,
+      "registered_looktypes": [
+        1033
+      ],
+      "mobs": [
+        "Boar Ascendant"
+      ],
+      "records": 2,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -6,
+        -20
+      ],
+      "new": [
+        -6,
+        -20
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 706,
+      "registered_looktypes": [
+        706
+      ],
+      "mobs": [
+        "Gennin"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -10,
+        -18
+      ],
+      "new": [
+        -10,
+        -18
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1042,
+      "registered_looktypes": [
+        1042
+      ],
+      "mobs": [
+        "Chunnin"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -11,
+        -18
+      ],
+      "new": [
+        -11,
+        -18
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2037,
+      "registered_looktypes": [
+        2037
+      ],
+      "mobs": [
+        "Old Boar"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        0,
+        12
+      ],
+      "preview_proposal": [
+        0,
+        -13
+      ],
+      "new": [
+        0,
+        -13
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 641,
+      "registered_looktypes": [
+        641
+      ],
+      "mobs": [
+        "Elite Shinobi"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -10,
+        -18
+      ],
+      "new": [
+        -10,
+        -18
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 642,
+      "registered_looktypes": [
+        642
+      ],
+      "mobs": [
+        "Shinobi Ascendant",
+        "Shinobi Boss",
+        "Shinobi Boss do Posto"
+      ],
+      "records": 4,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -13,
+        -30
+      ],
+      "new": [
+        -13,
+        -30
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 647,
+      "registered_looktypes": [
+        647
+      ],
+      "mobs": [
+        "Kagen Uchiha"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -10,
+        -17
+      ],
+      "new": [
+        -10,
+        -17
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1046,
+      "registered_looktypes": [
+        1046
+      ],
+      "mobs": [
+        "Uchiha Ascendant"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -20
+      ],
+      "new": [
+        -12,
+        -20
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 648,
+      "registered_looktypes": [
+        648
+      ],
+      "mobs": [
+        "Monk"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -9,
+        -16
+      ],
+      "new": [
+        -9,
+        -16
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2243,
+      "registered_looktypes": [
+        2243
+      ],
+      "mobs": [
+        "Elite Monk",
+        "Monk Ascendant"
+      ],
+      "records": 3,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -8,
+        -15
+      ],
+      "new": [
+        -8,
+        -15
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 649,
+      "registered_looktypes": [
+        649
+      ],
+      "mobs": [
+        "Monk Chiriku"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -8,
+        -15
+      ],
+      "new": [
+        -8,
+        -15
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2242,
+      "registered_looktypes": [
+        2242
+      ],
+      "mobs": [
+        "Kenjin Ascendant",
+        "Monk Boss"
+      ],
+      "records": 3,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -10,
+        -20
+      ],
+      "new": [
+        -10,
+        -20
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2244,
+      "registered_looktypes": [
+        2244
+      ],
+      "mobs": [
+        "Kenjin Monk"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -12,
+        -21
+      ],
+      "new": [
+        -12,
+        -21
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2235,
+      "registered_looktypes": [
+        2235
+      ],
+      "mobs": [
+        "Hunter Ascendant",
+        "Old Hunter"
+      ],
+      "records": 3,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -11,
+        -21
+      ],
+      "new": [
+        -11,
+        -21
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2237,
+      "registered_looktypes": [
+        2237
+      ],
+      "mobs": [
+        "Hunter"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -10,
+        -20
+      ],
+      "new": [
+        -10,
+        -20
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2236,
+      "registered_looktypes": [
+        2236
+      ],
+      "mobs": [
+        "Huntress"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -10,
+        -20
+      ],
+      "new": [
+        -10,
+        -20
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 639,
+      "registered_looktypes": [
+        639
+      ],
+      "mobs": [
+        "Shinobi"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -10,
+        -17
+      ],
+      "new": [
+        -10,
+        -17
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2250,
+      "registered_looktypes": [
+        2250
+      ],
+      "mobs": [
+        "Fang Shinobi"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -12,
+        -21
+      ],
+      "new": [
+        -12,
+        -21
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2248,
+      "registered_looktypes": [
+        2248
+      ],
+      "mobs": [
+        "Fang Ascendant",
+        "Fang Boss"
+      ],
+      "records": 3,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -12,
+        -24
+      ],
+      "new": [
+        -12,
+        -24
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2249,
+      "registered_looktypes": [
+        2249
+      ],
+      "mobs": [
+        "Fang Defender"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -12,
+        -22
+      ],
+      "new": [
+        -12,
+        -22
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2014,
+      "registered_looktypes": [
+        2014
+      ],
+      "mobs": [
+        "Snake"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -3,
+        -15
+      ],
+      "new": [
+        -3,
+        -15
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1043,
+      "registered_looktypes": [
+        1043
+      ],
+      "mobs": [
+        "Snake Ascendant"
+      ],
+      "records": 2,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -2,
+        -17
+      ],
+      "new": [
+        -2,
+        -17
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2015,
+      "registered_looktypes": [
+        2015
+      ],
+      "mobs": [
+        "Toxic Snake"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        6,
+        6
+      ],
+      "preview_proposal": [
+        4,
+        -7
+      ],
+      "new": [
+        4,
+        -16
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 640,
+      "registered_looktypes": [
+        640
+      ],
+      "mobs": [
+        "Strong Shinobi"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -10,
+        -19
+      ],
+      "new": [
+        -10,
+        -19
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2024,
+      "registered_looktypes": [
+        2024
+      ],
+      "mobs": [
+        "White Wolf"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -3,
+        -24
+      ],
+      "new": [
+        -3,
+        -24
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1034,
+      "registered_looktypes": [
+        1034
+      ],
+      "mobs": [
+        "Wolf Ascendant"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -4,
+        -24
+      ],
+      "new": [
+        -4,
+        -24
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2025,
+      "registered_looktypes": [
+        2025
+      ],
+      "mobs": [
+        "Black Wolf"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -3,
+        -24
+      ],
+      "new": [
+        -3,
+        -24
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2139,
+      "registered_looktypes": [
+        2139
+      ],
+      "mobs": [
+        "Bandit Boss",
+        "Bandit Boss da Arena",
+        "Bandit Boss da Arena sem Recompensa",
+        "Bandit Boss da Captura",
+        "Bandit Boss da Captura sem Recompensa",
+        "Bandit Chief"
+      ],
+      "records": 6,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -5,
+        -22
+      ],
+      "new": [
+        -5,
+        -22
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2268,
+      "registered_looktypes": [
+        2268
+      ],
+      "mobs": [
+        "Scyther Assassin"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -19
+      ],
+      "new": [
+        -12,
+        -19
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2254,
+      "registered_looktypes": [
+        2254
+      ],
+      "mobs": [
+        "Scyther Soul",
+        "Soul assassin"
+      ],
+      "records": 2,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -15,
+        -22
+      ],
+      "new": [
+        -15,
+        -22
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2269,
+      "registered_looktypes": [
+        2269
+      ],
+      "mobs": [
+        "Mage Assassin"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -10,
+        -32
+      ],
+      "new": [
+        -10,
+        -33
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2270,
+      "registered_looktypes": [
+        2270
+      ],
+      "mobs": [
+        "Berserker Assassin"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -10,
+        -20
+      ],
+      "new": [
+        -10,
+        -20
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2271,
+      "registered_looktypes": [
+        2271
+      ],
+      "mobs": [
+        "Blade Assassin"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -23
+      ],
+      "new": [
+        -12,
+        -23
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2272,
+      "registered_looktypes": [
+        2272
+      ],
+      "mobs": [
+        "Laboratory Chief"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -10,
+        -25
+      ],
+      "new": [
+        -10,
+        -25
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2273,
+      "registered_looktypes": [
+        2273
+      ],
+      "mobs": [
+        "Assassin Chief"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -14,
+        -27
+      ],
+      "new": [
+        -14,
+        -27
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2284,
+      "registered_looktypes": [
+        2284
+      ],
+      "mobs": [
+        "Assassin Boss"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -64,
+        -64
+      ],
+      "preview_proposal": [
+        -21,
+        -59
+      ],
+      "new": [
+        -21,
+        -59
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2274,
+      "registered_looktypes": [
+        2274
+      ],
+      "mobs": [
+        "Sumo Assassin"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -11,
+        -25
+      ],
+      "new": [
+        -11,
+        -25
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2275,
+      "registered_looktypes": [
+        2275
+      ],
+      "mobs": [
+        "Ninja Assassin"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -11,
+        -25
+      ],
+      "new": [
+        -11,
+        -25
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2128,
+      "registered_looktypes": [
+        2128
+      ],
+      "mobs": [
+        "Guardiao da Ancora",
+        "Soul de Treinamento",
+        "Soul defense",
+        "Soul of Vengence"
+      ],
+      "records": 4,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -14,
+        -19
+      ],
+      "new": [
+        -14,
+        -19
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2126,
+      "registered_looktypes": [
+        2126
+      ],
+      "mobs": [
+        "Living Soul"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -7,
+        -22
+      ],
+      "new": [
+        -7,
+        -22
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2124,
+      "registered_looktypes": [
+        2124
+      ],
+      "mobs": [
+        "Fog Soul",
+        "Sombra Amaldicoada",
+        "Sombra Amaldicoada Distante",
+        "Soul Ascendant"
+      ],
+      "records": 4,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -7,
+        -21
+      ],
+      "new": [
+        -7,
+        -22
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2123,
+      "registered_looktypes": [
+        2123
+      ],
+      "mobs": [
+        "Summon Soul"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -7,
+        -21
+      ],
+      "new": [
+        -7,
+        -22
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2130,
+      "registered_looktypes": [
+        2130
+      ],
+      "mobs": [
+        "Water Shinobi"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -14,
+        -35
+      ],
+      "new": [
+        -14,
+        -35
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2143,
+      "registered_looktypes": [
+        2143
+      ],
+      "mobs": [
+        "Water Ascendant",
+        "Water Assassin Boss"
+      ],
+      "records": 3,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -10,
+        -28
+      ],
+      "new": [
+        -10,
+        -28
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2117,
+      "registered_looktypes": [
+        2117
+      ],
+      "mobs": [
+        "Water Assassin"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -21
+      ],
+      "new": [
+        -12,
+        -21
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2137,
+      "registered_looktypes": [
+        2137
+      ],
+      "mobs": [
+        "Vulture"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -20,
+        6
+      ],
+      "preview_proposal": [
+        -11,
+        -25
+      ],
+      "new": [
+        -11,
+        -27
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1038,
+      "registered_looktypes": [
+        1038
+      ],
+      "mobs": [
+        "Vulture Ascendant"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -10,
+        -25
+      ],
+      "new": [
+        -10,
+        -27
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2150,
+      "registered_looktypes": [
+        2150
+      ],
+      "mobs": [
+        "Ninja",
+        "Ninja de Treinamento"
+      ],
+      "records": 2,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -4,
+        -18
+      ],
+      "new": [
+        -4,
+        -18
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2169,
+      "registered_looktypes": [
+        2169
+      ],
+      "mobs": [
+        "Sumo"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -11,
+        -25
+      ],
+      "new": [
+        -11,
+        -25
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2278,
+      "registered_looktypes": [
+        2278
+      ],
+      "mobs": [
+        "Predator",
+        "Predator de Treinamento"
+      ],
+      "records": 2,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -11,
+        -24
+      ],
+      "new": [
+        -11,
+        -25
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2279,
+      "registered_looktypes": [
+        2279
+      ],
+      "mobs": [
+        "Bruiser"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -26
+      ],
+      "new": [
+        -12,
+        -26
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2276,
+      "registered_looktypes": [
+        2276
+      ],
+      "mobs": [
+        "Monkey"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -6,
+        -13
+      ],
+      "new": [
+        -6,
+        -13
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1040,
+      "registered_looktypes": [
+        1040
+      ],
+      "mobs": [
+        "Monkey Ascendant"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -6,
+        -13
+      ],
+      "new": [
+        -6,
+        -13
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2277,
+      "registered_looktypes": [
+        2277
+      ],
+      "mobs": [
+        "Pirate Chief"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -22
+      ],
+      "new": [
+        -12,
+        -22
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2281,
+      "registered_looktypes": [
+        2281
+      ],
+      "mobs": [
+        "Konoha Spy"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -10,
+        -20
+      ],
+      "new": [
+        -10,
+        -20
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2280,
+      "registered_looktypes": [
+        2280
+      ],
+      "mobs": [
+        "Konoha Jounin"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -11,
+        -18
+      ],
+      "new": [
+        -11,
+        -18
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2282,
+      "registered_looktypes": [
+        2282
+      ],
+      "mobs": [
+        "Giant Turtle"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -6,
+        -27
+      ],
+      "new": [
+        -6,
+        -27
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2283,
+      "registered_looktypes": [
+        2283
+      ],
+      "mobs": [
+        "Turtle",
+        "Turtle de Treinamento"
+      ],
+      "records": 2,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -7,
+        -24
+      ],
+      "new": [
+        -7,
+        -24
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1041,
+      "registered_looktypes": [
+        1041
+      ],
+      "mobs": [
+        "Turtle Ascendant"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -7,
+        -24
+      ],
+      "new": [
+        -7,
+        -24
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 645,
+      "registered_looktypes": [
+        645
+      ],
+      "mobs": [
+        "Swordsman"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -13,
+        -32
+      ],
+      "new": [
+        -13,
+        -32
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 646,
+      "registered_looktypes": [
+        646
+      ],
+      "mobs": [
+        "Swordsman Ascendant",
+        "Swordsman Boss"
+      ],
+      "records": 5,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -18,
+        -39
+      ],
+      "new": [
+        -18,
+        -39
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 662,
+      "registered_looktypes": [
+        662
+      ],
+      "mobs": [
+        "Strong Swordsman"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -10,
+        -20
+      ],
+      "new": [
+        -10,
+        -20
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 663,
+      "registered_looktypes": [
+        663
+      ],
+      "mobs": [
+        "Elite Swordsman"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -17,
+        -38
+      ],
+      "new": [
+        -17,
+        -38
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2013,
+      "registered_looktypes": [
+        2013
+      ],
+      "mobs": [
+        "Tiger"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -36,
+        -24
+      ],
+      "preview_proposal": [
+        0,
+        -17
+      ],
+      "new": [
+        0,
+        -20
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1045,
+      "registered_looktypes": [
+        1045
+      ],
+      "mobs": [
+        "Tiger Ascendant"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -32,
+        -49
+      ],
+      "new": [
+        -32,
+        -49
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2030,
+      "registered_looktypes": [
+        2030
+      ],
+      "mobs": [
+        "Spider"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        0,
+        -6
+      ],
+      "new": [
+        0,
+        -7
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_em_algumas_posicoes"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1030,
+      "registered_looktypes": [
+        1030
+      ],
+      "mobs": [
+        "Spider Ascendant"
+      ],
+      "records": 2,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -11,
+        -23
+      ],
+      "new": [
+        -11,
+        -23
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2029,
+      "registered_looktypes": [
+        2029
+      ],
+      "mobs": [
+        "Giant Spider"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -30,
+        2
+      ],
+      "preview_proposal": [
+        -12,
+        -23
+      ],
+      "new": [
+        -12,
+        -23
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2120,
+      "registered_looktypes": [
+        2120
+      ],
+      "mobs": [
+        "Cursed puppet"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -23
+      ],
+      "new": [
+        -12,
+        -23
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2191,
+      "registered_looktypes": [
+        2191
+      ],
+      "mobs": [
+        "Karasu"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -5,
+        -13
+      ],
+      "new": [
+        -5,
+        -17
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2121,
+      "registered_looktypes": [
+        2121
+      ],
+      "mobs": [
+        "Duna"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -36,
+        -24
+      ],
+      "preview_proposal": [
+        -9,
+        -24
+      ],
+      "new": [
+        -9,
+        -26
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2136,
+      "registered_looktypes": [
+        2136
+      ],
+      "mobs": [
+        "Lizard"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -5,
+        -26
+      ],
+      "new": [
+        -5,
+        -26
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1037,
+      "registered_looktypes": [
+        1037
+      ],
+      "mobs": [
+        "Lizard Ascendant"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -5,
+        -26
+      ],
+      "new": [
+        -5,
+        -26
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2135,
+      "registered_looktypes": [
+        2135
+      ],
+      "mobs": [
+        "Nomad"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -4,
+        -13
+      ],
+      "new": [
+        -4,
+        -13
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2134,
+      "registered_looktypes": [
+        2134
+      ],
+      "mobs": [
+        "Puppet Chief"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -30
+      ],
+      "preview_proposal": [
+        -10,
+        -21
+      ],
+      "new": [
+        -10,
+        -21
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2093,
+      "registered_looktypes": [
+        2093
+      ],
+      "mobs": [
+        "Sand Disaster"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -23,
+        -55
+      ],
+      "new": [
+        -23,
+        -55
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2133,
+      "registered_looktypes": [
+        2133
+      ],
+      "mobs": [
+        "Scarab"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -20,
+        6
+      ],
+      "preview_proposal": [
+        -4,
+        -17
+      ],
+      "new": [
+        -4,
+        -17
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1036,
+      "registered_looktypes": [
+        1036
+      ],
+      "mobs": [
+        "Scarab Ascendant"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -4,
+        -17
+      ],
+      "new": [
+        -4,
+        -17
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2119,
+      "registered_looktypes": [
+        2119
+      ],
+      "mobs": [
+        "Shukaku Fragment"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -10,
+        -19
+      ],
+      "new": [
+        -10,
+        -19
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2132,
+      "registered_looktypes": [
+        2132
+      ],
+      "mobs": [
+        "Shukaku Worshiper"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -10,
+        -20
+      ],
+      "new": [
+        -10,
+        -20
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 711,
+      "registered_looktypes": [
+        711
+      ],
+      "mobs": [
+        "Suna Shinobi"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -10,
+        -18
+      ],
+      "new": [
+        -10,
+        -18
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2198,
+      "registered_looktypes": [
+        2198
+      ],
+      "mobs": [
+        "Suna Ascendant"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -11,
+        -21
+      ],
+      "new": [
+        -11,
+        -21
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2017,
+      "registered_looktypes": [
+        2017
+      ],
+      "mobs": [
+        "Giant Scorpion"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -22,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -38
+      ],
+      "new": [
+        -12,
+        -38
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2239,
+      "registered_looktypes": [
+        2239
+      ],
+      "mobs": [
+        "Scorpion Tamer"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -10,
+        -18
+      ],
+      "new": [
+        -10,
+        -18
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2238,
+      "registered_looktypes": [
+        2238
+      ],
+      "mobs": [
+        "Scorpion Samurai Boss",
+        "Tamer Ascendant"
+      ],
+      "records": 3,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -12,
+        -24
+      ],
+      "new": [
+        -12,
+        -24
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2240,
+      "registered_looktypes": [
+        2240
+      ],
+      "mobs": [
+        "Scorpion Shinobi"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -11,
+        -27
+      ],
+      "new": [
+        -11,
+        -27
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2164,
+      "registered_looktypes": [
+        2164
+      ],
+      "mobs": [
+        "Concentrate Monk"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -5,
+        -16
+      ],
+      "new": [
+        -5,
+        -16
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2138,
+      "registered_looktypes": [
+        2138
+      ],
+      "mobs": [
+        "Electric Hawk"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -26,
+        -58
+      ],
+      "new": [
+        -26,
+        -63
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2163,
+      "registered_looktypes": [
+        2163
+      ],
+      "mobs": [
+        "Lightning Panther"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -6,
+        -25
+      ],
+      "new": [
+        -6,
+        -25
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2140,
+      "registered_looktypes": [
+        2140
+      ],
+      "mobs": [
+        "Raikage Boss"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -6,
+        -17
+      ],
+      "new": [
+        -6,
+        -17
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2168,
+      "registered_looktypes": [
+        2168
+      ],
+      "mobs": [
+        "Reaper"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -11,
+        -36
+      ],
+      "new": [
+        -11,
+        -36
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2144,
+      "registered_looktypes": [
+        2144
+      ],
+      "mobs": [
+        "Chakra Golem",
+        "Magma Dungeon Golem"
+      ],
+      "records": 2,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -29
+      ],
+      "new": [
+        -12,
+        -29
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1032,
+      "registered_looktypes": [
+        1032
+      ],
+      "mobs": [
+        "Golem Ascendant",
+        "Magma Dungeon Boss",
+        "Magma Golem"
+      ],
+      "records": 3,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -13,
+        -29
+      ],
+      "new": [
+        -13,
+        -29
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2142,
+      "registered_looktypes": [
+        2142
+      ],
+      "mobs": [
+        "Giant Lizard"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -15,
+        -32
+      ],
+      "new": [
+        -15,
+        -32
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2131,
+      "registered_looktypes": [
+        2131
+      ],
+      "mobs": [
+        "Dirt Pugilist"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -21
+      ],
+      "new": [
+        -12,
+        -21
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2034,
+      "registered_looktypes": [
+        2034
+      ],
+      "mobs": [
+        "Sai Fighter"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -13,
+        -32
+      ],
+      "new": [
+        -13,
+        -32
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2165,
+      "registered_looktypes": [
+        2165
+      ],
+      "mobs": [
+        "Earth Monk"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -12,
+        -29
+      ],
+      "new": [
+        -12,
+        -29
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 2145,
+      "registered_looktypes": [
+        2145
+      ],
+      "mobs": [
+        "Gorila"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -16,
+        -45
+      ],
+      "new": [
+        -16,
+        -45
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1039,
+      "registered_looktypes": [
+        1039
+      ],
+      "mobs": [
+        "Gorila Ascendant",
+        "Obsidian Golem"
+      ],
+      "records": 2,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -16,
+        -45
+      ],
+      "new": [
+        -16,
+        -45
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1049,
+      "registered_looktypes": [
+        1049
+      ],
+      "mobs": [
+        "Lava Golem"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -20,
+        -44
+      ],
+      "new": [
+        -20,
+        -44
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1050,
+      "registered_looktypes": [
+        1050
+      ],
+      "mobs": [
+        "Iwagane Monk"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -31
+      ],
+      "new": [
+        -12,
+        -31
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1545,
+      "registered_looktypes": [
+        1545
+      ],
+      "mobs": [
+        "Iwa Samurai",
+        "Iwagane Ascendant"
+      ],
+      "records": 3,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -38
+      ],
+      "new": [
+        -12,
+        -38
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1051,
+      "registered_looktypes": [
+        1051
+      ],
+      "mobs": [
+        "Mine Stalker"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -10,
+        -22
+      ],
+      "new": [
+        -10,
+        -22
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1542,
+      "registered_looktypes": [
+        1542
+      ],
+      "mobs": [
+        "Mine Ascendant",
+        "Miner Boss"
+      ],
+      "records": 2,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -10,
+        -23
+      ],
+      "new": [
+        -10,
+        -23
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1052,
+      "registered_looktypes": [
+        1052
+      ],
+      "mobs": [
+        "Iwagane Samurai"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -13,
+        -33
+      ],
+      "new": [
+        -13,
+        -33
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1048,
+      "registered_looktypes": [
+        1048
+      ],
+      "mobs": [
+        "Stone Fighter"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -11,
+        -23
+      ],
+      "new": [
+        -11,
+        -23
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1541,
+      "registered_looktypes": [
+        1541
+      ],
+      "mobs": [
+        "Basilisk Boss",
+        "Stone Ascendant"
+      ],
+      "records": 2,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -23
+      ],
+      "new": [
+        -12,
+        -23
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1540,
+      "registered_looktypes": [
+        1540
+      ],
+      "mobs": [
+        "Bee Boss"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -18,
+        -49
+      ],
+      "new": [
+        -18,
+        -49
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1543,
+      "registered_looktypes": [
+        1543
+      ],
+      "mobs": [
+        "Kamizuru Kunoichi"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -20
+      ],
+      "new": [
+        -12,
+        -20
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1566,
+      "registered_looktypes": [
+        1566
+      ],
+      "mobs": [
+        "Kamizuru Ascendant"
+      ],
+      "records": 2,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -23
+      ],
+      "new": [
+        -12,
+        -23
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1544,
+      "registered_looktypes": [
+        1544
+      ],
+      "mobs": [
+        "Kamizuru Shinobi"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -23
+      ],
+      "new": [
+        -12,
+        -23
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1546,
+      "registered_looktypes": [
+        1546
+      ],
+      "mobs": [
+        "Doton Warrior"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -11,
+        -21
+      ],
+      "new": [
+        -11,
+        -21
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1547,
+      "registered_looktypes": [
+        1547
+      ],
+      "mobs": [
+        "Enraged Monk"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -27
+      ],
+      "new": [
+        -12,
+        -27
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1548,
+      "registered_looktypes": [
+        1548
+      ],
+      "mobs": [
+        "Iwa Shinobi"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -13,
+        -22
+      ],
+      "new": [
+        -13,
+        -22
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1044,
+      "registered_looktypes": [
+        1044
+      ],
+      "mobs": [
+        "Iwa Ascendant"
+      ],
+      "records": 2,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -23
+      ],
+      "new": [
+        -12,
+        -23
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1549,
+      "registered_looktypes": [
+        1549
+      ],
+      "mobs": [
+        "Ancient Shinobi"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -13,
+        -23
+      ],
+      "new": [
+        -13,
+        -23
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1550,
+      "registered_looktypes": [
+        1550
+      ],
+      "mobs": [
+        "Doton Soldier"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -24
+      ],
+      "new": [
+        -12,
+        -24
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1551,
+      "registered_looktypes": [
+        1551
+      ],
+      "mobs": [
+        "Carcereiro da Nevoa"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -12,
+        -24
+      ],
+      "new": [
+        -12,
+        -24
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1553,
+      "registered_looktypes": [
+        1553
+      ],
+      "mobs": [
+        "Bikochu"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -9,
+        -23
+      ],
+      "new": [
+        -9,
+        -23
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1552,
+      "registered_looktypes": [
+        1552
+      ],
+      "mobs": [
+        "Pequeno Bikochu"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -10,
+        -19
+      ],
+      "new": [
+        -10,
+        -19
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    },
+    {
+      "category": "outfits",
+      "client_id": 436,
+      "registered_looktypes": [
+        436
+      ],
+      "mobs": [
+        "Akamaru do Rastro"
+      ],
+      "records": 1,
+      "configured": true,
+      "old": [
+        -44,
+        -26
+      ],
+      "preview_proposal": [
+        -8,
+        -21
+      ],
+      "new": [
+        -8,
+        -21
+      ],
+      "min_clearance_px": 4,
+      "old_reason": "deslocado_horizontal"
+    },
+    {
+      "category": "outfits",
+      "client_id": 1564,
+      "registered_looktypes": [
+        1564
+      ],
+      "mobs": [
+        "Uruchi do Rastro"
+      ],
+      "records": 1,
+      "configured": false,
+      "old": [
+        0,
+        0
+      ],
+      "preview_proposal": [
+        -10,
+        -18
+      ],
+      "new": [
+        -10,
+        -18
+      ],
+      "min_clearance_px": 3,
+      "old_reason": "sobrepoe_sprite"
+    }
+  ],
+  "shared_npcs": {
+    "436": [
+      "Akamaru"
+    ],
+    "655": [
+      "Koji"
+    ]
+  },
+  "player_outfit_overlap": [],
+  "incorporated_existing_floor_span": {
+    "client_id": 27134,
+    "value": 2,
+    "source": "desktop and mobile main"
+  },
+  "untouched_asset_hashes": {
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat": "185351A705670AB85BE13EF535191D6E809FBB327AE04E726EC2198C2EFA6FDA",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr": "FDD38142C60B26B7BF53BA6BAAAE5BAB9581B22BACA49F0137E3FD18E5D86434",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\items\\items.otb": "6B6EA75E9E1DE695DB53BEFF1C40FCC5B4987763F25BFE4ACDF17CD748D5E318",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\items\\items.xml": "9FCD89907DB785C0E045C2A388ECBC8DBB331E8D8919CFAE6F11B2C93CE1E086",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\world\\mapanovo.otbm": "60998B339CC32BB5D13EBAE1E683D59C8EA4FF3AC85CCDC568FEF85954CC151F",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\Server-Data-Nwo\\data\\world\\mapanovo.otbm": "60998B339CC32BB5D13EBAE1E683D59C8EA4FF3AC85CCDC568FEF85954CC151F",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\things.otml": "E2852DAB5C79DDEE34ADCCFB45E7B51C31EF925AA0DD35012171EFB8672D99F5",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\effects.otml": "B13533FBCBB12CAC2B756DC7F2CE306252AD192E2B42758E1E4D9996AC25D855",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\missiles.otml": "8166C970DE415DA2B706EB189F869C7E9B333D64F675F55758F5A5BC808DA212"
+  },
+  "after_metadata_hashes": {
+    "creatures.otml": "35DAE69F3FE771D4189739037B77DF07981F5A5B8D6C1D2DA10A798E60AFC8D1",
+    "items.otml": "079601941E8B8C336EDC4C994D780265A9DA20537E72ACE55A59933ECAA3F047"
+  },
+  "warnings": [],
+  "errors": []
+}

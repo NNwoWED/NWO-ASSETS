@@ -767,3 +767,9 @@ Versão anterior à edição `20261204-013952-092559`. Resultado em [relatório 
 - Incorporados os 13 registros de Poça de Mel já publicados no servidor (`28020–28032`), com Client IDs existentes e SpriteHash conferido. Relatório `reports/adopt-remote-honey-aliases-pilar-28019-20261218.json`.
 
 - A sincronização do catálogo mesclado foi validada em `reports/sync-runtime-pilar-28019-remote-aliases-20261218.json`.
+
+## 19/12/2026 — Alinhamento dos nomes e barras de vida dos monstros
+
+- Corrigido `name-displacement` de 157 outfits e de dois itens usados como aparência de monstro (159 aparências, 240 registros de formas normais/estreladas). Os offsets foram medidos pelos pixels das sprites e pela fórmula de posicionamento dos clients. Os nomes de Akamaru e Koji compartilham estas aparências. Os valores foram ajustados para manter margem mínima de 3 pixels nos frames auditados.
+- Incorporada a propriedade `floor-span: 2` do CID 27134 já publicada nos clients. Na auditoria final, as 243 formas visíveis com pixels ficaram dentro da faixa, 19 têm informações ocultas e `narutosummon` (192) não tem pixels na aparência.
+- A validação profunda e a sincronização dos 37 destinos passaram. Manifesto `manifests/name-displacement-mobs-20261219.csv`; relatórios `reports/aplicacao-name-displacement-mobs-20261219.json`, `reports/verify-name-displacement-mobs-20261219.json` e `reports/sync-runtime-name-displacement-mobs-20261219.json`.

@@ -260,11 +260,11 @@ creatures: // outfits
   433
     name-displacement: -44 -26
   434
-    name-displacement: -44 -26
+    name-displacement: -3 -9
   435
     name-displacement: -44 -26
   436
-    name-displacement: -44 -26
+    name-displacement: -8 -21
   601 // ibiki
     name-displacement: -44 -26
   602 // anko
@@ -345,39 +345,39 @@ creatures: // outfits
   638 // sanguessuga floresta da morte
     name-displacement: -44 -26
   639
-    name-displacement: -44 -26
+    name-displacement: -10 -17
   640
-    name-displacement: -44 -26
+    name-displacement: -10 -19
   641
-    name-displacement: -44 -26
+    name-displacement: -10 -18
   642
-    name-displacement: -44 -26
+    name-displacement: -13 -30
   643
-    name-displacement: -44 -26
+    name-displacement: -10 -22
   644
     name-displacement: -44 -26
   645
-    name-displacement: -44 -26
+    name-displacement: -13 -32
   646
-    name-displacement: -44 -26
+    name-displacement: -18 -39
   647
-    name-displacement: -44 -26
+    name-displacement: -10 -17
   648
-    name-displacement: -44 -26
+    name-displacement: -9 -16
   649
-    name-displacement: -44 -26
+    name-displacement: -8 -15
   650 // outfit da akatsuki com rosto generico coberto
     name-displacement: -44 -26
   651 // hashirama edo tensei
   652 // tobirama edo tensei
   655
-    name-displacement: -39 -31
+    name-displacement: -11 -20
   657 // gaara metade do corpo shukaku
   658 // sasuke classico traje preto
   660 // anbu male cabelo do kakashi
   661 // anbu male coque samurai
   664 // strong bandit
-    name-displacement: -36 -30
+    name-displacement: -11 -18
   701 // anbu capuz bege
     name-displacement: -44 -26
   702 // iruka
@@ -389,9 +389,9 @@ creatures: // outfits
   705
     name-displacement: -44 -26
   706
-    name-displacement: -44 -26
+    name-displacement: -10 -18
   707
-    name-displacement: -44 -26
+    name-displacement: -2 -10
   708
     name-displacement: -44 -26
   709
@@ -399,7 +399,7 @@ creatures: // outfits
   710
     name-displacement: -44 -26
   711
-    name-displacement: -44 -26
+    name-displacement: -10 -18
   712
     name-displacement: -44 -26
   713
@@ -484,7 +484,7 @@ creatures: // outfits
   750
     name-displacement: -44 -26
   751
-    name-displacement: -44 -26
+    name-displacement: -2 -10
   752
     name-displacement: -44 -26
   753
@@ -648,32 +648,32 @@ creatures: // outfits
     name-displacement: -36 -19
     hidecreatureinfo
   1011 // adorador shukaku boss
-    name-displacement: -44 -26
+    name-displacement: -10 -21
   1012 // alma afogada boss
-    name-displacement: -44 -26
+    name-displacement: -13 -31
   1013 // assassin boss
-    name-displacement: -44 -26
+    name-displacement: -12 -25
   1014 // duna boss
-    name-displacement: -44 -26
+    name-displacement: -9 -27
   1015 // marionete boss
-    name-displacement: -44 -26
+    name-displacement: -12 -29
   1016 // nomade perdido boss
-    name-displacement: -44 -26
+    name-displacement: -4 -14
   1017 // predador da nevoa profunda boss
-    name-displacement: -44 -26
+    name-displacement: -12 -25
   1018 // sand disaster boss
-    name-displacement: -44 -26
+    name-displacement: -9 -40
     outfit-displacement: 14 14
   1019 // scorpion boss
-    name-displacement: -44 -26
+    name-displacement: -11 -38
   1020 // shukaku fragment boss
-    name-displacement: -44 -26
+    name-displacement: -12 -24
   1021 // mestre ninja boss
-    name-displacement: -44 -26
+    name-displacement: -13 -27
   1023 // kankuro kuroari
-    name-displacement: -44 -40
+    name-displacement: -17 -34
   1024 // kankuro sanshou
-    name-displacement: -36 -19
+    name-displacement: 2 -38
     outfit-displacement: 32 32
   1026 // kankuro karasu e1 recast
     name-displacement: -44 -54
@@ -821,7 +821,7 @@ creatures: // outfits
   1226 // kakashi e4 animation
     hidecreatureinfo
   1299 // toco de madeira target trainer
-    name-displacement: -46 -36
+    name-displacement: -9 -22
   // animations //
   1300
     async-outfit
@@ -877,7 +877,7 @@ creatures: // outfits
   1321
     hidecreatureinfo
   1322
-    name-displacement: -36 -24
+    name-displacement: -14 -63
     directional-offset:
       - 0 0 32
       - 1 0 0
@@ -1010,9 +1010,9 @@ creatures: // outfits
     async-outfit
     linked-outfit: 407
   1358: // tayuya summon
-    name-displacement: -111 -102
+    name-displacement: -32 -59
   1359: // tayuya summon
-    name-displacement: -111 -102
+    name-displacement: -36 -70
   1361
     async-outfit
     name-displacement: -36 -19
@@ -1692,13 +1692,13 @@ creatures: // outfits
     async-outfit
     hidecreatureinfo
   2003 // old bear
-    name-displacement: -12 12
+    name-displacement: -2 -16
   2004 // rat
     hidecreatureinfo
   2006 // bee
     hidecreatureinfo
   2007 // old bear
-    name-displacement: -16 12
+    name-displacement: -4 -23
   2009 // chicken
     name-displacement: 0 0
   2010 // gorilla
@@ -1711,13 +1711,14 @@ creatures: // outfits
     name-displacement: 0 0
     outfit-displacement: 144 144
   2013
-    name-displacement: -36 -24
+    name-displacement: 0 -20
     directional-offset:
       - 0 32 32
       - 1 32 32
       - 2 32 32
       - 3 32 32
   2014 // snake
+    name-displacement: -3 -15
     // name-displacement: 8 10
     outfit-displacement: 4 4
     // directional-offset:
@@ -1726,7 +1727,7 @@ creatures: // outfits
     //   - 2 0 0
     //   - 3 4 0
   2015 // black snake
-    name-displacement: 6 6
+    name-displacement: 4 -16
     directional-offset:
       - 0 32 32
       - 1 32 32
@@ -1735,34 +1736,34 @@ creatures: // outfits
   2016 // scoripn
     name-displacement: 0 0
   2017 // giant scoripn
-    name-displacement: -22 0
+    name-displacement: -12 -38
   2018 // sheep
     hidecreatureinfo
   2020 // butcher
     name-displacement: -64 -50
   2025 // white wolf
-    name-displacement: 0 0
+    name-displacement: -3 -24
   2026 // fox
     hidecreatureinfo
   2029
-    name-displacement: -30 2
+    name-displacement: -12 -23
   2030 // spider
-    name-displacement: 0 0
+    name-displacement: 0 -7
   2031 // snake
     name-displacement: 0 0
     outfit-displacement: -4 -4
   2036 // snake
-    name-displacement: -6 26
+    name-displacement: 2 -7
   2037 // snake
-    name-displacement: 0 12
+    name-displacement: 0 -13
   2041 // dummy south
-    name-displacement: -44 -44
+    name-displacement: -5 -25
   2042
     async-outfit
     notontop
   2043 // dummy south
     async-outfit
-    name-displacement: -66 -22
+    name-displacement: -9 -19
   2044
     async-outfit
     notontop
@@ -1808,7 +1809,7 @@ creatures: // outfits
   
   // mobs //
   2121
-    name-displacement: -36 -24
+    name-displacement: -9 -26
     directional-offset:
       - 0 32 32
       - 1 16 32
@@ -1817,17 +1818,17 @@ creatures: // outfits
   2129
     name-displacement: -44 -26
   2130
-    name-displacement: -44 -26
+    name-displacement: -14 -35
   2132
-    name-displacement: -44 -26
+    name-displacement: -10 -20
   2133
-    name-displacement: -20 6
+    name-displacement: -4 -17
   2134
-    name-displacement: -44 -30
+    name-displacement: -10 -21
   2135
-    name-displacement: -44 -26
+    name-displacement: -4 -13
   2137
-    name-displacement: -20 6
+    name-displacement: -11 -27
   2147
     name-displacement: -44 -26
   2148
@@ -1835,7 +1836,7 @@ creatures: // outfits
   2149
     name-displacement: -44 -26
   2150
-    name-displacement: -44 -26
+    name-displacement: -4 -18
   2151
     name-displacement: -44 -26
   2152
@@ -1861,19 +1862,19 @@ creatures: // outfits
   2162
     name-displacement: -44 -26
   2163
-    name-displacement: -44 -26
+    name-displacement: -6 -25
   2164
-    name-displacement: -44 -26
+    name-displacement: -5 -16
   2165
-    name-displacement: -44 -26
+    name-displacement: -12 -29
   2166
     name-displacement: -44 -26
   2167
     name-displacement: -44 -26
   2168
-    name-displacement: -44 -26
+    name-displacement: -11 -36
   2169
-    name-displacement: -44 -26
+    name-displacement: -11 -25
   2170
     name-displacement: -44 -26
   2171
@@ -1922,7 +1923,7 @@ creatures: // outfits
   2190
     name-displacement: -44 -26
   2191
-    name-displacement: -44 -26
+    name-displacement: -5 -17
   2192
     name-displacement: -44 -26
   2193
@@ -1936,7 +1937,7 @@ creatures: // outfits
   2197
     name-displacement: -44 -26
   2198
-    name-displacement: -44 -26
+    name-displacement: -11 -21
   2199
     name-displacement: -44 -26
   2200
@@ -2010,37 +2011,37 @@ creatures: // outfits
   2234
     name-displacement: -44 -26
   2235
-    name-displacement: -44 -26
+    name-displacement: -11 -21
   2236
-    name-displacement: -44 -26
+    name-displacement: -10 -20
   2237
-    name-displacement: -44 -26
+    name-displacement: -10 -20
   2238
-    name-displacement: -44 -26
+    name-displacement: -12 -24
   2239
-    name-displacement: -44 -26
+    name-displacement: -10 -18
   2240
-    name-displacement: -44 -26
+    name-displacement: -11 -27
   2241
     name-displacement: -44 -26
   2242
-    name-displacement: -44 -26
+    name-displacement: -10 -20
   2243
-    name-displacement: -44 -26
+    name-displacement: -8 -15
   2244
-    name-displacement: -44 -26
+    name-displacement: -12 -21
   2245
-    name-displacement: -44 -26
+    name-displacement: -12 -24
   2246
     name-displacement: -44 -26
   2247
     name-displacement: -44 -26
   2248
-    name-displacement: -44 -26
+    name-displacement: -12 -24
   2249
-    name-displacement: -44 -26
+    name-displacement: -12 -22
   2250
-    name-displacement: -44 -26
+    name-displacement: -12 -21
   2251
     name-displacement: -44 -26
   2252
@@ -2058,13 +2059,14 @@ creatures: // outfits
   2257
     name-displacement: -43 -30
   2282 // giant turtle
+    name-displacement: -6 -27
     directional-offset:
       - 0 32 32
       - 1 32 32
       - 2 32 32
       - 3 32 32
   2284
-    name-displacement: -64 -64
+    name-displacement: -21 -59
     outfit-displacement: 64 64
   2286 // kabuto das sombras
     name-displacement: -44 -26
@@ -2074,3 +2076,161 @@ creatures: // outfits
     name-displacement: -44 -26
   2289 // kiba celestial
     name-displacement: -44 -26
+  662 // Strong Swordsman
+    name-displacement: -10 -20
+  663 // Elite Swordsman
+    name-displacement: -17 -38
+  1022 // Kankuro Karasu
+    name-displacement: -15 -26
+  1030 // Spider Ascendant
+    name-displacement: -11 -23
+  1031 // Bandit Ascendant
+    name-displacement: -11 -28
+  1032 // Golem Ascendant
+    name-displacement: -13 -29
+  1033 // Boar Ascendant
+    name-displacement: -6 -20
+  1034 // Wolf Ascendant
+    name-displacement: -4 -24
+  1036 // Scarab Ascendant
+    name-displacement: -4 -17
+  1037 // Lizard Ascendant
+    name-displacement: -5 -26
+  1038 // Vulture Ascendant
+    name-displacement: -10 -27
+  1039 // Gorila Ascendant
+    name-displacement: -16 -45
+  1040 // Monkey Ascendant
+    name-displacement: -6 -13
+  1041 // Turtle Ascendant
+    name-displacement: -7 -24
+  1042 // Chunnin
+    name-displacement: -11 -18
+  1043 // Snake Ascendant
+    name-displacement: -2 -17
+  1044 // Iwa Ascendant
+    name-displacement: -12 -23
+  1045 // Tiger Ascendant
+    name-displacement: -32 -49
+  1046 // Uchiha Ascendant
+    name-displacement: -12 -20
+  1047 // Bear Ascendant
+    name-displacement: -5 -23
+  1048 // Stone Fighter
+    name-displacement: -11 -23
+  1049 // Lava Golem
+    name-displacement: -20 -44
+  1050 // Iwagane Monk
+    name-displacement: -12 -31
+  1051 // Mine Stalker
+    name-displacement: -10 -22
+  1052 // Iwagane Samurai
+    name-displacement: -13 -33
+  1539 // Abelha Filhote
+    name-displacement: -10 -24
+  1540 // Bee Boss
+    name-displacement: -18 -49
+  1541 // Basilisk Boss
+    name-displacement: -12 -23
+  1542 // Mine Ascendant
+    name-displacement: -10 -23
+  1543 // Kamizuru Kunoichi
+    name-displacement: -12 -20
+  1544 // Kamizuru Shinobi
+    name-displacement: -12 -23
+  1545 // Iwa Samurai
+    name-displacement: -12 -38
+  1546 // Doton Warrior
+    name-displacement: -11 -21
+  1547 // Enraged Monk
+    name-displacement: -12 -27
+  1548 // Iwa Shinobi
+    name-displacement: -13 -22
+  1549 // Ancient Shinobi
+    name-displacement: -13 -23
+  1550 // Doton Soldier
+    name-displacement: -12 -24
+  1551 // Carcereiro da Nevoa
+    name-displacement: -12 -24
+  1552 // Pequeno Bikochu
+    name-displacement: -10 -19
+  1553 // Bikochu
+    name-displacement: -9 -23
+  1564 // Uruchi do Rastro
+    name-displacement: -10 -18
+  1566 // Kamizuru Ascendant
+    name-displacement: -12 -23
+  2024 // White Wolf
+    name-displacement: -3 -24
+  2034 // Sai Fighter
+    name-displacement: -13 -32
+  2093 // Sand Disaster
+    name-displacement: -23 -55
+  2102 // deidarasummon
+    name-displacement: 0 -7
+  2117 // Water Assassin
+    name-displacement: -12 -21
+  2119 // Shukaku Fragment
+    name-displacement: -10 -19
+  2120 // Cursed puppet
+    name-displacement: -12 -23
+  2123 // Summon Soul
+    name-displacement: -7 -22
+  2124 // Fog Soul
+    name-displacement: -7 -22
+  2126 // Living Soul
+    name-displacement: -7 -22
+  2127 // Comandante Raizen
+    name-displacement: -11 -21
+  2128 // Guardiao da Ancora
+    name-displacement: -14 -19
+  2131 // Dirt Pugilist
+    name-displacement: -12 -21
+  2136 // Lizard
+    name-displacement: -5 -26
+  2138 // Electric Hawk
+    name-displacement: -26 -63
+  2139 // Bandit Boss
+    name-displacement: -5 -22
+  2140 // Raikage Boss
+    name-displacement: -6 -17
+  2142 // Giant Lizard
+    name-displacement: -15 -32
+  2143 // Water Ascendant
+    name-displacement: -10 -28
+  2144 // Chakra Golem
+    name-displacement: -12 -29
+  2145 // Gorila
+    name-displacement: -16 -45
+  2254 // Scyther Soul
+    name-displacement: -15 -22
+  2268 // Scyther Assassin
+    name-displacement: -12 -19
+  2269 // Mage Assassin
+    name-displacement: -10 -33
+  2270 // Berserker Assassin
+    name-displacement: -10 -20
+  2271 // Blade Assassin
+    name-displacement: -12 -23
+  2272 // Laboratory Chief
+    name-displacement: -10 -25
+  2273 // Assassin Chief
+    name-displacement: -14 -27
+  2274 // Sumo Assassin
+    name-displacement: -11 -25
+  2275 // Ninja Assassin
+    name-displacement: -11 -25
+  2276 // Monkey
+    name-displacement: -6 -13
+  2277 // Pirate Chief
+    name-displacement: -12 -22
+  2278 // Predator
+    name-displacement: -11 -25
+  2279 // Bruiser
+    name-displacement: -12 -26
+  2280 // Konoha Jounin
+    name-displacement: -11 -18
+  2281 // Konoha Spy
+    name-displacement: -10 -20
+  2283 // Turtle
+    name-displacement: -7 -24
