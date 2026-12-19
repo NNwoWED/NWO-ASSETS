@@ -67,6 +67,29 @@ class DatPropertyTests(unittest.TestCase):
 
 
 class OtbPropertyTests(unittest.TestCase):
+    def test_on_top_order_keeps_collision_and_sprite_hash(self) -> None:
+        def attribute(kind: int, payload: bytes) -> bytes:
+            return struct.pack("<BH", kind, len(payload)) + payload
+
+        item_data = (
+            struct.pack("<BI", 0, 0x2001)
+            + attribute(0x10, struct.pack("<H", 28019))
+            + attribute(0x11, struct.pack("<H", 27134))
+            + attribute(0x20, bytes(range(16)))
+            + attribute(0x2B, b"\x02")
+        )
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "source.otb"
+            output = Path(directory) / "output.otb"
+            write_otb_document(0, OtbNode(b"root", [OtbNode(item_data, [])]), source)
+            changes = write_otb_item_flags(
+                source, output, {28019: (0, 0)}, stack_order_changes={28019: (2, 3)},
+            )
+            _, rewritten = parse_otb_tree(output)
+        self.assertEqual(rewritten.children[0].data, item_data[:-1] + b"\x03")
+        self.assertEqual(changes[28019]["before_stack_order"], 2)
+        self.assertEqual(changes[28019]["after_stack_order"], 3)
+
     def test_edits_server_node_flags_without_changing_mapping(self) -> None:
         attributes = (
             b"\x10\x02\x00" + struct.pack("<H", 22019)

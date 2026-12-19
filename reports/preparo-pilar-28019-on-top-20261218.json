@@ -1,0 +1,40 @@
+{
+  "operation": "alterar prioridade de renderização",
+  "item": "Pilar Grande da Colmeia",
+  "purpose": "Pilar fixo da colmeia",
+  "server_id": 28019,
+  "client_id": 27134,
+  "appearance": "128x128 estática, manter sprites existentes",
+  "dat_before_flags": [
+    2,
+    12,
+    13,
+    28
+  ],
+  "dat_before_sha256": "B266AEA7B21DF8834090E1063C04F018B0152C5F49166CEEA89A564C40C74EB6",
+  "dat_outside_item": "75c95d3122b591958addd3800b065769a64265b6c5da52be18e4cbef44f40095",
+  "dat_appearance": "0404800101010101dc490500dd4905000000000000000000de490500df490500e04905000000000000000000e1490500e2490500e34905000000000000000000e449050000000000",
+  "dat_payloads": {
+    "12": "0c",
+    "13": "0d",
+    "28": "1cba00"
+  },
+  "otb_outside_item": "0115954d8497c9090038ed317231b4597590453ecd3efeb91744d50d9c557063",
+  "otb_item": "0001200000100200736d110200fe6920100013ef5fbdc999e33f6fa4b3516772acd3210200ba002b010002",
+  "otb_before_sha256": "4FE52F1041656DA43435E4AB231F1011404FD2F470EA9C89520496A522CD9678",
+  "otb_before_flags": [
+    "block_solid",
+    "always_on_top"
+  ],
+  "spr": "FDD38142C60B26B7BF53BA6BAAAE5BAB9581B22BACA49F0137E3FD18E5D86434",
+  "xml": "989ED2B269B2DCA8D34578B8BCE6E7017220BC495A22D492004E1FB08C8E7594",
+  "policy": {
+    "dat_add": "on_top",
+    "dat_remove": "on_bottom",
+    "otb_priority": [
+      2,
+      3
+    ],
+    "preserve_collision_and_sprites": true
+  }
+}

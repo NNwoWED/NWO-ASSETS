@@ -192,11 +192,15 @@ def dat_flag_names(values: tuple[int, ...] | list[int]) -> list[str]:
 def write_otb_item_flags(
     source: Path, destination: Path, edits: dict[int, tuple[int, int]],
     *, overlay_references: dict[int, int] | None = None,
+    stack_order_changes: dict[int, tuple[int, int]] | None = None,
 ) -> dict[int, dict[str, int]]:
     if source.resolve() == destination.resolve() or destination.exists():
         raise FormatError("destino OTB temporário inválido ou já existente")
     file_version, root = parse_otb_tree(source)
     overlay_references = overlay_references or {}
+    stack_order_changes = stack_order_changes or {}
+    if set(stack_order_changes) & set(overlay_references) or not set(stack_order_changes) <= set(edits):
+        raise FormatError("alterações de prioridade OTB inválidas ou conflitantes")
     stack_orders: dict[int, bytes] = {}
     if overlay_references:
         reference_ids = set(overlay_references.values())
@@ -222,7 +226,24 @@ def write_otb_item_flags(
         after = (before | add) & ~remove
         found[server_id] = {"before": before, "after": after}
         reference = overlay_references.get(server_id)
-        if reference is None:
+        if server_id in stack_order_changes:
+            old_order, new_order = stack_order_changes[server_id]
+            _, attributes = _parse_otb_attributes(node, str(source))
+            stack = [payload for attribute, payload in attributes if attribute == _OTB_STACK_ORDER]
+            top = OTB_FLAG_VALUES["always_on_top"]
+            if (group != _OTB_GROUP_DEFAULT or not before & top or not after & top
+                    or {old_order, new_order} != {2, 3} or stack != [bytes((old_order,))]):
+                raise FormatError(f"Server ID {server_id}: prioridade OTB incompatível com a troca On Bottom/On Top")
+            attributes = [
+                (attribute, bytes((new_order,)) if attribute == _OTB_STACK_ORDER else payload)
+                for attribute, payload in attributes
+            ]
+            new_data = struct.pack("<BI", group, after) + b"".join(
+                struct.pack("<BH", attribute, len(payload)) + payload
+                for attribute, payload in attributes
+            )
+            found[server_id].update(before_stack_order=old_order, after_stack_order=new_order)
+        elif reference is None:
             new_data = node.data[:1] + struct.pack("<I", after) + node.data[5:]
         else:
             if group != _OTB_GROUP_GROUND or not after & OTB_FLAG_VALUES["always_on_top"]:
@@ -264,6 +285,7 @@ def edit_item_properties(
     dat_edits: dict[int, tuple[set[int], set[int]]] = {}
     otb_edits: dict[int, tuple[int, int]] = {}
     overlay_references: dict[int, int] = {}
+    stack_order_changes: dict[int, tuple[int, int]] = {}
     resolved: list[dict[str, object]] = []
     for entry in entries:
         item = otb_items.get(entry.server_id)
@@ -279,6 +301,16 @@ def edit_item_properties(
             )
         if client_id not in current_dat:
             raise FormatError(f"Client ID {client_id} não existe no DAT")
+        old_orders = entry.dat_remove & {0x02, 0x03}
+        new_orders = entry.dat_add & {0x02, 0x03}
+        if old_orders and new_orders:
+            old_order, = old_orders
+            new_order, = new_orders
+            if (set(current_dat[client_id]) & {0x00, 0x01, 0x02, 0x03}) != {old_order}:
+                raise FormatError(f"Client ID {client_id}: prioridade DAT de origem incompatível")
+            if sum(row["client_id"] == client_id for row in otb_items.values()) != 1:
+                raise FormatError(f"Client ID {client_id}: troca de prioridade exige vínculo OTB exclusivo")
+            stack_order_changes[entry.server_id] = (old_order, new_order)
         if entry.overlay_reference_server_id is not None:
             reference = otb_items.get(entry.overlay_reference_server_id)
             if reference is None or 0x01 not in current_dat.get(reference["client_id"], ()):
@@ -297,7 +329,8 @@ def edit_item_properties(
                     f"Client ID {client_id}: alterações DAT conflitantes entre linhas"
                 )
             dat_edits[client_id] = (combined_add, combined_remove)
-        if entry.otb_add or entry.otb_remove or entry.overlay_reference_server_id is not None:
+        if (entry.otb_add or entry.otb_remove or entry.overlay_reference_server_id is not None
+                or entry.server_id in stack_order_changes):
             otb_edits[entry.server_id] = (entry.otb_add, entry.otb_remove)
         resolved.append({"sequence": entry.sequence, "server_id": entry.server_id, "client_id": client_id})
 
@@ -305,7 +338,7 @@ def edit_item_properties(
         ((set(current_dat[client_id]) | add) - remove) != set(current_dat[client_id])
         for client_id, (add, remove) in dat_edits.items()
     )
-    otb_will_change = bool(overlay_references) or any(
+    otb_will_change = bool(overlay_references or stack_order_changes) or any(
         ((otb_items[server_id]["flags"] | add) & ~remove)
         != otb_items[server_id]["flags"]
         for server_id, (add, remove) in otb_edits.items()
@@ -344,7 +377,8 @@ def edit_item_properties(
             dat_changes = {}
         if otb_will_change:
             otb_changes = write_otb_item_flags(
-                paths["otb"], target_otb, otb_edits, overlay_references=overlay_references
+                paths["otb"], target_otb, otb_edits, overlay_references=overlay_references,
+                stack_order_changes=stack_order_changes,
             )
         else:
             otb_changes = {}
@@ -401,6 +435,9 @@ def edit_item_properties(
                 "after": flag_names(otb_change["after"]),
                 **({"before_group": otb_change["before_group"], "after_group": otb_change["after_group"]}
                    if server_id in overlay_references else {}),
+                **({"before_stack_order": otb_change["before_stack_order"],
+                    "after_stack_order": otb_change["after_stack_order"]}
+                   if server_id in stack_order_changes else {}),
             },
         })
     return {

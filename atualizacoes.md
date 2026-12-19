@@ -758,3 +758,12 @@ Versão anterior à edição `20261204-013952-092559`. Resultado em [relatório 
 ## 13/12/2026 — Nomes e efeitos dos NPCs de missão
 
 - Ajustados os nomes de 16 outfits em `creatures.otml` e deslocados os três indicadores de missão em `effects.otml`. Os metadados sincronizados foram conferidos em PC, mobile e NWO-STUDIO. Relatórios em `reports/validation-npc-mission-alignment-final-20261213.json` e `reports/sync-npc-mission-alignment-metadata-20261213.json`.
+
+## 18/12/2026 — Prioridade visual do Pilar Grande da Colmeia
+
+- SID 28019, CID 27134. Troca de On Bottom para On Top no DAT e de prioridade 2 para 3 no OTB, com a aparência de 128 × 128, o SpriteHash, a colisão e as demais propriedades preservados.
+- Versão anterior em `versions/20261218-214126-844335/`. Validação profunda e sincronização dos 37 destinos aprovadas em `reports/validation-final-pilar-28019-on-top-20261218.json` e `reports/sync-runtime-pilar-28019-on-top-20261218.json`. A cópia operacional do mapa foi alinhada à revisão oficial antes da alteração.
+
+- Incorporados os 13 registros de Poça de Mel já publicados no servidor (`28020–28032`), com Client IDs existentes e SpriteHash conferido. Relatório `reports/adopt-remote-honey-aliases-pilar-28019-20261218.json`.
+
+- A sincronização do catálogo mesclado foi validada em `reports/sync-runtime-pilar-28019-remote-aliases-20261218.json`.

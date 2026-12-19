@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "transaction_committed": true,
+  "remote_commit": "34b01947d46ecdd88f4fd26f871b2c9c3f3a00fd",
+  "operation": "Adotar somente os aliases de item já registrados no main remoto, preservando a prioridade corrigida de 28019",
+  "aliases": [
+    {
+      "server_id": 28020,
+      "client_id": 26640,
+      "sprite_hash": "75fc3503f219fdb04837bc8d756a9a02"
+    },
+    {
+      "server_id": 28021,
+      "client_id": 26641,
+      "sprite_hash": "2cd251eadd68bd4a60f1bc29b52cd76b"
+    },
+    {
+      "server_id": 28022,
+      "client_id": 26642,
+      "sprite_hash": "71a380cce81d60e5b909a0d543115aa2"
+    },
+    {
+      "server_id": 28023,
+      "client_id": 26643,
+      "sprite_hash": "23911c2784c27d3cee356f31efbf0c68"
+    },
+    {
+      "server_id": 28024,
+      "client_id": 26644,
+      "sprite_hash": "256b21baba62ed7dcba865372c523810"
+    },
+    {
+      "server_id": 28025,
+      "client_id": 26645,
+      "sprite_hash": "ac702b6d00e7bbe719ace7c52ce74867"
+    },
+    {
+      "server_id": 28026,
+      "client_id": 26646,
+      "sprite_hash": "46906a904540a344cd3b2207897fa2a7"
+    },
+    {
+      "server_id": 28027,
+      "client_id": 26647,
+      "sprite_hash": "beabbc5b85f042e2303742430c18ac12"
+    },
+    {
+      "server_id": 28028,
+      "client_id": 26648,
+      "sprite_hash": "ce0362b61f45140f8609320819e53fed"
+    },
+    {
+      "server_id": 28029,
+      "client_id": 26649,
+      "sprite_hash": "e915e607970c5bf64c1262a01f3cb2f9"
+    },
+    {
+      "server_id": 28030,
+      "client_id": 26650,
+      "sprite_hash": "cbf8b2c8e0d83182d126d4e109e834fe"
+    },
+    {
+      "server_id": 28031,
+      "client_id": 26651,
+      "sprite_hash": "f09dcdfea3f209d0ba695a029430805e"
+    },
+    {
+      "server_id": 28032,
+      "client_id": 26652,
+      "sprite_hash": "934c257d9474cd385ea49b9061bd7d28"
+    }
+  ],
+  "version_id": "20261218-214827-438813",
+  "otb_sha256": "6B6EA75E9E1DE695DB53BEFF1C40FCC5B4987763F25BFE4ACDF17CD748D5E318",
+  "xml_sha256": "A07AB03DE1D5E482F22DFBA9FE2D91C312222E82DA5A3E80710D3CBA1AC79CCF",
+  "dat_sha256": "185351A705670AB85BE13EF535191D6E809FBB327AE04E726EC2198C2EFA6FDA",
+  "spr_sha256": "FDD38142C60B26B7BF53BA6BAAAE5BAB9581B22BACA49F0137E3FD18E5D86434",
+  "map_sha256": "60998B339CC32BB5D13EBAE1E683D59C8EA4FF3AC85CCDC568FEF85954CC151F",
+  "warnings": [],
+  "errors": []
+}

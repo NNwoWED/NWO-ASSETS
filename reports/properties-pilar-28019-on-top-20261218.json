@@ -1,0 +1,117 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\manifests\\pilar-28019-on-top-20261218.csv",
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261218-214126-844335",
+    "created_at": "2026-12-18T21:41:41.206581-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261218-214126-844335",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 4999089,
+        "sha256": "B266AEA7B21DF8834090E1063C04F018B0152C5F49166CEEA89A564C40C74EB6"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 577098472,
+        "sha256": "FDD38142C60B26B7BF53BA6BAAAE5BAB9581B22BACA49F0137E3FD18E5D86434"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1115485,
+        "sha256": "4FE52F1041656DA43435E4AB231F1011404FD2F470EA9C89520496A522CD9678"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 93408755,
+        "sha256": "60998B339CC32BB5D13EBAE1E683D59C8EA4FF3AC85CCDC568FEF85954CC151F"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261218-214126-844335\\860.rar",
+        "size": 97679203,
+        "sha256": "53AFECC7CE39A1E539823C6F902E12AFAB568A89EB37442E54CE91A2B95A8AC9"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261218-214126-844335\\items.rar",
+        "size": 536177,
+        "sha256": "FDB79700C33905D3ABECAF494AB6871882C3982BF6B97335637267F682E77CE9"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261218-214126-844335\\world.zip",
+        "size": 22320793,
+        "sha256": "B05C96848D6796CE8D0CA9F8776886649AACF277A1518FA3086B495D76FEB728"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "item_count": 1,
+  "items": [
+    {
+      "sequence": 1,
+      "server_id": 28019,
+      "client_id": 27134,
+      "dat": {
+        "before": [
+          "on_bottom",
+          "unpassable",
+          "unmoveable",
+          "mini_map"
+        ],
+        "after": [
+          "unpassable",
+          "unmoveable",
+          "mini_map",
+          "on_top"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x00002001",
+        "after_mask": "0x00002001",
+        "before": [
+          "block_solid",
+          "always_on_top"
+        ],
+        "after": [
+          "block_solid",
+          "always_on_top"
+        ],
+        "before_stack_order": 2,
+        "after_stack_order": 3
+      }
+    }
+  ],
+  "transaction_committed": true,
+  "untouched_assets_preserved": true,
+  "final_validation_passed": true,
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}
