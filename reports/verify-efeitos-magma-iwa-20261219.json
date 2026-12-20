@@ -1,0 +1,103 @@
+{
+  "passed": true,
+  "effects": [
+    {
+      "effect_id": 3498,
+      "frames": 10,
+      "size": [
+        224,
+        224
+      ],
+      "frame_duration_ms": 100,
+      "pixels_match": true
+    },
+    {
+      "effect_id": 3499,
+      "frames": 5,
+      "size": [
+        192,
+        192
+      ],
+      "frame_duration_ms": 100,
+      "pixels_match": true
+    },
+    {
+      "effect_id": 3500,
+      "frames": 5,
+      "size": [
+        96,
+        96
+      ],
+      "frame_duration_ms": 100,
+      "pixels_match": true
+    },
+    {
+      "effect_id": 3501,
+      "frames": 6,
+      "size": [
+        160,
+        160
+      ],
+      "frame_duration_ms": 100,
+      "pixels_match": true
+    },
+    {
+      "effect_id": 3502,
+      "frames": 4,
+      "size": [
+        160,
+        160
+      ],
+      "frame_duration_ms": 100,
+      "pixels_match": true
+    },
+    {
+      "effect_id": 3503,
+      "frames": 12,
+      "size": [
+        128,
+        128
+      ],
+      "frame_duration_ms": 100,
+      "pixels_match": true
+    },
+    {
+      "effect_id": 3504,
+      "frames": 3,
+      "size": [
+        128,
+        128
+      ],
+      "frame_duration_ms": 100,
+      "pixels_match": true
+    },
+    {
+      "effect_id": 3505,
+      "frames": 10,
+      "size": [
+        128,
+        128
+      ],
+      "frame_duration_ms": 100,
+      "pixels_match": true
+    },
+    {
+      "effect_id": 3506,
+      "frames": 4,
+      "size": [
+        128,
+        128
+      ],
+      "frame_duration_ms": 100,
+      "pixels_match": true
+    }
+  ],
+  "excluded_effect": 3456,
+  "old_records_preserved": true,
+  "explosion_displacement": [
+    96,
+    96
+  ],
+  "map_sha256": "42ACE78216E67D2081547CDB827A09282DF4F2B895F018EB7E3B79FDF98109B8",
+  "version": "20261219-225704-355799"
+}

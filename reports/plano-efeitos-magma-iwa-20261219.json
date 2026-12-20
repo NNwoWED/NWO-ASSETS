@@ -1,0 +1,160 @@
+{
+  "operation": "append nine new magic effects",
+  "map_sha256": "42ACE78216E67D2081547CDB827A09282DF4F2B895F018EB7E3B79FDF98109B8",
+  "excluded_existing_effect": 3456,
+  "excluded_source": "poca de lava loop 3 frames 160x.png",
+  "effects": [
+    {
+      "sequence": 1,
+      "effect_id": 3498,
+      "source_path": "../sprites/explosão 10 frames 224x-Sheet.png",
+      "frames": 10,
+      "frame_duration_ms": 100,
+      "animation_async": 0,
+      "name": "Explosao",
+      "reference_effect_id": 448,
+      "frame_size": [
+        224,
+        224
+      ],
+      "sha256": "EE6BC1168088FCE1558728906F24C4531E54DFCE80683732E79BFEE7E6F30E1F",
+      "otml_metadata": {
+        "opacity": 1.0,
+        "effect-displacement": [
+          96,
+          96
+        ]
+      }
+    },
+    {
+      "sequence": 2,
+      "effect_id": 3499,
+      "source_path": "../sprites/meteoro grande 5 frames 192x.png",
+      "frames": 5,
+      "frame_duration_ms": 100,
+      "animation_async": 0,
+      "name": "Meteoro grande",
+      "reference_effect_id": null,
+      "frame_size": [
+        192,
+        192
+      ],
+      "sha256": "867E8E340B59D267FE44CD0325D03D6046141F77EB5B38D96202916E65282D4D",
+      "otml_metadata": {}
+    },
+    {
+      "sequence": 3,
+      "effect_id": 3500,
+      "source_path": "../sprites/meteoro pequeno-5 frames 96x.png",
+      "frames": 5,
+      "frame_duration_ms": 100,
+      "animation_async": 0,
+      "name": "Meteoro pequeno",
+      "reference_effect_id": null,
+      "frame_size": [
+        96,
+        96
+      ],
+      "sha256": "FD71CD4D65A17D17978B6CCBDCD763F126BD5D41433C393430CBA6622CA42950",
+      "otml_metadata": {}
+    },
+    {
+      "sequence": 4,
+      "effect_id": 3501,
+      "source_path": "../sprites/poca de lava comeco 6 frames 160x.png",
+      "frames": 6,
+      "frame_duration_ms": 100,
+      "animation_async": 0,
+      "name": "Poca de lava comeco",
+      "reference_effect_id": null,
+      "frame_size": [
+        160,
+        160
+      ],
+      "sha256": "C4F87C5E3BCF0542CEB6D8DC43BD7F20C7545F4B1B9F8C1457BEF65D4692B21E",
+      "otml_metadata": {}
+    },
+    {
+      "sequence": 5,
+      "effect_id": 3502,
+      "source_path": "../sprites/poca de lava final  4 frames 160x.png",
+      "frames": 4,
+      "frame_duration_ms": 100,
+      "animation_async": 0,
+      "name": "Poca de lava final",
+      "reference_effect_id": null,
+      "frame_size": [
+        160,
+        160
+      ],
+      "sha256": "50DC1F704F386355B718A83B23ED4B6315F646ABC3BFEED1222A9598A4844A86",
+      "otml_metadata": {}
+    },
+    {
+      "sequence": 6,
+      "effect_id": 3503,
+      "source_path": "../sprites/rachadura boss iwa 12 frames 128x.png",
+      "frames": 12,
+      "frame_duration_ms": 100,
+      "animation_async": 0,
+      "name": "Rachadura boss Iwa",
+      "reference_effect_id": 3462,
+      "frame_size": [
+        128,
+        128
+      ],
+      "sha256": "9F6223E555ECDA8B7BE98AAE921890FFBDC15E07C08E4EAE05CA8D2906F37091",
+      "otml_metadata": {}
+    },
+    {
+      "sequence": 7,
+      "effect_id": 3504,
+      "source_path": "../sprites/skill shield de rocha subindo-Sheet 3 frames 128x.png",
+      "frames": 3,
+      "frame_duration_ms": 100,
+      "animation_async": 0,
+      "name": "Escudo de rocha subindo",
+      "reference_effect_id": 3460,
+      "frame_size": [
+        128,
+        128
+      ],
+      "sha256": "2388D39D1519F7ECD596111DF5116C71588EF1E8DCD0B4352B3EBAC410C4AF60",
+      "otml_metadata": {}
+    },
+    {
+      "sequence": 8,
+      "effect_id": 3505,
+      "source_path": "../sprites/skill shield de rocha loop-Sheet 10 frames 128x.png",
+      "frames": 10,
+      "frame_duration_ms": 100,
+      "animation_async": 0,
+      "name": "Escudo de rocha loop",
+      "reference_effect_id": 3459,
+      "frame_size": [
+        128,
+        128
+      ],
+      "sha256": "7801B97545EC27224E1A53DA1FCE3CB5B94772496D4FF8B81775AC3F0A3C09C0",
+      "otml_metadata": {}
+    },
+    {
+      "sequence": 9,
+      "effect_id": 3506,
+      "source_path": "../sprites/skill shield de rocha caindo-Sheet 4 frames 128x.png",
+      "frames": 4,
+      "frame_duration_ms": 100,
+      "animation_async": 0,
+      "name": "Escudo de rocha caindo",
+      "reference_effect_id": 3458,
+      "frame_size": [
+        128,
+        128
+      ],
+      "sha256": "D809AF010772515FAF55DD6E8D5B90DB5300E302099EC841ECF3E08C5313D220",
+      "otml_metadata": {}
+    }
+  ],
+  "metadata_policy": "copy existing explosion OTML displacement 96 96 and opacity; default metadata for other effects",
+  "passed": true
+}
