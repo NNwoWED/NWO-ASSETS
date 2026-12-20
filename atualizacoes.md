@@ -809,3 +809,8 @@ Versão anterior à edição `20261204-013952-092559`. Resultado em [relatório 
 ## 20/12/2026 — Minimapas da nova revisão do mapa oficial
 
 - Regenerados os minimapas OTMM do desktop e mobile com SHA-256 `618CDFFA842C52271E9234BE6B08DE9AA2AFC6A73D7983AD93D703BEBDE96549`. Atualizado o minimapa 3D com 18 quadrantes alterados e 3 arquivos de região regravados. Conferidos todos os 2.318 blocos do pacote e 174 spawns de Water Assassin. A reutilização incremental foi validada pela preservação dos itens, sprites anteriores, OTB e OTML durante a importação exclusiva de efeitos. Mapa de origem `E6583E6E7ABFE241679990EDB5FD25573676276EB449B67FDCC734BDA8997221`. Relatório `reports/minimap-publicacao-20261220.json`.
+
+## 20/12/2026 — Sincronização da revisão das 02h30 do mapa oficial
+
+- Adotado o OTBM oficial do servidor com SHA-256 `D796BC03C081C59107D333D1B663B92C1F1B404489AB6B73FB1146AE6F0F62AE`. Recriados e conferidos os três `mapanovo.zip` (servidor, NWO-ASSETS e NWO-STUDIO), SHA-256 `A9117BB8F7CFE14DEAA2B0AAAB2DC0EE472AE89A931AB273FA2C5E63673EB621`, com uma única entrada `mapanovo.otbm`. RAR do Studio recriado e testado.
+- Backup imutável `20261220-024020-041934`. Validação profunda sem erros ou avisos, 37 destinos de runtime verificados e referência SPR do RME aprovada. Relatórios `reports/adopt-mapa-canonico-20261220-023944.json`, `reports/validation-final-mapa-canonico-20261220-023944.json`, `reports/sync-runtime-mapa-canonico-20261220-023944.json` e `reports/sync-mapa-canonico-20261220-023944.json`.
