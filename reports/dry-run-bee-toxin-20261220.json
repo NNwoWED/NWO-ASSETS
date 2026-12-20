@@ -1,0 +1,65 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\manifests\\bee-toxin-20261220.csv",
+  "reference": null,
+  "item_count": 1,
+  "target_server_id_range": [
+    28048,
+    28048
+  ],
+  "target_client_id_range": [
+    27150,
+    27150
+  ],
+  "new_sprite_count": 1,
+  "sprite_id_range": [
+    347473,
+    347473
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 27718,
+      "source_client_id": 26833,
+      "target_server_id": 28048,
+      "target_client_id": 27150,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Bee Toxin.png",
+      "source_sha256": "A14B8642A967B12500352717B9C56527159981AA81D8210F8EFD2780FECF2EB4",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        347473,
+        347473
+      ],
+      "sprite_hash": "4EBA6218434CC4EF66C13E35CE6F510B"
+    }
+  ],
+  "xml": {
+    "source_definitions": 1,
+    "target_definitions_written": 1,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      28048
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 9043407,
+    "item_nodes_scanned": 2515204
+  },
+  "dry_run": true,
+  "passed": true
+}

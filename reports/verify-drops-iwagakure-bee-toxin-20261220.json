@@ -1,0 +1,179 @@
+{
+  "passed": true,
+  "card": "https://trello.com/c/kKiv2ABn",
+  "new_drop": {
+    "monster": "Kamizuru Bee",
+    "file": "Iwa Bee.xml",
+    "sid": 28048,
+    "chance": 40000,
+    "countmax": 1
+  },
+  "verified_drops": [
+    {
+      "monster": "Dirt Pugilist",
+      "file": "Dirt Pugilist.xml",
+      "sid": 28033,
+      "chance": 2000,
+      "countmax": 1
+    },
+    {
+      "monster": "Doton Soldier",
+      "file": "Doton Soldier.xml",
+      "sid": 28033,
+      "chance": 2000,
+      "countmax": 1
+    },
+    {
+      "monster": "Dirt Swordsman",
+      "file": "Dirt Pugilist II.xml",
+      "sid": 28033,
+      "chance": 2000,
+      "countmax": 1
+    },
+    {
+      "monster": "Doton Warrior",
+      "file": "Doton Warrior.xml",
+      "sid": 28033,
+      "chance": 2000,
+      "countmax": 1
+    },
+    {
+      "monster": "Enraged Monk",
+      "file": "Enraged Monk.xml",
+      "sid": 28033,
+      "chance": 2000,
+      "countmax": 1
+    },
+    {
+      "monster": "Iwa Shinobi",
+      "file": "Iwa Shinobi II.xml",
+      "sid": 28033,
+      "chance": 2000,
+      "countmax": 1
+    },
+    {
+      "monster": "Ancient Shinobi",
+      "file": "Iwa Shinobi III.xml",
+      "sid": 28033,
+      "chance": 2000,
+      "countmax": 1
+    },
+    {
+      "monster": "Iwagane Monk",
+      "file": "Iwa Monk.xml",
+      "sid": 28034,
+      "chance": 40000,
+      "countmax": 1
+    },
+    {
+      "monster": "Iwagane Samurai",
+      "file": "Ancient Monk.xml",
+      "sid": 28034,
+      "chance": 40000,
+      "countmax": 1
+    },
+    {
+      "monster": "Iwa Samurai",
+      "file": "Iwa Samurai.xml",
+      "sid": 28034,
+      "chance": 40000,
+      "countmax": 1
+    },
+    {
+      "monster": "Kamizuru Shinobi",
+      "file": "Bee Hunter.xml",
+      "sid": 28034,
+      "chance": 40000,
+      "countmax": 1
+    },
+    {
+      "monster": "Kamizuru Kunoichi",
+      "file": "Bee Huntress.xml",
+      "sid": 28034,
+      "chance": 40000,
+      "countmax": 1
+    },
+    {
+      "monster": "Sai Fighter",
+      "file": "Sai Fighter.xml",
+      "sid": 28034,
+      "chance": 40000,
+      "countmax": 1
+    },
+    {
+      "monster": "Mine Stalker",
+      "file": "Mine Stalker.xml",
+      "sid": 28035,
+      "chance": 40000,
+      "countmax": 1
+    },
+    {
+      "monster": "Kamizuru Bee",
+      "file": "Iwa Bee.xml",
+      "sid": 28038,
+      "chance": 40000,
+      "countmax": 1
+    },
+    {
+      "monster": "Dirt Pugilist",
+      "file": "Dirt Pugilist.xml",
+      "sid": 28039,
+      "chance": 2000,
+      "countmax": 1
+    },
+    {
+      "monster": "Doton Warrior",
+      "file": "Doton Warrior.xml",
+      "sid": 28039,
+      "chance": 2000,
+      "countmax": 1
+    },
+    {
+      "monster": "Kamizuru Bee",
+      "file": "Iwa Bee.xml",
+      "sid": 28048,
+      "chance": 40000,
+      "countmax": 1
+    }
+  ],
+  "granite_shuriken": [
+    {
+      "monster": "Iwagane Monk",
+      "file": "Iwa Monk.xml",
+      "chance": 40000,
+      "countmax": 1
+    },
+    {
+      "monster": "Iwa Samurai",
+      "file": "Iwa Samurai.xml",
+      "chance": 40000,
+      "countmax": 3
+    },
+    {
+      "monster": "Iwa Shinobi",
+      "file": "Iwa Shinobi II.xml",
+      "chance": 40000,
+      "countmax": 3
+    },
+    {
+      "monster": "Ancient Shinobi",
+      "file": "Iwa Shinobi III.xml",
+      "chance": 40000,
+      "countmax": 3
+    },
+    {
+      "monster": "Sai Fighter",
+      "file": "Sai Fighter.xml",
+      "chance": 40000,
+      "countmax": 1
+    }
+  ],
+  "ancient_monk_shuriken_absent": true,
+  "bone_stone_dust_absent": [
+    "Kamizuru Bee",
+    "Bee Boss"
+  ],
+  "old_mob_bytes_preserved_except_new_drop": true,
+  "before_sha256": "5c1bd80cd676229b6989bd3682ae823e8ebff0a6f32d5d432659abbda6197a71",
+  "after_sha256": "645b42689463393b1853d7cf7584cdd4ffaa1e30dbadebad9be4a5a6a56f55d1"
+}

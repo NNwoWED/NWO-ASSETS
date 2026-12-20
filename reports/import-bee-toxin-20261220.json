@@ -1,0 +1,143 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\manifests\\bee-toxin-20261220.csv",
+  "reference": null,
+  "item_count": 1,
+  "target_server_id_range": [
+    28048,
+    28048
+  ],
+  "target_client_id_range": [
+    27150,
+    27150
+  ],
+  "new_sprite_count": 1,
+  "sprite_id_range": [
+    347473,
+    347473
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 27718,
+      "source_client_id": 26833,
+      "target_server_id": 28048,
+      "target_client_id": 27150,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Bee Toxin.png",
+      "source_sha256": "A14B8642A967B12500352717B9C56527159981AA81D8210F8EFD2780FECF2EB4",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        347473,
+        347473
+      ],
+      "sprite_hash": "4EBA6218434CC4EF66C13E35CE6F510B"
+    }
+  ],
+  "xml": {
+    "source_definitions": 1,
+    "target_definitions_written": 1,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      28048
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 9043407,
+    "item_nodes_scanned": 2515204
+  },
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261220-025058-596247",
+    "created_at": "2026-12-20T02:51:13.588906-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261220-025058-596247",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 5006852,
+        "sha256": "59DAC48FA131BAF213C5BD3CBFAF8C3C5D6D0B909F5C8CB674CAEB3DE039208C"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 578238244,
+        "sha256": "B56DDDAB5E841252C84953466E573B0376CA2ECD7B377620EF5B52FEFD8C5A10"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1116577,
+        "sha256": "C0194E6F3CBB259B27006C34BA65E3E2D5030C82F4BF64C80052137C293C6167"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 94210298,
+        "sha256": "D796BC03C081C59107D333D1B663B92C1F1B404489AB6B73FB1146AE6F0F62AE"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261220-025058-596247\\860.rar",
+        "size": 97791994,
+        "sha256": "46CD6A63F3CD8FB1A41C6D7E5CF73C2DFA2FAF54D8B0AADB189E771B4CD77890"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261220-025058-596247\\items.rar",
+        "size": 536600,
+        "sha256": "5CC7D465AA66FCFA4F2E8BC97298EA8A9DDDA302BD6B06958DB5B46D29B41F3E"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261220-025058-596247\\world.zip",
+        "size": 22492707,
+        "sha256": "D70360108249667952BDCFBFBE6D3623B264DBC1DD90A3CA84D0F8D30589B28C"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "transaction_committed": true,
+  "old_dat_records_preserved": true,
+  "old_otb_nodes_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "final_validation_passed": true,
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}

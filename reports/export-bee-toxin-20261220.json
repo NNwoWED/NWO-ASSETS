@@ -1,0 +1,54 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "profile": {
+    "key": "tibia-860-v2-custom-extended",
+    "client_version": 860,
+    "label": "Tibia 8.60 v2 customizado com features OTFI",
+    "dat_signature": "0x4C2C7993",
+    "spr_signature": "0x4C220594",
+    "metadata_reader": 5,
+    "otb_version_hint": "8.60"
+  },
+  "category": "items",
+  "id_kind": "server",
+  "requested_ids": [
+    28048
+  ],
+  "output_dir": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\bee-toxin-20261220",
+  "exported_count": 1,
+  "exported": [
+    {
+      "requested_id": 28048,
+      "client_id": 27150,
+      "server_ids": [
+        28048
+      ],
+      "name": "Bee Toxin",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        347473
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\bee-toxin-20261220\\server-28048_client-27150_bee-toxin.png",
+      "size": 406,
+      "sha256": "26B7F0EE11BB6C52223CAC7A6D11366763EAB7110F023BC998A104CAEC4093AF"
+    }
+  ],
+  "sources": {
+    "dat": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat",
+      "sha256": "041C54753F9F6393BBE8CC7B6047E36AD4660852CC26EC5734C1BAA65AB89202"
+    },
+    "spr": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr",
+      "sha256": "D93CC9036A93E74D3A0C8477DF390C42900CC490FBB630954A6E8C8A8F68565F"
+    }
+  },
+  "passed": true
+}
