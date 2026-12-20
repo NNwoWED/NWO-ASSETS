@@ -824,3 +824,8 @@ Versão anterior à edição `20261204-013952-092559`. Resultado em [relatório 
 
 - Adotado o OTBM oficial com SHA-256 `D0E23B447E3525F8E2D1DDD1361297248BC854818B0717DD7993470C490222E8`. Atualizados os ZIPs do servidor, NWO-ASSETS e NWO-STUDIO, SHA-256 `B9611CA31354C06268E6F7073849E6122ECDFBEF90D2939022A2E8BCFB7E4146`, além do RAR do Studio testado e conferido.
 - Backup imutável `20261220-030659-083667`. Validação profunda aprovada sem erros ou avisos, 37 destinos sincronizados e referência SPR do RME validada. Relatórios `reports/adopt-mapa-canonico-20261220-030618.json`, `reports/validation-final-mapa-canonico-20261220-030618.json`, `reports/sync-runtime-mapa-canonico-20261220-030618.json` e `reports/sync-mapa-canonico-20261220-030618.json`.
+
+## 20/12/2026 — Sincronização da revisão das 04h25 do mapa oficial
+
+- Adotado o OTBM oficial com SHA-256 `8C7453FFAC4044DBDD438DF3A5C7B7BAE62C72E83DB95240EC1B78B45C79E1B9`. Atualizados os ZIPs do servidor, NWO-ASSETS e NWO-STUDIO, SHA-256 `9F2C74CD141358614A8D37107A2D467573A68431B337606CACFBA998E7F0C66A`, além do RAR do Studio testado e conferido.
+- Backup imutável `20261220-042834-769428`. Validação profunda aprovada sem erros ou avisos, 37 destinos sincronizados e referência SPR do RME validada. Relatórios `reports/adopt-mapa-canonico-20261220-042743.json`, `reports/validation-final-mapa-canonico-20261220-042743.json`, `reports/sync-runtime-mapa-canonico-20261220-042743.json` e `reports/sync-mapa-canonico-20261220-042743.json`.
