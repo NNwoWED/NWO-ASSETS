@@ -1,0 +1,175 @@
+{
+  "passed": true,
+  "official_map_sha256": "81CA26C2F42B268F5321E3B9CBB947EF7ACA77DD142C1BE36EF3B9B5875770F9",
+  "incremental_proof": {
+    "passed": true,
+    "previous_signature": "9a0a19bef6503976540fa5283fc89dfe2cca65a6",
+    "current_signature": "85fa1784e140993159a635f5b5356b0676182795",
+    "previous_version": "20261220-025058-596247",
+    "old_dat_items_unchanged": 27050,
+    "old_sprite_payload_preserved": true,
+    "previous_sprite_count": 347472,
+    "new_sprite_count": 347474,
+    "old_otb_mappings_unchanged": 27214,
+    "new_server_ids": [
+      28048,
+      28049
+    ],
+    "item_offsets_unchanged": true,
+    "prior_regions_verified": 28
+  },
+  "2d": {
+    "otmm_sha256": "3355B8A2028226B82C237EC657D7C1143FF9A650FE3EFEABBF4EEA69A37975B8",
+    "stats": {
+      "blocks": 4327,
+      "tiles": 9043406,
+      "colored": 9043406,
+      "seen": 9043406,
+      "preloaded": 9043406,
+      "routeable": 1855102,
+      "formerly_erased_region": 1345633,
+      "water_restricted": 3033532
+    },
+    "water_assassin_spawns": 174,
+    "desktop": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\nwo-otclient-mehah-4.0\\data\\minimap.otmm",
+    "mobile": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\nwo-mobile\\client\\data\\minimap.otmm"
+  },
+  "3d": {
+    "source": "85fa1784e140993159a635f5b5356b0676182795",
+    "state_sha256": "3193C3516FC56BF251A06D9A2BD9918DA885D9234FD2468F91031FA4CCD65A34",
+    "levels": {
+      "0": 1535,
+      "1": 563,
+      "2": 220
+    },
+    "regions": {
+      "0_0.map": "A6C53E6533BC03A67D1569C99F8BE6545F4172DCCF47CCC141C8D4C66FA89215",
+      "0_1.map": "C22A46797A3BFD5A9EDED35BB32CFAE96298C26D437E8A3F2E8961B9903EDA9D",
+      "0_2.map": "7478CFA6F4AFD13186F0E03240531AB73EE9C92A506B577918EC6C957FB67757",
+      "0_3.map": "3581A3F71DF2636CCFC69A4D99ACBBC26E8E9E10BD3926FBDFCADFFF8435900D",
+      "0_4.map": "095D8956E6E83AE04B9A7014EA892CFDE3387C3F67669B4DB1450CA1AC2A9C36",
+      "0_5.map": "DA1E9B92A162EF33801CED41CE8D98139EF234D3CE266F937E4EAF83EA8DFFCD",
+      "1_0.map": "3EE1AC22295F502067657B87C8CA7D15C40EDD61507BA3220B3818D84C244930",
+      "1_1.map": "B3B5AB1690F1DBDEEA537BD1ED07D2EBA125B1F0A448F51FB975017F8A97E313",
+      "1_2.map": "39FA616E164887D4F67E1BBE92E3FF109183AEB1F7336DB9F24FA54FA640D434",
+      "1_3.map": "763138DB972A479E9E0F357BCD818BCA3EA6249675324A35CD700A97ED9D8A9C",
+      "1_4.map": "6008665FC91DBD9079A1C4B175FB0138FCC636F462E1FADC75DD6CA817B40176",
+      "1_5.map": "F5A39B55053BEDE36E3CC4F7B5B6F7671D3A971C7EB316B06EA05432EC0EC93C",
+      "2_0.map": "D9F6CBCAA189F4DD9971ACF855FA82856E84A8C5678919DF931947AD7069C697",
+      "2_1.map": "B2404F5BCC0DBD37E415B37833E25F5AE22EF301BBB21900B67BE6C4C25B253F",
+      "2_2.map": "33FA84549C1328D3E0B6068410CE7FE16BB8BE1A36AC4F69254F8A203F7989E4",
+      "2_3.map": "F9B4B51D97E391EC2AE6977808769F51BCDCE5EFF87ADB2B93E27444900CB62B",
+      "2_4.map": "487894D8D64E646C6F283FFBA2EBC2BE40DBDCB87F2B62FBFE2FE2C1EA113D63",
+      "2_5.map": "3552B1B5183B91BC1EC9FF76A5452FF3926BFBC2E264536A46E8ABC893BADE4F",
+      "3_0.map": "65347932321AC98266313825F2CEB1140F42E4F13045CEB986C5C1162F2941EF",
+      "3_1.map": "5F3ECF1FC20E99EAB4DF05ECAA44C99D8534D8BAAF8F700CBB069E6AFC875431",
+      "3_2.map": "252B6A7EAA7B47B4B7E5709683B2AF0C07BE37858FB2020EA1018FAD3641D50C",
+      "3_3.map": "0945772050A2D5E09EF2C5B05947EE29BA4C095DBDB5FEAFAFBE260DB173CD26",
+      "4_0.map": "C8F921267036A3431753C54E35F0058AA67DEAC5575F4DD2CD8C0E5E1B0C2440",
+      "4_1.map": "0EC755CB6259F01F5CA1FEDA63F93011AAEF90B802C6F5E4665D921790B8000E",
+      "4_2.map": "9E7FF632CC74E26E0095E21A8BDCC69DE4FE18F619F6425E5782BA8746D010A6",
+      "4_3.map": "BB4F474C11CFECFF50E5C97C1B81780502485C233FE1214F7DC21384A4A00264",
+      "5_0.map": "430858D3ED939FF727ADB2ED29E9EAB0C90F5047E75A80FD19F3AE863DA4A0FB",
+      "5_1.map": "CD8FF5C24C4CE7F602133BE5D8018637B69F1E86280C3A90B760B02E0F0EC193"
+    },
+    "changed": [
+      "1_0.map",
+      "1_1.map",
+      "2_5.map",
+      "3_2.map"
+    ],
+    "changed_chunks": [
+      "0/9/22",
+      "1/10/22",
+      "1/9/22",
+      "10/15/10",
+      "10/15/9",
+      "10/16/10",
+      "2/10/21",
+      "2/10/22",
+      "2/9/21",
+      "2/9/22",
+      "4/5/1",
+      "4/5/2",
+      "4/6/1",
+      "4/6/2",
+      "4/7/1",
+      "4/7/2",
+      "5/5/1",
+      "5/5/2",
+      "5/6/1",
+      "5/6/2",
+      "5/7/1",
+      "5/7/2",
+      "5/7/4",
+      "6/4/3",
+      "6/4/4",
+      "6/5/1",
+      "6/5/2",
+      "6/5/4",
+      "6/6/1",
+      "6/6/2",
+      "6/7/1",
+      "6/7/2",
+      "6/7/4",
+      "7/4/3",
+      "7/4/4",
+      "7/4/5",
+      "7/5/3",
+      "7/5/4",
+      "7/7/4",
+      "8/4/2",
+      "8/4/4",
+      "8/5/3",
+      "8/5/4",
+      "9/15/10",
+      "9/15/9",
+      "9/16/10"
+    ],
+    "removed": [],
+    "all_chunks_decoded": true
+  },
+  "markers": {
+    "desktop_guard": "passed",
+    "mobile_original_guard": "outdated regex for deletion; existing UIMinimap:deleteFlag(flag) calls self:save()",
+    "mobile_guard_with_updated_regex_in_memory": "passed",
+    "marker_settings_and_code_unmodified": true
+  },
+  "destinations": [
+    {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\nwo-otclient-mehah-4.0\\data\\minimap.otmm",
+      "before_sha256": "618CDFFA842C52271E9234BE6B08DE9AA2AFC6A73D7983AD93D703BEBDE96549",
+      "after_sha256": "3355B8A2028226B82C237EC657D7C1143FF9A650FE3EFEABBF4EEA69A37975B8"
+    },
+    {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\nwo-mobile\\client\\data\\minimap.otmm",
+      "before_sha256": "618CDFFA842C52271E9234BE6B08DE9AA2AFC6A73D7983AD93D703BEBDE96549",
+      "after_sha256": "3355B8A2028226B82C237EC657D7C1143FF9A650FE3EFEABBF4EEA69A37975B8"
+    },
+    {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\nwo-otclient-mehah-4.0\\tools\\minimap3d.state.json",
+      "before_sha256": "4236E48384AF87C31202FD821A88FCC1BAA5DE0B22E442FAF12CE79E620978AB",
+      "after_sha256": "3193C3516FC56BF251A06D9A2BD9918DA885D9234FD2468F91031FA4CCD65A34"
+    },
+    {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\nwo-otclient-mehah-4.0\\data\\minimap3d\\1_0.map",
+      "before_sha256": "4128ED056E8005928CBFB613EF8F92B740BB394BE7AE5936845F384E5D0785EB",
+      "after_sha256": "3EE1AC22295F502067657B87C8CA7D15C40EDD61507BA3220B3818D84C244930"
+    },
+    {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\nwo-otclient-mehah-4.0\\data\\minimap3d\\1_1.map",
+      "before_sha256": "49068A913E43096B1FC711F3F5571CBFDD7DE2343AB195F9FF06078A89A9C5D8",
+      "after_sha256": "B3B5AB1690F1DBDEEA537BD1ED07D2EBA125B1F0A448F51FB975017F8A97E313"
+    },
+    {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\nwo-otclient-mehah-4.0\\data\\minimap3d\\2_5.map",
+      "before_sha256": "06CED52F6E4E448420E391C6442A88670994C08B44BE0C9D1939BB4C76479494",
+      "after_sha256": "3552B1B5183B91BC1EC9FF76A5452FF3926BFBC2E264536A46E8ABC893BADE4F"
+    },
+    {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\nwo-otclient-mehah-4.0\\data\\minimap3d\\3_2.map",
+      "before_sha256": "C15EADB8B9126909BB89F7B7F56C4022E7EEC505FD0A456C6593F73C4DC93C6F",
+      "after_sha256": "252B6A7EAA7B47B4B7E5709683B2AF0C07BE37858FB2020EA1018FAD3641D50C"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "originalMap": "81ca26c2f42b268f5321e3b9cbb947ef7aca77dd142c1be36ef3b9b5875770f9",
+  "previous": "43c837cfd89262f0d8676171d2a0a6d2b85ac83d18277790611c45d758f07a04",
+  "previousZip": "1ef4422bba12e293004c3dd699c6cefcb933277bbaa68b6138d3b4bb11ee4704",
+  "archives": [
+    {
+      "file": "NWO-ASSETS\\assets\\world\\mapanovo.zip",
+      "bytes": 22480312,
+      "sha256": "534a86429bdbb3ffd483de7118474fc8b00fe99e0b70f04f3f5d298445098207",
+      "contents": "81ca26c2f42b268f5321e3b9cbb947ef7aca77dd142c1be36ef3b9b5875770f9",
+      "crc32": 3249605951
+    },
+    {
+      "file": "Server-Data-Nwo\\data\\world\\mapanovo.zip",
+      "bytes": 22480312,
+      "sha256": "534a86429bdbb3ffd483de7118474fc8b00fe99e0b70f04f3f5d298445098207",
+      "contents": "81ca26c2f42b268f5321e3b9cbb947ef7aca77dd142c1be36ef3b9b5875770f9",
+      "crc32": 3249605951
+    },
+    {
+      "file": "NWO-STUDIO\\assets\\world\\mapanovo.zip",
+      "bytes": 22480312,
+      "sha256": "534a86429bdbb3ffd483de7118474fc8b00fe99e0b70f04f3f5d298445098207",
+      "contents": "81ca26c2f42b268f5321e3b9cbb947ef7aca77dd142c1be36ef3b9b5875770f9",
+      "crc32": 3249605951
+    }
+  ],
+  "rar": {
+    "file": "NWO-STUDIO\\assets\\world\\mapanovo.rar",
+    "sha256": "700336e5ae2d964d33c2a3c42f6a3fe4f4b57dad3320af30cb4e4c504b099978",
+    "contents": "81ca26c2f42b268f5321e3b9cbb947ef7aca77dd142c1be36ef3b9b5875770f9"
+  },
+  "serverXml": {
+    "mapanovo-ambient.xml": "f24844c8ea84031933c3d973642c3ee3e02e50c2440d90c5e9840e9967308379",
+    "mapanovo-areas.xml": "1dd56116c40f8f7e287ceba94fb6c6ffb59cde2e8e457512f3a2b61b7c804636",
+    "mapanovo-house.xml": "6d7b016139aa07596f5463a528ebf95952d6dcd1800dceb64fbefc413b0d6f44",
+    "mapanovo-shaders.xml": "3f666f49d047364dd9209440d48ed848e197de0cea3765d1a411d463ef7c7070",
+    "mapanovo-spawn.xml": "1f47e5a687bac1c8cc9031e2b848295677ed030248c314c766496b1c83a32a58",
+    "mapanovo-things.xml": "89e147434b031871ea8dd4de58d002e20364c19e0f1c79842118e86474a857ad",
+    "mapanovo-titles.xml": "b3062db29d600270d07febc6bb688ac745468e0cd9ef4188b93c2c4a281af719",
+    "routes.xml": "21e37a72d904ab5ed131a8109a51125de96b988a5c9a5c9c6fb9ffb1757ab6eb"
+  },
+  "xmlUnchanged": true
+}

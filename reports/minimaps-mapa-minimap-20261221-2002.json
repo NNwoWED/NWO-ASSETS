@@ -1,0 +1,34 @@
+{
+  "sha256": "3355b8a2028226b82c237ec657d7c1143ff9a650fe3efeabbf4eea69a37975b8",
+  "coverageSamples": [
+    54,
+    54
+  ],
+  "spawns": {
+    "monster": 14540,
+    "npc": 59
+  },
+  "seen": 14599,
+  "missing": [],
+  "stats": {
+    "blocks": 4327,
+    "tiles": 9043406,
+    "colored": 9043406,
+    "seen": 9043406,
+    "preloaded": 9043406,
+    "routeable": 1855102,
+    "formerly_erased_region": 1345633,
+    "water_restricted": 3033532
+  },
+  "changed3d": {
+    "1_0.map": "3ee1ac22295f502067657b87c8ca7d15c40edd61507ba3220b3818d84c244930",
+    "1_1.map": "b3b5ab1690f1dbdeea537bd1ed07d2eba125b1f0a448f51fb975017f8a97e313",
+    "2_5.map": "3552b1b5183b91bc1ec9ff76a5452ff3926bfbc2e264536a46e8abc893bade4f",
+    "3_2.map": "252b6a7eaa7b47b4b7e5709683b2af0c07be37858fb2020ea1018fad3641d50c"
+  },
+  "mapFilesVerified": 28,
+  "changedChunks": 46,
+  "markersMobile": "Lua 5.1 storage stub verified save, load, delete, reload and system/temporary mark exclusion",
+  "markerTestMobile": "Previous static regex expects deletion inline. Mobile now delegates to UIMinimap:deleteFlag.",
+  "serverMap": "81ca26c2f42b268f5321e3b9cbb947ef7aca77dd142c1be36ef3b9b5875770f9"
+}

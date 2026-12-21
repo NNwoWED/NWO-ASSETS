@@ -1,5 +1,11 @@
 # Atualizacoes
 
+## 21/12/2026 — Mapa das 19h07 e minimapas de Iwagakure
+
+- Os ZIPs de distribuição do servidor e do Studio foram atualizados pelo NWO-ASSETS. Os três ZIPs e o RAR do Studio contêm somente mapanovo.otbm e conferem com o mapa oficial de SHA-256 81ca26c2f42b268f5321e3b9cbb947ef7aca77dd142c1be36ef3b9b5875770f9. Nenhum OTBM ou XML foi editado.
+- A comparação com o pacote anterior identificou 31 posições alteradas nos andares 4 a 6, com seis escadas duplas. As 24 saídas têm piso e estão livres de bloqueio sólido. Nenhum spawn está nas posições alteradas ou nas saídas.
+- Validação profunda com zero erros e avisos, conferência do RME, das 28 regiões 3D do PC e dos minimapas 2D do PC e do mobile. Relatórios em reports/archives-mapa-minimap-20261221-2002.json, reports/tiles-mapa-minimap-20261221-2002.json, reports/stairs-mapa-minimap-20261221-2002.json, reports/minimaps-mapa-minimap-20261221-2002.json, reports/validation-final-mapa-minimap-20261221-2002.json e reports/minimap-publicacao-20261221-81ca26.json.
+
 ## 21/12/2026 - Balanceamento dos sets de Kirigakure e Iwagakure (card 245)
 
 - Ajustados os atributos das 12 peças de Mist Assassin, Mist Survivor e Iwa Hybrid no items.xml. O catálogo de itens foi atualizado pelos IDs de servidor e de cliente e pelo nome. As luvas, os acessórios, o Iwa Curador e os arquivos DAT, SPR e OTB foram preservados.
