@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "items": [
+    {
+      "server_id": 24293,
+      "client_id": 23408,
+      "before": 4,
+      "after": 2,
+      "name": "Mist Survivor Hood"
+    },
+    {
+      "server_id": 24294,
+      "client_id": 23409,
+      "before": 5,
+      "after": 3,
+      "name": "Mist Survivor Armor"
+    },
+    {
+      "server_id": 24295,
+      "client_id": 23410,
+      "before": 3,
+      "after": 2,
+      "name": "Mist Survivor Legs"
+    },
+    {
+      "server_id": 24296,
+      "client_id": 23411,
+      "before": 3,
+      "after": 1,
+      "name": "Mist Survivor Boots"
+    }
+  ],
+  "before_total": 15,
+  "after_total": 8,
+  "protected_hashes": {
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat": "01A07DC8AC78D356500E68EB3AB8D8375A426475DFBCC76D2A67A1F73B9F5360",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr": "C0C0DE8C90B215D92449E305643F241BDD16331E9A637F39C208CEB423E68C75",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\items\\items.otb": "B3F26B412A718A391B80EA67DCD1CF4A3384A4D04DCD69FDE97168AF2AC6BC41",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\world\\mapanovo.otbm": "43C837CFD89262F0D8676171D2A0A6D2B85AC83D18277790611C45D758F07A04",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\Server-Data-Nwo\\data\\world\\mapanovo.otbm": "43C837CFD89262F0D8676171D2A0A6D2B85AC83D18277790611C45D758F07A04",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\items.otml": "92EC5DBED21BC242E30279D3F3B216B175C8B2875C248C200A1312ECB21C0415",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\effects.otml": "D41479EDE9D50E0AFCABDB14EE9E6578A25AE3312D51A6D36054A10032DD5DAB",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\creatures.otml": "0E074666551F71F6646C57A578191EA9F2C9647464564B6E5A5FB5FDD78BF4F3",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\missiles.otml": "8166C970DE415DA2B706EB189F869C7E9B333D64F675F55758F5A5BC808DA212",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\things.otml": "E2852DAB5C79DDEE34ADCCFB45E7B51C31EF925AA0DD35012171EFB8672D99F5"
+  },
+  "xml_sha256": "580D7DA9AEDFD982C25B413A7BE2EE46EEAFD15118E3089FCAC30121ADD11166",
+  "xml_backup": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\work\\mist-survivor-protect-20261221\\items-before.xml",
+  "runtime_destinations_verified": 37,
+  "only_xml_values_changed": true,
+  "rme_spr_check_passed": true
+}
