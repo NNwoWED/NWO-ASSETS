@@ -834,3 +834,9 @@ Versão anterior à edição `20261204-013952-092559`. Resultado em [relatório 
 
 - Adotado o OTBM oficial com SHA-256 `6A221F06B297AA817DE076310FA479D45018CB10E8FD9AC6D4FE85D20D584387`. Atualizados os ZIPs do servidor, NWO-ASSETS e NWO-STUDIO, SHA-256 `03952DF38ABE64FDE6F4B3665373070DEFD7E2A4603D1C751FF8D35B85BCFA58`, além do RAR do Studio testado e conferido.
 - Backup imutável `20261220-052840-293573`. Validação profunda aprovada sem erros ou avisos, 37 destinos sincronizados e referência SPR do RME validada. Relatórios `reports/adopt-mapa-canonico-20261220-052802.json`, `reports/validation-final-mapa-canonico-20261220-052802.json`, `reports/sync-runtime-mapa-canonico-20261220-052802.json` e `reports/sync-mapa-canonico-20261220-052802.json`.
+
+## 20/12/2026 — Granite Shuriken como munição
+
+- Atualizado o cadastro existente em `assets/items/items.xml` para o SID 24310, CID 23425. A Granite usa o slot de munição, a categoria shuriken e informa o nível 350 e o bônus de 300 de dano. A sprite, o DAT, o SPR, o OTB e o mapa permanecem iguais.
+- A validação profunda passou sem erros ou avisos. Foram conferidos os hashes dos 37 destinos e a referência do SPR do RME. Apenas os XMLs do servidor, RME e NWO-STUDIO precisaram de atualização.
+- Relatórios em `reports/baseline-granite-ammo-20261220-055313.json`, `reports/plan-granite-ammo-20261220-055313-tooltip.json`, `reports/validation-granite-ammo-20261220-055313-tooltip.json` e `reports/sync-granite-ammo-20261220-055313-tooltip.json`.

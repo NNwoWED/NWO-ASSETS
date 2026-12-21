@@ -4675,3 +4675,24 @@ effects:
   3498: // Explosao Magma
     opacity: 1.0
     effect-displacement: 96 96
+  3501: // Poca de lava crescendo (Magma Dungeon): centrada no sqm, no chao (embaixo de item e criatura)
+    opacity: 1.0
+    center-sqm
+    draweffectorder: 2
+  3502: // Poca de lava sumindo
+    opacity: 1.0
+    center-sqm
+    draweffectorder: 2
+  3503: // Rachadura no chao (Boss Iwa): centrada no sqm, no chao
+    opacity: 1.0
+    center-sqm
+    draweffectorder: 2
+  3504: // Escudo de pedras subindo: em volta de quem esta no sqm
+    opacity: 1.0
+    center-sqm
+  3505: // Escudo de pedras girando (laco de 1 s)
+    opacity: 1.0
+    center-sqm
+  3506: // Escudo de pedras caindo
+    opacity: 1.0
+    center-sqm

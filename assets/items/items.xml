@@ -21124,8 +21124,12 @@
 <item id="27711" name="Roof" />
 <item id="27712" name="Roof" />
 <item id="27713" name="Roof" />
-	<!-- Iwagakure loot names: existing OTB/DAT IDs, properties preserved. -->
-	<item id="24310" article="a" name="Granite Shuriken" />
+	<!-- Iwagakure loot: existing OTB/DAT IDs. -->
+	<item id="24310" article="a" name="Granite Shuriken">
+		<attribute key="description" value="Nível mínimo: 350. Adiciona 300 de dano ao arremesso." />
+		<attribute key="slotType" value="ammo" />
+		<attribute key="itemCategory" value="shuriken" />
+	</item>
 	<item id="14526" article="a" name="Iwa Vest" />
 	<item id="7453" article="a" name="Prospector Pants" />
 	<item id="27714" article="a" name="Calça Roxa">
