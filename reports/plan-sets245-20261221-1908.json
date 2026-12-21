@@ -1,0 +1,211 @@
+{
+  "operation": "Substituir somente os atributos existentes de equipamento no XML e refletir no catálogo do servidor",
+  "card": "https://trello.com/c/mlk1mWV7",
+  "purpose": "Rebalancear Mist Assassin, Mist Survivor e Iwa Hybrid sem alterar luvas, armas, acessórios ou Iwa Curador",
+  "png": null,
+  "layout": "Sem alteração visual",
+  "policy": "Preservar DAT, SPR, OTB, IDs, todas as flags e o mapa do servidor",
+  "equipment": [
+    {
+      "server_id": 24302,
+      "client_id": 23417,
+      "name": "Mist Assassin Helmet",
+      "changes": {
+        "armor": [
+          80,
+          110
+        ],
+        "attack": [
+          75,
+          140
+        ],
+        "manaGain": [
+          20,
+          null
+        ],
+        "manaTicks": [
+          3000,
+          null
+        ]
+      }
+    },
+    {
+      "server_id": 24303,
+      "client_id": 23418,
+      "name": "Mist Assassin Cloth",
+      "changes": {
+        "armor": [
+          170,
+          230
+        ],
+        "attack": [
+          150,
+          275
+        ],
+        "manaGain": [
+          50,
+          null
+        ],
+        "manaTicks": [
+          3000,
+          null
+        ]
+      }
+    },
+    {
+      "server_id": 24304,
+      "client_id": 23419,
+      "name": "Mist Assassin Legs",
+      "changes": {
+        "armor": [
+          120,
+          160
+        ],
+        "attack": [
+          100,
+          185
+        ],
+        "manaGain": [
+          40,
+          null
+        ],
+        "manaTicks": [
+          3000,
+          null
+        ]
+      }
+    },
+    {
+      "server_id": 24305,
+      "client_id": 23420,
+      "name": "Mist Assassin Boots",
+      "changes": {
+        "armor": [
+          150,
+          200
+        ],
+        "manaGain": [
+          20,
+          null
+        ],
+        "manaTicks": [
+          3000,
+          null
+        ]
+      }
+    },
+    {
+      "server_id": 24293,
+      "client_id": 23408,
+      "name": "Mist Survivor Hood",
+      "changes": {
+        "armor": [
+          170,
+          245
+        ]
+      }
+    },
+    {
+      "server_id": 24294,
+      "client_id": 23409,
+      "name": "Mist Survivor Armor",
+      "changes": {
+        "armor": [
+          340,
+          490
+        ],
+        "penetration": [
+          220,
+          null
+        ]
+      }
+    },
+    {
+      "server_id": 24295,
+      "client_id": 23410,
+      "name": "Mist Survivor Legs",
+      "changes": {
+        "armor": [
+          240,
+          350
+        ]
+      }
+    },
+    {
+      "server_id": 24296,
+      "client_id": 23411,
+      "name": "Mist Survivor Boots",
+      "changes": {
+        "armor": [
+          150,
+          215
+        ]
+      }
+    },
+    {
+      "server_id": 24356,
+      "client_id": 23471,
+      "name": "Iwa Hybrid Hood",
+      "changes": {
+        "armor": [
+          120,
+          160
+        ],
+        "attack": [
+          120,
+          160
+        ]
+      }
+    },
+    {
+      "server_id": 24357,
+      "client_id": 23472,
+      "name": "Iwa Hybrid Vest",
+      "changes": {
+        "armor": [
+          210,
+          280
+        ],
+        "attack": [
+          240,
+          325
+        ]
+      }
+    },
+    {
+      "server_id": 24358,
+      "client_id": 23473,
+      "name": "Iwa Hybrid Legs",
+      "changes": {
+        "armor": [
+          150,
+          200
+        ],
+        "attack": [
+          160,
+          215
+        ]
+      }
+    },
+    {
+      "server_id": 24359,
+      "client_id": 23474,
+      "name": "Iwa Hybrid Boots",
+      "changes": {
+        "armor": [
+          120,
+          160
+        ]
+      }
+    }
+  ],
+  "before": {
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\items\\items.xml": "580d7da9aedfd982c25b413a7be2ee46eeafd15118e3089fcac30121add11166",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\Server-Data-Nwo\\data\\generated\\items.lua": "91d6a81e5198e4c191f0793784f395ae0e01b1c5abf1539a8bbbe3c92c05fb8d",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\Server-Data-Nwo\\tools\\tests\\test_kiri_iwa_equipment.py": "a30d867adcdd49a503742a3d3ffac0d205d4fd514875af912dfd7c3f8b008402",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\Server-Data-Nwo\\data\\world\\mapanovo.otbm": "81ca26c2f42b268f5321e3b9cbb947ef7aca77dd142c1be36ef3b9b5875770f9",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\items\\items.otb": "b3f26b412a718a391b80ea67dcd1cf4a3384a4d04dcd69fde97168af2ac6bc41",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat": "01a07dc8ac78d356500e68eb3ab8d8375a426475dfbcc76d2a67a1f73b9f5360",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr": "c0c0de8c90b215d92449e305643f241bdd16331e9a637f39c208ceb423e68c75"
+  }
+}

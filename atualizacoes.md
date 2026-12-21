@@ -1,5 +1,11 @@
 # Atualizacoes
 
+## 21/12/2026 - Balanceamento dos sets de Kirigakure e Iwagakure (card 245)
+
+- Ajustados os atributos das 12 peças de Mist Assassin, Mist Survivor e Iwa Hybrid no items.xml. O catálogo de itens foi atualizado pelos IDs de servidor e de cliente e pelo nome. As luvas, os acessórios, o Iwa Curador e os arquivos DAT, SPR e OTB foram preservados.
+- A cópia operacional e seu ZIP foram alinhados ao mapa do servidor, sem editar nenhum piso do original. Versão de segurança 20261221-191019-021221. Mapa oficial com SHA-256 81ca26c2f42b268f5321e3b9cbb947ef7aca77dd142c1be36ef3b9b5875770f9. Os ZIPs de distribuição do servidor e do Studio ficaram fora desta alteração.
+- A sincronização conferiu 37 destinos, os pacotes RAR e a referência do RME. A conferência final passou sem erros ou avisos. Relatórios em reports/plan-sets245-20261221-1908.json, reports/sync-runtime-sets245-20261221-1908.json e reports/validation-complete-sets245-20261221-1908.json.
+
 ## 21/12/2026 - Deslocamento de cinco spawns de Iwagakure
 
 - Cada monstro passou para um SQM vizinho livre no mesmo andar. Preservados o raio, a direção, o respawn de 60 segundos e o mapa oficial.

@@ -1,0 +1,41 @@
+{
+  "card": "https://trello.com/c/mlk1mWV7",
+  "items": 12,
+  "xml": "ad999bbc4391ff1c4764c403e490ad737e86589500e37140b1ff23523df2f152",
+  "archive": "d5c069b3b69c1856bc1e0c9d7de7e82271ad219f8164e6d45ae0d5d9bf748fac",
+  "tiers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "validation": "validation-complete-sets245-20261221-1908.json",
+  "version": "20261221-191019-021221",
+  "sync": "sync-runtime-sets245-20261221-1908.json",
+  "verified_destinations": 37,
+  "checks": [
+    "rme_spr.py check",
+    "test_kiri_iwa_equipment.py",
+    "test_mist_assassin_craft.py",
+    "item.cpp g++ -c",
+    "item_hotkeys_test.py",
+    "depot_persistence_test.py",
+    "item_persistence_test.py (tier-penetration, attributes-controls, auction-binary, auction-controls, float-roundtrip, attribute-count)"
+  ],
+  "pending": [
+    "QA em combate com as armas de teste"
+  ]
+}

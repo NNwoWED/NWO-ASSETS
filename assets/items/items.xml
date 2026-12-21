@@ -15810,44 +15810,36 @@
 		<attribute key="classe" value="2" />
 	</item>
 	<item id="24302" article="a" name="Mist Assassin Helmet">
-		<attribute key="armor" value="80" />
-		<attribute key="attack" value="75" />
+		<attribute key="armor" value="110" />
+		<attribute key="attack" value="140" />
 		<attribute key="healthGain" value="20" />
 		<attribute key="healthTicks" value="1000" />
-		<attribute key="manaGain" value="20" />
-		<attribute key="manaTicks" value="3000" />
 		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="head" />
 		<attribute key="classe" value="2" />
 	</item>
 	<item id="24303" article="a" name="Mist Assassin Cloth">
-		<attribute key="armor" value="170" />
-		<attribute key="attack" value="150" />
+		<attribute key="armor" value="230" />
+		<attribute key="attack" value="275" />
 		<attribute key="healthGain" value="35" />
 		<attribute key="healthTicks" value="1000" />
-		<attribute key="manaGain" value="50" />
-		<attribute key="manaTicks" value="3000" />
 		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="body" />
 		<attribute key="classe" value="2" />
 	</item>
 	<item id="24304" article="a" name="Mist Assassin Legs">
-		<attribute key="armor" value="120" />
-		<attribute key="attack" value="100" />
+		<attribute key="armor" value="160" />
+		<attribute key="attack" value="185" />
 		<attribute key="healthGain" value="35" />
 		<attribute key="healthTicks" value="1000" />
-		<attribute key="manaGain" value="40" />
-		<attribute key="manaTicks" value="3000" />
 		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="legs" />
 		<attribute key="classe" value="2" />
 	</item>
 	<item id="24305" article="a" name="Mist Assassin Boots">
-		<attribute key="armor" value="150" />
+		<attribute key="armor" value="200" />
 		<attribute key="healthGain" value="10" />
 		<attribute key="healthTicks" value="1000" />
-		<attribute key="manaGain" value="20" />
-		<attribute key="manaTicks" value="3000" />
 		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="feet" />
 		<attribute key="classe" value="2" />
@@ -15963,7 +15955,7 @@
 		<attribute key="market" value="1" />
 	</item>
 	<item id="24293" article="a" name="Mist Survivor Hood">
-		<attribute key="armor" value="170" />
+		<attribute key="armor" value="245" />
 		<attribute key="absorbPercentAll" value="2" />
 		<attribute key="description" value="+2% Protect All" />
 		<attribute key="showattributes" value="1" />
@@ -15971,16 +15963,15 @@
 		<attribute key="classe" value="2" />
 	</item>
 	<item id="24294" article="a" name="Mist Survivor Armor">
-		<attribute key="armor" value="340" />
+		<attribute key="armor" value="490" />
 		<attribute key="absorbPercentAll" value="3" />
 		<attribute key="description" value="+3% Protect All" />
-		<attribute key="penetration" value="220" />
 		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="body" />
 		<attribute key="classe" value="2" />
 	</item>
 	<item id="24295" article="a" name="Mist Survivor Legs">
-		<attribute key="armor" value="240" />
+		<attribute key="armor" value="350" />
 		<attribute key="absorbPercentAll" value="2" />
 		<attribute key="description" value="+2% Protect All" />
 		<attribute key="showattributes" value="1" />
@@ -15988,7 +15979,7 @@
 		<attribute key="classe" value="2" />
 	</item>
 	<item id="24296" article="a" name="Mist Survivor Boots">
-		<attribute key="armor" value="150" />
+		<attribute key="armor" value="215" />
 		<attribute key="absorbPercentAll" value="1" />
 		<attribute key="description" value="+1% Protect All" />
 		<attribute key="showattributes" value="1" />
@@ -21190,8 +21181,8 @@
 		<attribute key="defense" value="160" />
 	</item>
 	<item id="24356" article="a" name="Iwa Hybrid Hood">
-		<attribute key="armor" value="120" />
-		<attribute key="attack" value="120" />
+		<attribute key="armor" value="160" />
+		<attribute key="attack" value="160" />
 		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="head" />
 		<attribute key="classe" value="4" />
@@ -21199,8 +21190,8 @@
 		<attribute key="description" value="Iwa Hybrid (4/4): +650 Healing Power e +100 por Tier da peça de menor Tier." />
 	</item>
 	<item id="24357" article="a" name="Iwa Hybrid Vest">
-		<attribute key="armor" value="210" />
-		<attribute key="attack" value="240" />
+		<attribute key="armor" value="280" />
+		<attribute key="attack" value="325" />
 		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="body" />
 		<attribute key="classe" value="4" />
@@ -21208,8 +21199,8 @@
 		<attribute key="description" value="Iwa Hybrid (4/4): +650 Healing Power e +100 por Tier da peça de menor Tier." />
 	</item>
 	<item id="24358" article="a" name="Iwa Hybrid Legs">
-		<attribute key="armor" value="150" />
-		<attribute key="attack" value="160" />
+		<attribute key="armor" value="200" />
+		<attribute key="attack" value="215" />
 		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="legs" />
 		<attribute key="classe" value="4" />
@@ -21217,7 +21208,7 @@
 		<attribute key="description" value="Iwa Hybrid (4/4): +650 Healing Power e +100 por Tier da peça de menor Tier." />
 	</item>
 	<item id="24359" article="a" name="Iwa Hybrid Boots">
-		<attribute key="armor" value="120" />
+		<attribute key="armor" value="160" />
 		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="feet" />
 		<attribute key="classe" value="4" />
