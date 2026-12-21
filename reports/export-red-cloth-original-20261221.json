@@ -1,0 +1,77 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "profile": {
+    "key": "tibia-860-v2-custom-extended",
+    "client_version": 860,
+    "label": "Tibia 8.60 v2 customizado com features OTFI",
+    "dat_signature": "0x4C2C7993",
+    "spr_signature": "0x4C220594",
+    "metadata_reader": 5,
+    "otb_version_hint": "8.60"
+  },
+  "category": "items",
+  "id_kind": "server",
+  "requested_ids": [
+    28049,
+    11573
+  ],
+  "output_dir": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\red-cloth-original-20261221",
+  "exported_count": 2,
+  "exported": [
+    {
+      "requested_id": 28049,
+      "client_id": 27151,
+      "server_ids": [
+        28049
+      ],
+      "name": "Red cloth",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        347474
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\red-cloth-original-20261221\\server-28049_client-27151_red-cloth.png",
+      "size": 398,
+      "sha256": "C9E8616D1C14EA0819CD5F6EF913F28518897E54040343B9A41FF5593669FB74"
+    },
+    {
+      "requested_id": 11573,
+      "client_id": 10696,
+      "server_ids": [
+        11573
+      ],
+      "name": "Pano de Uruchi",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        337144
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\red-cloth-original-20261221\\server-11573_client-10696_pano-de-uruchi.png",
+      "size": 270,
+      "sha256": "124AC61800E2D28636D10F0928A7C33EB2B9E24E2AFD3F8AF59BA97BFE5C0DB3"
+    }
+  ],
+  "sources": {
+    "dat": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat",
+      "sha256": "01A07DC8AC78D356500E68EB3AB8D8375A426475DFBCC76D2A67A1F73B9F5360"
+    },
+    "spr": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr",
+      "sha256": "C0C0DE8C90B215D92449E305643F241BDD16331E9A637F39C208CEB423E68C75"
+    }
+  },
+  "passed": true
+}

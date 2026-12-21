@@ -1,0 +1,143 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\manifests\\red-cloth-original-20261221.csv",
+  "reference": null,
+  "item_count": 1,
+  "target_server_id_range": [
+    28049,
+    28049
+  ],
+  "target_client_id_range": [
+    27151,
+    27151
+  ],
+  "new_sprite_count": 1,
+  "sprite_id_range": [
+    347474,
+    347474
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 11569,
+      "source_client_id": 10692,
+      "target_server_id": 28049,
+      "target_client_id": 27151,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Red cloth original.png",
+      "source_sha256": "C9E8616D1C14EA0819CD5F6EF913F28518897E54040343B9A41FF5593669FB74",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        347474,
+        347474
+      ],
+      "sprite_hash": "6ADE838791DCA543ACA62A9173F7A9C1"
+    }
+  ],
+  "xml": {
+    "source_definitions": 1,
+    "target_definitions_written": 1,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      28049
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 9043418,
+    "item_nodes_scanned": 2515123
+  },
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261221-053714-484411",
+    "created_at": "2026-12-21T05:37:32.806603-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261221-053714-484411",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 5006866,
+        "sha256": "041C54753F9F6393BBE8CC7B6047E36AD4660852CC26EC5734C1BAA65AB89202"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 578239529,
+        "sha256": "D93CC9036A93E74D3A0C8477DF390C42900CC490FBB630954A6E8C8A8F68565F"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1116613,
+        "sha256": "132BDA59457D25B794F0EB0222D7457D4A3DEE4BCE8E89EB1EF1B12D38454B16"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 94269895,
+        "sha256": "B176D8D263A88121063AE957699893AB0891FA1C4A29F158BD1003C184518798"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261221-053714-484411\\860.rar",
+        "size": 97816454,
+        "sha256": "94FA00ADF4B9091959B2A5ED979DCD87DD12172347C21109CDF99CF1A4342222"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261221-053714-484411\\items.rar",
+        "size": 536624,
+        "sha256": "4EBF5B78402BC49B6A6627C88070A57FF730C0433C85500A24F00ADB46263E24"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261221-053714-484411\\world.zip",
+        "size": 22479863,
+        "sha256": "1EE5BC3D2920D3015B5BFEC9F280BA6B3035A85194E0443A9DCF414189E7402D"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "transaction_committed": true,
+  "old_dat_records_preserved": true,
+  "old_otb_nodes_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "final_validation_passed": true,
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}

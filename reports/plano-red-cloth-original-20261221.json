@@ -1,0 +1,30 @@
+{
+  "operation": "new item",
+  "name": "Red cloth",
+  "article": "a",
+  "plural": "Red cloths",
+  "purpose": "restore historical cloth as independent common collectible material; preserve Pano de Uruchi",
+  "source_version": "20261203-040901-655203",
+  "source_dat_sha256": "0C17C8635DC4B584C00C3D83CE2A7ABAA2EB8AB730157B0273DECF148CC77678",
+  "old_server_id": 11573,
+  "old_client_id": 10696,
+  "old_sprite_ids": [
+    210913
+  ],
+  "reference_sid": 11569,
+  "reference_cid": 10692,
+  "target_sid": 28049,
+  "target_cid": 27151,
+  "dimensions": [
+    32,
+    32
+  ],
+  "frames": 1,
+  "properties": "clone Blue cloth DAT/OTB/XML marketplace attributes, change name and plural only",
+  "png": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Red cloth original.png",
+  "source_sha256": "C9E8616D1C14EA0819CD5F6EF913F28518897E54040343B9A41FF5593669FB74",
+  "historical_export_pixel_match": true,
+  "official_map_sha256": "B176D8D263A88121063AE957699893AB0891FA1C4A29F158BD1003C184518798",
+  "archived_png": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\importados\\red-cloth-original-20261221\\Red cloth original.png",
+  "archived_manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\importados\\red-cloth-original-20261221\\red-cloth-original-20261221.csv"
+}
