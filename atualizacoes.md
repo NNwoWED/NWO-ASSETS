@@ -1,5 +1,22 @@
 # Atualizacoes
 
+## 21/12/2026 - Deslocamento de cinco spawns de Iwagakure
+
+- Cada monstro passou para um SQM vizinho livre no mesmo andar. Preservados o raio, a direção, o respawn de 60 segundos e o mapa oficial.
+- Enraged Monk de (473, 301, 4) para (473, 300, 4).
+- Ancient Shinobi de (977, 509, 4) para (977, 510, 4).
+- Ancient Shinobi de (1022, 576, 6) para (1021, 577, 6).
+- Dirt Pugilist de (669, 282, 7) para (670, 283, 7).
+- Chakra Golem de (654, 504, 7) para (653, 505, 7).
+- XML sincronizado no servidor, no NWO-ASSETS e no NWO-STUDIO. Conferência em reports/position-after-spawns-adjacentes-20261221-0452.json.
+
+## 21/12/2026 - Spawns de Iwagakure e pacotes do mapa
+
+- Corrigidas 10 ocorrências de Dirt Samurai para Dirt Swordsman no andar 4, preservando as posições e os tempos de respawn. XML conferido nos três destinos.
+- Sincronizados o mapa oficial do servidor, os três mapanovo.zip e o mapanovo.rar do NWO-STUDIO. O conteúdo dos pacotes confere com o OTBM oficial. Versão de segurança 20261221-043019-744283.
+- Preservadas na base as configurações do PC para as oito placas do Caminho dos Selos e os efeitos 3501 a 3506. DAT, SPR e OTB permaneceram intactos. A referência do RME passou na conferência.
+- Relatórios em reports/spawns-hunts-nomes-20261221-0427.json, reports/sync-mapa-hunts-nomes-20261221-0427.json e reports/validation-final-hunts-nomes-20261221-0427.json.
+
 ## 17/12/2026 - Restauro da passagem dos Kamizuru
 
 - Recuperados 285 SQMs de PZ no andar 9, o selo 27791 em (561, 256, 9) e os 1.444 SQMs originais da sala no andar 10. Chegada em (561, 256, 10) e corda em (560, 256, 10).
