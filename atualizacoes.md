@@ -1,5 +1,12 @@
 # Atualizacoes
 
+## 22/12/2026 — Colmeia dos Kamizuru no andar 10
+
+- O mapa oficial do servidor mudou em 12 posições entre x 559 e 563, y 250 e 254, z 10. As zonas de proteção e as 231 casas foram preservadas. Os tamanhos das casas conferem com os pisos sem bloqueio no RME. Todos os 10.634 IDs de itens encontrados no mapa existem no OTB.
+- O servidor, o NWO-ASSETS e o Studio usam o mesmo ZIP de SHA-256 `FCFCF0616AB58C9841D20A6F57B30E8B907DBF544946C1B4B4ED175C6DE15075`. O ZIP e o RAR do Studio contêm apenas `mapanovo.otbm`, com SHA-256 `84CC04D6A6B89AE251CF7878DE0A7217F7EABB84E07313D5D8AB075D0823B5DC`.
+- O NWO-ASSETS testou a versão `20261222-114942-884982`, validou a árvore do mapa e conferiu 37 destinos na sincronização. A verificação do SPR no RME passou. A validação profunda manteve o aviso anterior de 50 lacunas no OTB, sem erros. Os XMLs, o DAT, o SPR e o OTB foram preservados.
+- Relatórios em `reports/` com o sufixo `-mapa-zip-20261222-84cc04.json` e os prefixos `adopt`, `audit-final`, `inspect-world`, `validation-final`, `sync-runtime`, `archives`.
+
 ## 22/12/2026 — Mapa do vulcão e decoração de Natal
 
 - ZIP do servidor, NWO-ASSETS e Studio conferidos com o OTBM oficial de SHA-256 `A8A51BF688AA76D59E4A716CF6701410B203DE2205151D9A6AD621FD3D9800B2`. Cada ZIP contém somente `mapanovo.otbm`. O RAR do Studio contém o mesmo mapa. Os OTBMs já estavam alinhados e foram preservados.

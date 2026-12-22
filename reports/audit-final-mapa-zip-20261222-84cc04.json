@@ -1,0 +1,404 @@
+{
+  "passed": true,
+  "old": "A8A51BF688AA76D59E4A716CF6701410B203DE2205151D9A6AD621FD3D9800B2",
+  "new": "84CC04D6A6B89AE251CF7878DE0A7217F7EABB84E07313D5D8AB075D0823B5DC",
+  "before": {
+    "version": 2,
+    "width": 3000,
+    "height": 3000,
+    "itemsMajorVersion": 3,
+    "itemsMinorVersion": 20,
+    "tiles": 9043414,
+    "nodes": 11975705,
+    "tileAreas": 416424,
+    "bytes": 94353328,
+    "areas": [],
+    "mapDataEnd": 94353326,
+    "metadataHash": "d658539f006d7a1c591b64a2beacf701d599f87e5e64126ba818f5867a7ead90"
+  },
+  "after": {
+    "version": 2,
+    "width": 3000,
+    "height": 3000,
+    "itemsMajorVersion": 3,
+    "itemsMinorVersion": 20,
+    "tiles": 9043414,
+    "nodes": 11975703,
+    "tileAreas": 416424,
+    "bytes": 94353318,
+    "areas": [],
+    "mapDataEnd": 94353316,
+    "metadataHash": "d658539f006d7a1c591b64a2beacf701d599f87e5e64126ba818f5867a7ead90"
+  },
+  "changed_tiles": 12,
+  "positions": [
+    {
+      "pos": [
+        559,
+        252,
+        10
+      ],
+      "before": {
+        "items": [
+          27292,
+          27574
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      },
+      "after": {
+        "items": [
+          27292
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      }
+    },
+    {
+      "pos": [
+        559,
+        253,
+        10
+      ],
+      "before": {
+        "items": [
+          27296,
+          27575,
+          27571
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      },
+      "after": {
+        "items": [
+          27296,
+          27575
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      }
+    },
+    {
+      "pos": [
+        559,
+        254,
+        10
+      ],
+      "before": {
+        "items": [
+          27295,
+          27579,
+          27571
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      },
+      "after": {
+        "items": [
+          27295,
+          27579
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      }
+    },
+    {
+      "pos": [
+        562,
+        250,
+        10
+      ],
+      "before": {
+        "items": [
+          27481,
+          27579,
+          27325
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      },
+      "after": {
+        "items": [
+          27481,
+          27579,
+          27320
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      }
+    },
+    {
+      "pos": [
+        562,
+        251,
+        10
+      ],
+      "before": {
+        "items": [
+          27473,
+          27329
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      },
+      "after": {
+        "items": [
+          27298
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      }
+    },
+    {
+      "pos": [
+        563,
+        250,
+        10
+      ],
+      "before": {
+        "items": [
+          27481,
+          27575
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      },
+      "after": {
+        "items": [
+          27481,
+          27575,
+          27325
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      }
+    },
+    {
+      "pos": [
+        563,
+        251,
+        10
+      ],
+      "before": {
+        "items": [
+          27481,
+          27579,
+          27325,
+          27325
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      },
+      "after": {
+        "items": [
+          27481,
+          27579,
+          27331,
+          27571
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      }
+    },
+    {
+      "pos": [
+        560,
+        252,
+        10
+      ],
+      "before": {
+        "items": [
+          27299,
+          27575
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      },
+      "after": {
+        "items": [
+          27299
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags",
+          "itemAttributes"
+        ]
+      }
+    },
+    {
+      "pos": [
+        560,
+        253,
+        10
+      ],
+      "before": {
+        "items": [
+          27294,
+          27565
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      },
+      "after": {
+        "items": [
+          27294
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags",
+          "itemAttributes"
+        ]
+      }
+    },
+    {
+      "pos": [
+        560,
+        254,
+        10
+      ],
+      "before": {
+        "items": [
+          27298,
+          27575,
+          27574,
+          27565
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      },
+      "after": {
+        "items": [
+          27298,
+          27575,
+          27574
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      }
+    },
+    {
+      "pos": [
+        561,
+        252,
+        10
+      ],
+      "before": {
+        "items": [
+          27291
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      },
+      "after": {
+        "items": [
+          27291
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags",
+          "itemAttributes"
+        ]
+      }
+    },
+    {
+      "pos": [
+        561,
+        253,
+        10
+      ],
+      "before": {
+        "items": [
+          27291,
+          17497
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags"
+        ]
+      },
+      "after": {
+        "items": [
+          27291,
+          17497
+        ],
+        "house": null,
+        "flags": 1,
+        "protectionReasons": [
+          "flags",
+          "itemAttributes"
+        ]
+      }
+    }
+  ],
+  "protection_changes": [],
+  "missing": [],
+  "house_mismatch": [],
+  "houses": 231,
+  "items": 11326471,
+  "distinct_ids": 10634,
+  "house_tile_count": 21924,
+  "house_size_walkable": 11065,
+  "house_check": "RME House::size() counts only non-blocking tiles. Confirmed XML sizes and unchanged house tiles against prior version.",
+  "houses_xml_sha256": "22F306B0BA781F55B1DA6AFAFF9B2B07F8D70E9875DE96A6DDEBB600F695D4EC"
+}
