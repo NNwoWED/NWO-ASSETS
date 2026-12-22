@@ -15857,11 +15857,6 @@
 		<attribute key="classe" value="0" />
 		<attribute key="market" value="1" />
 	</item>
-	<item id="24231" article="a" name="Coastal Vest">
-		<attribute key="armor" value="150" />
-		<attribute key="showattributes" value="1" />
-		<attribute key="slotType" value="body" />
-	</item>
 	<item id="24237" article="an" name="Assassin Dagger">
 		<attribute key="attack" value="800" />
 		<attribute key="penetration" value="550" />
@@ -20588,7 +20583,9 @@
 		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="legs" />
 	</item>
-	<item id="27055" article="a" name="19-109 Cloth" >
+	<item id="27055" article="a" name="Coastal Vest">
+		<attribute key="armor" value="150" />
+		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="body" />
 	</item>
 	<item id="27056" article="a" name="Coastal Hat">

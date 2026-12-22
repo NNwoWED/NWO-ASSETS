@@ -1,0 +1,77 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "profile": {
+    "key": "tibia-860-v2-custom-extended",
+    "client_version": 860,
+    "label": "Tibia 8.60 v2 customizado com features OTFI",
+    "dat_signature": "0x4C2C7993",
+    "spr_signature": "0x4C220594",
+    "metadata_reader": 5,
+    "otb_version_hint": "8.60"
+  },
+  "category": "items",
+  "id_kind": "server",
+  "requested_ids": [
+    24231,
+    27055
+  ],
+  "output_dir": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\coastal-vest-27055-20261222",
+  "exported_count": 2,
+  "exported": [
+    {
+      "requested_id": 24231,
+      "client_id": 23346,
+      "server_ids": [
+        24231
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        175064
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\coastal-vest-27055-20261222\\server-24231_client-23346.png",
+      "size": 585,
+      "sha256": "4CC922C69D7DA3E1F31F4225C4F690E1ACF1D713D30199C3C811B879D78DBE8C"
+    },
+    {
+      "requested_id": 27055,
+      "client_id": 26170,
+      "server_ids": [
+        27055
+      ],
+      "name": "Coastal Vest",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        301557
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\coastal-vest-27055-20261222\\server-27055_client-26170_coastal-vest.png",
+      "size": 724,
+      "sha256": "7B69757103E993B651A568AF9AC9A3DDEF0EDB1EBF0A9F9BE94EBE6959BCE56B"
+    }
+  ],
+  "sources": {
+    "dat": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat",
+      "sha256": "5E9D55C6F01BA477B057A483D7CD069C0B38B499C242BA96FD7F4BD93213EEAB"
+    },
+    "spr": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr",
+      "sha256": "1F24EB0CAF92EF8E3FDC87114EAFFA56C3BD06D08A4B1DFBF885A6E11DB640E0"
+    }
+  },
+  "passed": true
+}

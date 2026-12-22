@@ -1,5 +1,11 @@
 # Atualizacoes
 
+## 22/12/2026 — Correção do Coastal Vest
+
+- O Coastal Vest passou do SID 24231 (CID 23346) para o SID 27055 (CID 26170, antigo 19-109 Cloth). Mantidos 150 de armadura, nível 60 e slot de corpo. O SID 24231 voltou ao estado anterior, sem cadastro no XML. Não houve conversão de inventários. O CID 24231 de Genjutsu continua associado ao SID 25116.
+- Corrigidos os drops de Swordsman, Strong Swordsman, Elite Swordsman e Swordsman Boss, o catálogo, a coleta rápida, o equipamento e o projeto Coastal. Preservados os percentuais, a descoberta, o histórico de drops e a última peça do projeto.
+- A aparência 32 × 32 já existia. DAT, SPR, OTB e mapa permaneceram intactos. Validação profunda sem erros, mantido o aviso de 50 lacunas no OTB. Sincronização verificada em 37 destinos, com alteração apenas do XML no servidor, RME e Studio. Verificação do SPR do RME aprovada. Relatórios em `reports/*-coastal-vest-27055-20261222.json` e PNGs em `export/coastal-vest-27055-20261222/`.
+
 ## 22/12/2026 — Veneno e explosão do Kankuro Natalino
 
 - Somente a outfit equipada 437 usa o veneno violeta glacial 3529 no M2, M3 e M4 (base 3342) e a explosão gelo azul 3530 no E4 (base 225). Mantidos os projéteis, o dano e os efeitos das outras outfits. O veneno conserva os 9 quadros de 100 ms e a explosão mantém 15 quadros de 30, 80 e 100 ms e o deslocamento de 32 × 32.
