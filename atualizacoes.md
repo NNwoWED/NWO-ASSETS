@@ -1,5 +1,11 @@
 # Atualizacoes
 
+## 22/12/2026 — Mapa do vulcão e decoração de Natal
+
+- ZIP do servidor, NWO-ASSETS e Studio conferidos com o OTBM oficial de SHA-256 `A8A51BF688AA76D59E4A716CF6701410B203DE2205151D9A6AD621FD3D9800B2`. Cada ZIP contém somente `mapanovo.otbm`. O RAR do Studio contém o mesmo mapa. Os OTBMs já estavam alinhados e foram preservados.
+- No servidor, a decoração vermelha mudou de (1255, 700, 6) para (1255, 707, 6). O som do vulcão e o brilho Map - Bloom compartilham a máscara `mask-10` nos andares 0 a 4.
+- Árvore OTBM balanceada, validação profunda sem erros e aviso preexistente de 50 lacunas no OTB. Relatórios em `reports/*-mapa-zip-20261222-a8a51b.json`.
+
 ## 22/12/2026 — Correção do Coastal Vest
 
 - O Coastal Vest passou do SID 24231 (CID 23346) para o SID 27055 (CID 26170, antigo 19-109 Cloth). Mantidos 150 de armadura, nível 60 e slot de corpo. O SID 24231 voltou ao estado anterior, sem cadastro no XML. Não houve conversão de inventários. O CID 24231 de Genjutsu continua associado ao SID 25116.

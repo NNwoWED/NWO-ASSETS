@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "source": "Server-Data-Nwo/data/world/mapanovo.otbm",
+  "source_unchanged": true,
+  "map_sha256": "A8A51BF688AA76D59E4A716CF6701410B203DE2205151D9A6AD621FD3D9800B2",
+  "previous_zip_sha256": "BEAD5AF25AD1FA1429AD17F8A70458C81DC30A3976EF33F4236CE80666C97C75",
+  "zip_sha256": "E9D7E621DACD130B3E637B8B8B907BEE2198BDCD08DD76955542F6ABCD6B82FE",
+  "zip_bytes": 22497342,
+  "entries": [
+    "mapanovo.otbm"
+  ],
+  "verified": [
+    "Server-Data-Nwo",
+    "NWO-ASSETS",
+    "NWO-STUDIO"
+  ],
+  "studio_rar_sha256": "218DCCA202446EA1E642573B9BA429AD064AB36C2111C81ED10EDBA657FFF8D2",
+  "server_xml_sha256": {
+    "ambient": "7272594C3816B35369644A5193B73DE0948291069EBE60E0F0D36339DC650FCC",
+    "shaders": "F72B684CE2793C3B0447F95BE933D0CD0AD7B04EE777D777D5F37087D64290D3",
+    "things": "3D918DB521D556836E0F84EC76C6C5BE761BBA22BF6E56ED7C03498D3C45E25A"
+  },
+  "server_mask": "mask-10",
+  "server_red_christmas": [
+    1255,
+    707,
+    6
+  ],
+  "validation": [
+    "OTB possui 50 lacunas entre Server IDs"
+  ]
+}
