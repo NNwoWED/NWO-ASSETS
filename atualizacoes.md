@@ -1,5 +1,11 @@
 # Atualizacoes
 
+## 22/12/2026 — Mapa de Natal e entrada da Snowman Dungeon
+
+- Atualizados os três ZIPs e o RAR do Studio a partir do OTBM oficial do servidor. SHA-256 do mapa `2E0CB1A7C230EBE26735C2EF4AF5577C3382877F26571AFB0438FC33F3A31D6E` e do ZIP `BEAD5AF25AD1FA1429AD17F8A70458C81DC30A3976EF33F4236CE80666C97C75`. O XML do servidor acompanha a remoção de `natal-christmas-azul.png` em (1255, 706, 6).
+- Comparação com a versão anterior encontrou 28 posições alteradas, sem mudança nas flags de proteção. O piso da Snowman Dungeon com action ID 45128 passou para (1256, 701, 6). Nove árvores de Natal receberam o action ID 45300. Os 9.043.414 pisos foram conferidos, com 231 casas compatíveis com o XML e sem itens ausentes do OTB.
+- Versão de recuperação `20261222-093630-150583`. Relatórios em `reports/*-mapa-zip-20261222-2e0cb1.json`. Validação profunda sem erros, mantido o aviso anterior de 50 lacunas no OTB. Conferidos os 37 destinos, arquivos compactados e referência do RME.
+
 ## 22/12/2026 — Outfits Noel, tecidos de Iwagakure e pacotes natalinos
 
 - 30 outfits Noel novas de 440 a 469, com 4 direções e 8 quadros em pé e 8 andando. Foram preservados os deslocamentos das bases, inclusive os de aura e posição do Zabuza. Cada personagem usa a storage indicada em `importados/noel-20261222/outfits-noel-20261222.csv`, de 89200 a 89229, com valor 1 para liberar. Exemplo de uso futuro no evento — Neji Noel 448, vocação 9, SKIN_NEJI_NOEL 89208. Sem entrega automática nem oferta na loja. As skins Natalino de 437 a 439 continuam separadas.
