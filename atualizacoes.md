@@ -1,5 +1,17 @@
 # Atualizacoes
 
+## 22/12/2026 — Veneno e explosão do Kankuro Natalino
+
+- Somente a outfit equipada 437 usa o veneno violeta glacial 3529 no M2, M3 e M4 (base 3342) e a explosão gelo azul 3530 no E4 (base 225). Mantidos os projéteis, o dano e os efeitos das outras outfits. O veneno conserva os 9 quadros de 100 ms e a explosão mantém 15 quadros de 30, 80 e 100 ms e o deslocamento de 32 × 32.
+- Versão `20261222-104036-187871`, sprites 357777–357966. Reexportação validada pixel a pixel, com transparência original. Arquivos em `importados/kankuro-gelo-20261222/` e relatórios em `reports/*-kankuro-gelo-20261222.json`. Validação profunda sem erros, mantido o aviso de 50 lacunas no OTB. Conferidos os 37 destinos, os RARs, o envio do SPR ao TESTESERVER e a referência do RME.
+- Teste Lua de cores aprovado nas quatro outfits com e sem Sanshou. O teste geral das marionetes passou pelos lançamentos e parou na verificação preexistente do efeito 117 do E2, sem repetição e deslocamento no OTML original. Esse efeito foi preservado.
+
+## 22/12/2026 — Núcleo Vulcânico
+
+- Novo material empilhável `Núcleo Vulcânico` (SID 28108, CID 27155), com market e saque rápido como o Earth core (14487/13610). Preservado o Volcanic Core (27509/26624). Catálogo Lua atualizado por nome, SID e CID. Sem mudanças em consumo, receitas ou drops.
+- Opção A carmim, 18 quadros de 32×32 a 100 ms, sprites 357759–357776. A reexportação reproduziu os pixels aprovados. PNG e manifesto em `importados/nucleo-vulcanico-20261222/`.
+- Versão dos itens `20261222-103147-642287`. Validação profunda sem erros, mantido o aviso anterior de 50 lacunas no OTB. Conferidos os 37 destinos, arquivos compactados e referência SPR do RME. Relatórios em `reports/*-nucleo-vulcanico-20261222.json`.
+
 ## 22/12/2026 — Mapa de Natal e entrada da Snowman Dungeon
 
 - Atualizados os três ZIPs e o RAR do Studio a partir do OTBM oficial do servidor. SHA-256 do mapa `2E0CB1A7C230EBE26735C2EF4AF5577C3382877F26571AFB0438FC33F3A31D6E` e do ZIP `BEAD5AF25AD1FA1429AD17F8A70458C81DC30A3976EF33F4236CE80666C97C75`. O XML do servidor acompanha a remoção de `natal-christmas-azul.png` em (1255, 706, 6).

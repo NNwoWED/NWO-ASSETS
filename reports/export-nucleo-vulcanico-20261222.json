@@ -1,0 +1,71 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "profile": {
+    "key": "tibia-860-v2-custom-extended",
+    "client_version": 860,
+    "label": "Tibia 8.60 v2 customizado com features OTFI",
+    "dat_signature": "0x4C2C7993",
+    "spr_signature": "0x4C220594",
+    "metadata_reader": 5,
+    "otb_version_hint": "8.60"
+  },
+  "category": "items",
+  "id_kind": "server",
+  "requested_ids": [
+    28108
+  ],
+  "output_dir": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\nucleo-vulcanico-20261222\\conferencia",
+  "exported_count": 1,
+  "exported": [
+    {
+      "requested_id": 28108,
+      "client_id": 27155,
+      "server_ids": [
+        28108
+      ],
+      "name": "Earth core",
+      "group_index": 0,
+      "width": 32,
+      "height": 576,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 18,
+      "sprite_ids": [
+        357759,
+        357760,
+        357761,
+        357762,
+        357763,
+        357764,
+        357765,
+        357766,
+        357767,
+        357768,
+        357769,
+        357770,
+        357771,
+        357772,
+        357773,
+        357774,
+        357775,
+        357776
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\nucleo-vulcanico-20261222\\conferencia\\server-28108_client-27155_earth-core.png",
+      "size": 11085,
+      "sha256": "AAF07035CFAFC0E66E0DB0751E875226CCA57361F9BC2FD94F571B7F0199E65E"
+    }
+  ],
+  "sources": {
+    "dat": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat",
+      "sha256": "601CAF7CFAB25278308B7AFC9505CE970E471E322AAC62745BCD16CC5B2F176C"
+    },
+    "spr": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr",
+      "sha256": "80A7699DA333DD7F77A61D6336A015677AEFA19164FA240893D9A77C08FACE53"
+    }
+  },
+  "passed": true
+}

@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "destinations": 37,
+  "rme": {
+    "schema": 1,
+    "path": "data/860-crypto/Tibia.spr",
+    "size": 586349458,
+    "sha256": "1f24eb0caf92ef8e3fdc87114eaffa56c3bd06d08a4b1dfbf885a6e11db640e0",
+    "companions": [
+      {
+        "path": "data/860-crypto/Tibia.dat",
+        "size": 5063750,
+        "sha256": "5e9d55c6f01ba477b057a483d7cd069c0b38b499c242ba96fd7f4bd93213eeab"
+      },
+      {
+        "path": "data/860/items.otb",
+        "size": 1116975,
+        "sha256": "9e933b941409134a155d3f5a987276d7104a072949cfadc66a260789ca4e80c4"
+      },
+      {
+        "path": "data/860-crypto/Tibia.otfi",
+        "size": 243,
+        "sha256": "aa218411341029f2ec1c8fff5a4f767ef8e7eccc9088f8a0c968774547ccce70"
+      }
+    ]
+  },
+  "tests": {
+    "kankuro_christmas_visuals": "passed (37,337,437,469 with/without Sanshou)",
+    "kankuro_puppets_test": "casts passed in both modes, preexisting E2 effect 117 loop/offset assertion failed"
+  },
+  "map_sha256": "A8A51BF688AA76D59E4A716CF6701410B203DE2205151D9A6AD621FD3D9800B2"
+}

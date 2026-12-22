@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "verified": [
+    {
+      "id": 3529,
+      "reference": 3342,
+      "metadata_identical": true,
+      "alpha_identical": true,
+      "exact_pixels": true,
+      "pixels_sha256": "cd9865c141324f92d804e122ac7e58be52b67ccc4743be1b8544c18835da62f6"
+    },
+    {
+      "id": 3530,
+      "reference": 225,
+      "metadata_identical": true,
+      "alpha_identical": true,
+      "exact_pixels": true,
+      "pixels_sha256": "958f6416c81e05efc5799b3bdf4786f425a499e0d989736ac9e3f9cbd031509b"
+    }
+  ],
+  "otml": "1C80D751E98079E0483177BEC9B3FA815E944EC1B258B513D22A924E72862982",
+  "default_otml": [
+    3342,
+    3529
+  ]
+}

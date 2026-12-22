@@ -1,0 +1,66 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\nucleo-vulcanico-20261222.csv",
+  "reference": null,
+  "item_count": 1,
+  "detached_existing_server_ids": [],
+  "target_server_id_range": [
+    28108,
+    28108
+  ],
+  "target_client_id_range": [
+    27155,
+    27155
+  ],
+  "new_sprite_count": 18,
+  "sprite_id_range": [
+    357759,
+    357776
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 14487,
+      "source_client_id": 13610,
+      "target_server_id": 28108,
+      "target_client_id": 27155,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Nucleo_Vulcanico-Sheet.png",
+      "source_sha256": "DF82FD6DF955EA9473255FBE2A90DAA88DD9509412056C84C9DAC6DD3BD1477A",
+      "image_size": [
+        32,
+        576
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 18,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 100,
+      "animation_async": false,
+      "sprite_id_count": 18,
+      "sprite_id_range": [
+        357759,
+        357776
+      ],
+      "sprite_hash": "607AD7C6355340BA8C4D5EFC061EDA2F"
+    }
+  ],
+  "xml": {
+    "source_definitions": 1,
+    "target_definitions_written": 1,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      28108
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 9043414,
+    "item_nodes_scanned": 2515088
+  },
+  "dry_run": true,
+  "passed": true
+}

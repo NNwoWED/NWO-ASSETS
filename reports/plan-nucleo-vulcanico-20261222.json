@@ -1,0 +1,44 @@
+{
+  "operation": "import-cloned-items",
+  "target_name": "Núcleo Vulcânico",
+  "target_plural": "Núcleos Vulcânicos",
+  "article": "um",
+  "target_server_id": 28108,
+  "target_client_id": 27155,
+  "source_server_id": 14487,
+  "source_client_id": 13610,
+  "source_name": "Earth core",
+  "usage": "Material empilhavel, negociavel e com quickloot, sem vinculo a consumo, drops ou receitas.",
+  "layout": "32x32 RGBA x 18 frames/100ms",
+  "original_png": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\earth-core-pilula-20261222\\A-carmim.png",
+  "original_sha256": "DF82FD6DF955EA9473255FBE2A90DAA88DD9509412056C84C9DAC6DD3BD1477A",
+  "approved_source": "Nucleo_Vulcanico-Sheet.png",
+  "old_hashes": {
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\creatures.otml": "85778845CF3AA62AFF53EB2D75EFCAC55128D00DAC5D02FF4CEE207253D03C14",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat": "20E28F45FB4165D4E751892307B632D441200C767496381FE33D7447134B9D45",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\missiles.otml": "8166C970DE415DA2B706EB189F869C7E9B333D64F675F55758F5A5BC808DA212",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.glb": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\items\\items.xml": "73CD5FD5DC2CA1E375DFB373EC0A3B5ED00BD8EBDBD48BB812610CC52F327A82",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.otfi": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\effects.otml": "62525C8212F54A25150CB8D2793B69FD1CE2EB8C1B88D98996521409D0AC7631",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr": "8DD5A2D2D6E1D22F2915C9CB323763D4295FE6B3EC6DD7A8CE165A879905BE43",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\things.otml": "E2852DAB5C79DDEE34ADCCFB45E7B51C31EF925AA0DD35012171EFB8672D99F5",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\items\\items.otb": "4745E9507C254CFCBE35EA263AED75238E3E6F79F45D7761D0EC1405E909DF56",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\world\\mapanovo.otbm": "2E0CB1A7C230EBE26735C2EF4AF5577C3382877F26571AFB0438FC33F3A31D6E",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\items.otml": "92EC5DBED21BC242E30279D3F3B216B175C8B2875C248C200A1312ECB21C0415"
+  },
+  "official": "A8A51BF688AA76D59E4A716CF6701410B203DE2205151D9A6AD621FD3D9800B2",
+  "xml_expected": "5C12C99E9431D0CB16F296FA54FD3DA34984C887A2B46FB3BA5E183A2F41DF83",
+  "catalog_sha": "0109C0E33501AF7B66A63D91452936FDE7A0E6573E861123E907C18864444B26",
+  "otb": {
+    "group": 0,
+    "flags": 224,
+    "client_id": 13610
+  },
+  "dat_flags": "0510ff",
+  "distinct_from": {
+    "sid": 27509,
+    "cid": 26624,
+    "name": "Volcanic Core"
+  }
+}
