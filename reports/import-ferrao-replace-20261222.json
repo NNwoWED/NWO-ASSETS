@@ -1,0 +1,138 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\ferrao-replace-20261222.csv",
+  "profile": "tibia-860-v2-custom-extended",
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261222-120933-497483",
+    "created_at": "2026-12-22T12:09:47.193083-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-120933-497483",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 5063764,
+        "sha256": "FE1C07E0B0B41791D4BEFF8857F862D8BC0566FD21C859CDC0049130163AB38A"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 586350195,
+        "sha256": "6E7F3A153CF3B08F3DFAE70172C5CF04D44966141288FB5A7A74C2F3DE641572"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1117011,
+        "sha256": "8EAD5DA24EB079F5CEF97428DF6BB32D7A0A483ACC6972F564CC80054B5255EE"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 94353318,
+        "sha256": "84CC04D6A6B89AE251CF7878DE0A7217F7EABB84E07313D5D8AB075D0823B5DC"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-120933-497483\\860.rar",
+        "size": 98697097,
+        "sha256": "5CC66B229858F40AC729D4589BE7B4E5E860B2080DC36254F1BAB0E06ED281BF"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-120933-497483\\items.rar",
+        "size": 536798,
+        "sha256": "BEC6017B77C6D97F980680CE60F521A6A8BFCE70C675FC080323F095BEA0F961"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-120933-497483\\world.zip",
+        "size": 22497307,
+        "sha256": "C8736D4E00AC328C3227C689B7E9607D66F60653AEF5D7BE46364C0FB7137D68"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "sprite_hash_gate": {
+    "sample_count": 64,
+    "mismatch_count": 0,
+    "mismatches": [],
+    "passed": true
+  },
+  "item_count": 1,
+  "new_sprite_count": 1,
+  "sprite_id_range": [
+    357968,
+    357968
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "client_id": 27156,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\item-28109-32x32.png",
+      "file_sha256": "5DA7114169EBDE509AAAEF55747A81317FE1A4F185DB48C97EFA2FF29476F20D",
+      "pixels_sha256": "859CA9E859CD72063BA13B5FA50CB6F3ECF6E602E57C1D945CC1765F78FD20EE",
+      "image_width": 32,
+      "image_height": 32,
+      "width_tiles": 1,
+      "height_tiles": 1,
+      "frames": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_ids": [
+        357968
+      ],
+      "sprite_hash": "83989803AEE6A8B168EC2397E5F24C7B",
+      "layout_preserved": true,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_sequence": [],
+      "frame_durations_ms": []
+    }
+  ],
+  "otb_nodes_updated": {
+    "27156": 1
+  },
+  "transaction_committed": true,
+  "output_hashes": {
+    "dat": "24B8A16A59AECE1A75716BB08719C5FC90074C1D6862485B1CC5B856389CBEE6",
+    "spr": "BCAB4884FAFE9D6D77EB30890972E2C632CBC5219008747053D4AC64A836A0F5",
+    "otb": "D21D69E20C64775EC196FBEA2CEED5A0F8CB2BF4D34B963B8D179EA65505C8B2"
+  },
+  "dat_non_targets_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "layout_preserved_client_ids": [
+    27156
+  ],
+  "untouched_files_preserved": true,
+  "map_byte_equal": true,
+  "final_validation_passed": true,
+  "warnings": [
+    "OTB possui 50 lacunas entre Server IDs"
+  ],
+  "errors": [],
+  "passed": true
+}

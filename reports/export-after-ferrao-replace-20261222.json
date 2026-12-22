@@ -1,0 +1,54 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "profile": {
+    "key": "tibia-860-v2-custom-extended",
+    "client_version": 860,
+    "label": "Tibia 8.60 v2 customizado com features OTFI",
+    "dat_signature": "0x4C2C7993",
+    "spr_signature": "0x4C220594",
+    "metadata_reader": 5,
+    "otb_version_hint": "8.60"
+  },
+  "category": "items",
+  "id_kind": "server",
+  "requested_ids": [
+    28109
+  ],
+  "output_dir": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\ferrao-replace-20261222\\depois",
+  "exported_count": 1,
+  "exported": [
+    {
+      "requested_id": 28109,
+      "client_id": 27156,
+      "server_ids": [
+        28109
+      ],
+      "name": "Ferrão da Rainha",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        357968
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\ferrao-replace-20261222\\depois\\server-28109_client-27156_ferrao-da-rainha.png",
+      "size": 216,
+      "sha256": "5DA7114169EBDE509AAAEF55747A81317FE1A4F185DB48C97EFA2FF29476F20D"
+    }
+  ],
+  "sources": {
+    "dat": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat",
+      "sha256": "24B8A16A59AECE1A75716BB08719C5FC90074C1D6862485B1CC5B856389CBEE6"
+    },
+    "spr": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr",
+      "sha256": "BCAB4884FAFE9D6D77EB30890972E2C632CBC5219008747053D4AC64A836A0F5"
+    }
+  },
+  "passed": true
+}

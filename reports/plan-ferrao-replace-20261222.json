@@ -1,0 +1,39 @@
+{
+  "operation": "substituir visual",
+  "name": "Ferrão da Rainha",
+  "server_id": 28109,
+  "client_id": 27156,
+  "usage": "Ingrediente da Lamina da Colmeia",
+  "original": "sprites\\image.png",
+  "raw_hash": "64DB46D082E89DF35DC3402D743B3F82D52FFCC1A9EDE4C27A79E9292D3B46B6",
+  "source_png": "sprites\\item-28109-32x32.png",
+  "layout": "28x19 offset (1,7) -> 32x32, static",
+  "policy": "preserve_layout; manter todas as propriedades DAT e OTB, atualizar SpriteHash",
+  "old_hashes": {
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\effects.otml": "1C80D751E98079E0483177BEC9B3FA815E944EC1B258B513D22A924E72862982",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat": "FE1C07E0B0B41791D4BEFF8857F862D8BC0566FD21C859CDC0049130163AB38A",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.glb": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\items\\items.otb": "8EAD5DA24EB079F5CEF97428DF6BB32D7A0A483ACC6972F564CC80054B5255EE",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\creatures.otml": "85778845CF3AA62AFF53EB2D75EFCAC55128D00DAC5D02FF4CEE207253D03C14",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\missiles.otml": "8166C970DE415DA2B706EB189F869C7E9B333D64F675F55758F5A5BC808DA212",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\world\\mapanovo.otbm": "84CC04D6A6B89AE251CF7878DE0A7217F7EABB84E07313D5D8AB075D0823B5DC",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\things.otml": "E2852DAB5C79DDEE34ADCCFB45E7B51C31EF925AA0DD35012171EFB8672D99F5",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\items\\items.xml": "1EC052667B8DB08F660ECADA79D3B16C661EC2066BCAB30EE2BE4EE549B9CE20",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.otfi": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\items.otml": "92EC5DBED21BC242E30279D3F3B216B175C8B2875C248C200A1312ECB21C0415",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr": "6E7F3A153CF3B08F3DFAE70172C5CF04D44966141288FB5A7A74C2F3DE641572"
+  },
+  "old_dat_record": "0510ff010101010101014f760500",
+  "flags": {
+    "group": 0,
+    "flags": 224,
+    "client_id": 27156
+  },
+  "old_sprite_hash": "52b37e22598e55a242c1c15701c93d15",
+  "catalog_sha": "7769D6342BB6263AD189A9BAD69704D1830CEA2DD4EF3B18EA84514234B1976F",
+  "changes": 44,
+  "original_sprite": 357967,
+  "sheet_sha": "5DA7114169EBDE509AAAEF55747A81317FE1A4F185DB48C97EFA2FF29476F20D",
+  "manifest_sha": "F0A2D49EEA8CD714FC00B6B491577729CC2A22B49B9D20AF8C7BC71E26C7CAC6",
+  "new_sprite_hash": "83989803aee6a8b168ec2397e5f24c7b"
+}

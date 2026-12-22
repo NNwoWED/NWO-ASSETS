@@ -1,5 +1,16 @@
 # Atualizacoes
 
+## 22/12/2026 — Troca visual do Ferrão da Rainha
+
+- Mantidos o SID 28109, o CID 27156 e todas as propriedades do item. A aparência estática passou da sprite 357967 para a 357968. O PNG recebido de 28×19 foi colocado em 32×32 sem deslocar a silhueta. A reexportação confirmou a alteração de cor em 44 pixels e preservou os 165 pixels visíveis nas mesmas posições.
+- Versão de recuperação `20261222-120933-497483`. Originais e manifesto em `importados/ferrao-replace-20261222/`. Relatórios em `reports/*-ferrao-replace-20261222.json`. Validação profunda sem erros, mantido o aviso anterior de 50 lacunas no OTB. Conferidos os 37 destinos, os arquivos compactados e a referência SPR do RME após o envio.
+
+## 22/12/2026 — Ferrão da Rainha
+
+- Novo ingrediente empilhável `Ferrão da Rainha` (SID 28109, CID 27156, sprite 357967) para a Lâmina da Colmeia. Clonado do Earth core (14487/13610), com as mesmas flags DAT e OTB do Sting (11582/10705). Market e saque rápido habilitados. Catálogo Lua atualizado por nome, SID e CID. Receitas e drops permanecem inalterados.
+- O desenho estático recebido em `image.png` (25×21) foi centralizado em 32×32 com margem transparente. Os 165 pixels visíveis foram conferidos na reexportação. Fontes e manifesto em `importados/ferrao-da-rainha-20261222/`.
+- Versão de recuperação `20261222-115851-616700`. Validação profunda sem erros, com o aviso anterior de 50 lacunas no OTB. Conferidos os 37 destinos, os arquivos compactados e a referência SPR do RME após o envio. Relatórios em `reports/*-item-image-20261222.json`.
+
 ## 22/12/2026 — Colmeia dos Kamizuru no andar 10
 
 - O mapa oficial do servidor mudou em 12 posições entre x 559 e 563, y 250 e 254, z 10. As zonas de proteção e as 231 casas foram preservadas. Os tamanhos das casas conferem com os pisos sem bloqueio no RME. Todos os 10.634 IDs de itens encontrados no mapa existem no OTB.

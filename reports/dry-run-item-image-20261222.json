@@ -1,0 +1,66 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\item-image-20261222.csv",
+  "reference": null,
+  "item_count": 1,
+  "detached_existing_server_ids": [],
+  "target_server_id_range": [
+    28109,
+    28109
+  ],
+  "target_client_id_range": [
+    27156,
+    27156
+  ],
+  "new_sprite_count": 1,
+  "sprite_id_range": [
+    357967,
+    357967
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 14487,
+      "source_client_id": 13610,
+      "target_server_id": 28109,
+      "target_client_id": 27156,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\item-28109-32x32.png",
+      "source_sha256": "32D540D07B3C362E113E3127A37C895AFB35E1F878EF73E4DA55B81C88CC7E1C",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        357967,
+        357967
+      ],
+      "sprite_hash": "52B37E22598E55A242C1C15701C93D15"
+    }
+  ],
+  "xml": {
+    "source_definitions": 1,
+    "target_definitions_written": 1,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      28109
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 9043414,
+    "item_nodes_scanned": 2515086
+  },
+  "dry_run": true,
+  "passed": true
+}
