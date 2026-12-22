@@ -4696,3 +4696,68 @@ effects:
   3506: // Escudo de pedras caindo
     opacity: 1.0
     center-sqm
+  3507: // Rock Lee Natalino M2
+    opacity: 1.0
+    effect-displacement: 32 32
+  3508: // Rock Lee Natalino M3
+    opacity: 1.0
+    effect-displacement: 32 32
+  3509: // Rock Lee Natalino M4
+    opacity: 1.0
+    effect-displacement: 32 32
+  3510: // Rock Lee Natalino E2-M5
+    opacity: 1.0
+    effect-displacement: 32 32
+  3511: // Rock Lee Natalino E3
+    opacity: 0.9
+  3512: // Rock Lee Natalino E4
+    opacity: 1.0
+    effect-displacement: 96 96
+  3513: // Natal 437 - base 14
+    opacity: 0.9
+  3514: // Natal 437 - base 848
+    opacity: 1.0
+    effect-displacement: 48 56
+  3515: // Natal 437 - base 4
+    opacity: 0.8
+  3516: // Natal 438 - base 1144
+    opacity: 0.7
+  3517: // Natal 438 - base 2009
+    opacity: 1.0
+    effect-displacement: 84 83
+  3518: // Natal 438 - base 2010
+    opacity: 1.0
+    isLoop
+    effect-displacement: 84 83
+  3519: // Natal 438 - base 2013
+    opacity: 1.0
+    effect-displacement: 84 83
+  3520: // Natal 438 - base 1005
+    opacity: 0.9
+    effect-displacement: 32 224
+  3521: // Natal 438 - base 1006
+    opacity: 0.9
+    effect-displacement: 224 32
+  3522: // Natal 438 - base 1007
+    opacity: 0.9
+    effect-displacement: 32 32
+  3523: // Natal 438 - base 1008
+    opacity: 0.9
+    effect-displacement: 32 32
+  3524: // Natal 438 - base 772
+    opacity: 0.9
+    draweffectorder: 2
+    effect-displacement: 64 64
+    isLoop
+  3525: // Natal 439 - base 3044
+    opacity: 0.8
+    draweffectorder: 2
+  3526: // Natal 439 - base 3509
+    opacity: 1.0
+    effect-displacement: 32 32
+  3527: // Natal 439 - base 3510
+    opacity: 1.0
+    effect-displacement: 32 32
+  3528: // Natal 439 - base 3512
+    opacity: 1.0
+    effect-displacement: 96 96

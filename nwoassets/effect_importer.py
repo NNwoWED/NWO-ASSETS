@@ -19,6 +19,7 @@ from .otfi import parse_otfi
 from .pipeline import inspect_client
 from .png import normalize_rgba, read_png_rgba, split_vertical_animation_sheet
 from .roundtrip import (
+    DatRecordSpan,
     append_spr_blocks,
     encode_item_appearance,
     scan_dat_record_spans,
@@ -42,6 +43,8 @@ class EffectManifestEntry:
     preserve_as: int | None
     displacement: tuple[int, int] | None = None
     animation_loop_count: int = 0
+    reference_effect_id: int | None = None
+    reference_tile_atlas: bool = False
 
 
 @dataclass(frozen=True)
@@ -62,6 +65,8 @@ class PreparedEffect:
     sprite_ids: tuple[int, ...]
     displacement: tuple[int, int] | None = None
     animation_loop_count: int = 0
+    reference_effect_id: int | None = None
+    reference_tile_atlas: bool = False
 
 
 def read_effect_manifest(path: Path) -> list[EffectManifestEntry]:
@@ -91,6 +96,8 @@ def read_effect_manifest(path: Path) -> list[EffectManifestEntry]:
         try:
             sequence = int(row["sequence"])
             effect_id = int(row["effect_id"])
+            reference = (row.get("reference_effect_id") or "").strip()
+            reference_id = int(reference) if reference else None
             frames = int(row["frames"])
             frame_duration_ms = int(row["frame_duration_ms"])
         except (TypeError, ValueError) as exc:
@@ -99,6 +106,9 @@ def read_effect_manifest(path: Path) -> list[EffectManifestEntry]:
             raise FormatError(f"{path}:{row_number}: frames deve estar entre 1 e 255")
         if not 1 <= frame_duration_ms <= 0xFFFFFFFF:
             raise FormatError(f"{path}:{row_number}: frame_duration_ms invalido")
+        atlas = (row.get("reference_tile_atlas") or "0").strip()
+        if atlas not in {"0", "1"} or (atlas == "1" and reference_id is None):
+            raise FormatError(f"{path}:{row_number}: atlas exige 0/1 e referencia para o valor 1")
         raw_async = (row.get("animation_async") or "0").strip()
         if raw_async not in {"0", "1"}:
             raise FormatError(f"{path}:{row_number}: animation_async deve ser 0 ou 1")
@@ -143,6 +153,8 @@ def read_effect_manifest(path: Path) -> list[EffectManifestEntry]:
                 preserve_as,
                 displacement,
                 loop_count,
+                reference_id,
+                atlas == "1",
             )
         )
 
@@ -158,6 +170,37 @@ def read_effect_manifest(path: Path) -> list[EffectManifestEntry]:
     if set(effect_ids) & set(preserves):
         raise FormatError(f"{path}: Effect ID alvo tambem usado em preserve_as")
     return entries
+
+
+def _atlas_layout(reference: DatRecordSpan, width: int, height: int, sprite_size: int) -> tuple[int, int]:
+    """An atlas packs each frame in DAT tile order. Only the reference sets its in-game shape."""
+    if len(reference.appearances) != 1 or max(width, height) * sprite_size > 224:
+        raise FormatError("atlas deve ter um grupo e no maximo 224x224 por frame")
+    group = reference.appearances[0]
+    if width * height != group.width * group.height:
+        raise FormatError("quantidade de blocos do atlas difere da referencia")
+    return group.width, group.height
+
+
+def _clone_effect_record(
+    data: bytes, reference: DatRecordSpan, width: int, height: int,
+    frames: int, sprite_ids: tuple[int, ...], *, extended: bool,
+) -> bytes:
+    """Preserve DAT flags, exact size and per-frame timing for a reskinned effect."""
+    if reference.category != "effects" or len(reference.appearances) != 1:
+        raise FormatError("referencia deve ser um efeito de grupo unico")
+    appearance = reference.appearances[0]
+    if (appearance.width, appearance.height, appearance.frames) != (width, height, frames) or (
+        appearance.layers, appearance.pattern_x, appearance.pattern_y, appearance.pattern_z
+    ) != (1, 1, 1, 1) or len(sprite_ids) != len(appearance.sprite_ids):
+        raise FormatError(f"layout incompativel com Effect ID {reference.thing_id}")
+    fmt = f"<{len(sprite_ids)}{'I' if extended else 'H'}"
+    offset = reference.end - struct.calcsize(fmt)
+    if offset < reference.properties_end or not any(appearance.sprite_ids) or (
+        struct.unpack_from(fmt, data, offset) != appearance.sprite_ids
+    ):
+        raise FormatError(f"referencia de efeito invalida: {reference.thing_id}")
+    return data[reference.start:offset] + struct.pack(fmt, *sprite_ids)
 
 
 def _import_effects_impl(
@@ -225,6 +268,11 @@ def _import_effects_impl(
                 f"Effect ID reservado {preserve_id} nao esta vazio na baseline"
             )
     for entry in entries:
+        if entry.reference_effect_id is not None:
+            if entry.effect_id not in appended_ids or entry.reference_effect_id not in source_effects:
+                raise FormatError("reference_effect_id exige efeito novo e referencia existente")
+            if entry.displacement is not None or entry.animation_loop_count or entry.animation_async:
+                raise FormatError("efeito por referencia herda deslocamento, loop e sincronismo")
         if entry.effect_id in appended_ids and entry.preserve_as is not None:
             raise FormatError("um efeito novo nao possui versao anterior para preserve_as")
         if entry.displacement is not None and entry.effect_id not in appended_ids:
@@ -252,6 +300,10 @@ def _import_effects_impl(
             otfi.sprite_size,
             max_dimension=MAX_EFFECT_DIMENSION,
         )
+        if entry.reference_tile_atlas:
+            width_tiles, height_tiles = _atlas_layout(
+                source_effects[entry.reference_effect_id], width_tiles, height_tiles, otfi.sprite_size
+            )
         if len(tiles) > otfi.sprite_data_size:
             raise FormatError(
                 f"Effect ID {entry.effect_id}: aparencia usa {len(tiles)} sprites; "
@@ -275,7 +327,7 @@ def _import_effects_impl(
             otfi,
             frame_duration_ms=entry.frame_duration_ms,
             animation_async=entry.animation_async,
-            exact_size=otfi.sprite_size,
+            exact_size=otfi.sprite_size if width_tiles > 1 or height_tiles > 1 else None,
             allow_zero_sprite_ids=True,
             animation_loop_count=entry.animation_loop_count,
         )
@@ -302,12 +354,22 @@ def _import_effects_impl(
                 sprite_ids=tuple(sprite_ids),
                 displacement=entry.displacement,
                 animation_loop_count=entry.animation_loop_count,
+                reference_effect_id=entry.reference_effect_id,
+                reference_tile_atlas=entry.reference_tile_atlas,
             )
         )
 
     new_records = {}
-    for entry in entries:
+    for entry, effect in zip(entries, prepared):
         if entry.effect_id in appended_ids:
+            if entry.reference_effect_id is not None:
+                new_records[entry.effect_id] = _clone_effect_record(
+                    source_data, source_effects[entry.reference_effect_id],
+                    effect.width_tiles, effect.height_tiles, entry.frames,
+                    effect.sprite_ids, extended=otfi.extended,
+                )
+                replacements.pop(entry.effect_id)
+                continue
             properties = b"\xFF"
             if entry.displacement is not None:
                 properties = b"\x18" + struct.pack("<HH", *entry.displacement) + properties
@@ -389,6 +451,10 @@ def _import_effects_impl(
         span.thing_id: span for span in staged_spans if span.category == "effects"
     }
     for effect in prepared:
+        if effect.effect_id in new_records:
+            record = staged_effects[effect.effect_id]
+            if staged_data[record.start:record.end] != new_records[effect.effect_id]:
+                abort_pending(f"registro DAT divergente no Effect ID {effect.effect_id}")
         if staged_effects[effect.effect_id].appearances[0].sprite_ids != effect.sprite_ids:
             abort_pending(f"Sprite IDs DAT divergentes no Effect ID {effect.effect_id}")
         if effect.preserve_as is not None:

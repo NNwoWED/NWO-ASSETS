@@ -1,0 +1,60 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "profile": {
+    "key": "tibia-860-v2-custom-extended",
+    "client_version": 860,
+    "label": "Tibia 8.60 v2 customizado com features OTFI",
+    "dat_signature": "0x4C2C7993",
+    "spr_signature": "0x4C220594",
+    "metadata_reader": 5,
+    "otb_version_hint": "8.60"
+  },
+  "category": "missiles",
+  "id_kind": "client",
+  "requested_ids": [
+    108
+  ],
+  "output_dir": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\lee-jutsus-dat-20261222\\missiles",
+  "exported_count": 1,
+  "exported": [
+    {
+      "requested_id": 108,
+      "client_id": 108,
+      "server_ids": [],
+      "name": null,
+      "group_index": 0,
+      "width": 96,
+      "height": 96,
+      "layers": 1,
+      "pattern_x": 3,
+      "pattern_y": 3,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        348626,
+        348627,
+        348628,
+        348629,
+        0,
+        348630,
+        348631,
+        348632,
+        348633
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\lee-jutsus-dat-20261222\\missiles\\missile-108.png",
+      "size": 1746,
+      "sha256": "2856A32CB5219E66A2203A1F970D48548E715DD106B93469EBDFC81903559C42"
+    }
+  ],
+  "sources": {
+    "dat": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat",
+      "sha256": "DAE66051A52DE8D123B65362562E941BE3333D5C2CA37FF167A1142D2CE74F90"
+    },
+    "spr": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr",
+      "sha256": "730C1A0F8BA7160C6405FBE978D84769B6A0144007B4632A3AD1F58CCD61BBA8"
+    }
+  },
+  "passed": true
+}

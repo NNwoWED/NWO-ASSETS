@@ -1,0 +1,256 @@
+{
+  "outfit": 439,
+  "name": "Rock Lee Natalino",
+  "effect_mapping": {
+    "2330": 3507,
+    "2356": 3508,
+    "2576": 3509,
+    "2578": 3510,
+    "1063": 3511,
+    "1453": 3512
+  },
+  "missile_mapping": {
+    "147": 108
+  },
+  "inputs": [
+    {
+      "id": 1453,
+      "source": "E4_effect-1453-Sheet.png",
+      "resolution": [
+        224,
+        3360
+      ],
+      "original": "9a732967fb7e1bf13d2838508722e435c0a602bf4a7d3e370e3d8a96d3246e8b",
+      "adapted": "7d6d07aa1251cf2c3baef71d23ca17ab0f5b808c7ee06244b68d85b62d36fc49",
+      "alpha_preserved": true,
+      "changed_pixels": [
+        63,
+        43,
+        44,
+        35,
+        0,
+        17,
+        0,
+        0,
+        0,
+        32,
+        0,
+        0,
+        44,
+        66,
+        63
+      ],
+      "reference_durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    {
+      "id": 2330,
+      "source": "M2_effect-2330-Sheet.png",
+      "resolution": [
+        96,
+        672
+      ],
+      "original": "ab7b1310341c2ed77260123066c456d3b31a706278875c31fea31469a5087010",
+      "adapted": "d6f659659218d352b4e82010ba4e53a44dc46546b0a0f0bd8de8c3ee641d7b44",
+      "alpha_preserved": true,
+      "changed_pixels": [
+        107,
+        112,
+        98,
+        89,
+        0,
+        68,
+        68
+      ],
+      "reference_durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    {
+      "id": 2356,
+      "source": "M3_effect-2356-Sheet.png",
+      "resolution": [
+        96,
+        768
+      ],
+      "original": "a77bd845347bc2df16a1c432d659b67c664882b04ff62aed83a1509333ba961e",
+      "adapted": "bbec45737ab1a47c11666c76fc3d805bdf78f807051a10c78915fbe8046c095e",
+      "alpha_preserved": true,
+      "changed_pixels": [
+        152,
+        152,
+        152,
+        152,
+        152,
+        152,
+        152,
+        152
+      ],
+      "reference_durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    {
+      "id": 2576,
+      "source": "M4_effect-2576-Sheet.png",
+      "resolution": [
+        96,
+        480
+      ],
+      "original": "0fb018ab54af1d9a76999779d8e13343f16f7bbea526e056e6e5de2dd36fd038",
+      "adapted": "8ccf437c5f09b341d5e0f9412c2de418eb146e82848e58d6ee6e5d9379829a4f",
+      "alpha_preserved": true,
+      "changed_pixels": [
+        104,
+        31,
+        9,
+        16,
+        55
+      ],
+      "reference_durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    {
+      "id": 2578,
+      "source": "E2-M5_effect-2578-Sheet.png",
+      "resolution": [
+        96,
+        480
+      ],
+      "original": "1af2cff92e3516aee6c40c9288a4367dbb4e5407dcd638c32a9f46fa0c136adf",
+      "adapted": "4f25d0850ca0081f1ac03d05e0bf17db0ce9ecf5f79f210cde73dacc230ec8a9",
+      "alpha_preserved": true,
+      "changed_pixels": [
+        98,
+        28,
+        39,
+        13,
+        42
+      ],
+      "reference_durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    {
+      "id": 1063,
+      "source": "E3_effect-1063-Sheet.png",
+      "resolution": [
+        160,
+        2400
+      ],
+      "original": "4d60aa7142191b2f92cdcbc3e47e9eb3bc7dc57b57036a0f7f69e522add43c08",
+      "adapted": "69dcb200c55feb1fcd5f910a24ecb364ee1d2312cf4431e0d45e3dda9abbaab4",
+      "alpha_preserved": true,
+      "changed_pixels": [
+        112,
+        116,
+        96,
+        119,
+        98,
+        105,
+        113,
+        45,
+        122,
+        177,
+        210,
+        136,
+        0,
+        110,
+        211
+      ],
+      "reference_durations_ms": [
+        100,
+        75,
+        50,
+        75,
+        50,
+        50,
+        75,
+        100,
+        75,
+        50,
+        50,
+        75,
+        65,
+        65,
+        50
+      ]
+    },
+    {
+      "id": 147,
+      "source": "E2_missile-147-Sheet.png",
+      "resolution": [
+        96,
+        96
+      ],
+      "original": "03e2353a64812b74604bec40dbc8d911bdbeed311dc7e113cdedc09aa837456f",
+      "adapted": "8135e6a0690e769e5716c1e800785687bc5437d259f726d999ac912ea14edbbf",
+      "alpha_preserved": true,
+      "changed_pixels": [
+        43,
+        57,
+        43,
+        57,
+        0,
+        57,
+        43,
+        57,
+        43
+      ],
+      "reference_durations_ms": []
+    }
+  ],
+  "original_hashes": {
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.glb": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr": "38ACCD71138A5269AB9771023ED65CD937A3E5D67444729D9904F1AF127B249C",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\world\\mapanovo.otbm": "B85C245ADA128868CBD15B5C1994200EA3AFD8BB5CCD787E7AF8EC96038E700B",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\creatures.otml": "E99D0DEE81438A7815296C3715D99FA641226B078A3660512B232428D84C7C7D",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\effects.otml": "D41479EDE9D50E0AFCABDB14EE9E6578A25AE3312D51A6D36054A10032DD5DAB",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.otfi": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\things.otml": "E2852DAB5C79DDEE34ADCCFB45E7B51C31EF925AA0DD35012171EFB8672D99F5",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\missiles.otml": "8166C970DE415DA2B706EB189F869C7E9B333D64F675F55758F5A5BC808DA212",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\items\\items.xml": "37D88FFE98828D6719CFDAFF97E23217CC158B5AAD3331FEC59C3D41360475F1",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat": "85A7049DC55A78A5420F51D77E6F46E129D21D3C352BC133F9F2219CDFDD449C",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\items.otml": "92EC5DBED21BC242E30279D3F3B216B175C8B2875C248C200A1312ECB21C0415",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\items\\items.otb": "362438BD86F622C9032E82E5FFA1193FD16A43C7B9EA9D47D4366CE63694B23D"
+  },
+  "otb": "unchanged",
+  "operation": "append six effects and fill an empty missile slot with DAT reference metadata"
+}

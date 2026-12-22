@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "outfit": 437,
+      "groups": [
+        "stand",
+        "walk"
+      ],
+      "frames_per_group": 8,
+      "directions": 4,
+      "duration_ms": 100,
+      "normalized_rgba_sha256": "1fcacac886ed29beee4664bf6c2fdb7eb35bf0ee389981469de143d559708a57",
+      "pixels_exact": true
+    },
+    {
+      "outfit": 438,
+      "groups": [
+        "stand",
+        "walk"
+      ],
+      "frames_per_group": 8,
+      "directions": 4,
+      "duration_ms": 100,
+      "normalized_rgba_sha256": "0bac9f8bc702892b462b48a1975290e684c3e8e0688abd4618c95b6ef15cd868",
+      "pixels_exact": true
+    },
+    {
+      "outfit": 439,
+      "groups": [
+        "stand",
+        "walk"
+      ],
+      "frames_per_group": 8,
+      "directions": 4,
+      "duration_ms": 100,
+      "normalized_rgba_sha256": "384429b6114e3b4013786ac1d4c07c67bb4b49ca8a3a936651240f218d30210b",
+      "pixels_exact": true
+    }
+  ]
+}

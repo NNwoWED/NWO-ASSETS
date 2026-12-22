@@ -1,0 +1,129 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lee-jutsus-20261222\\missile.csv",
+  "profile": "tibia-860-v2-custom-extended",
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261222-062648-229918",
+    "created_at": "2026-12-22T06:27:13.850712-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-062648-229918",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 5016154,
+        "sha256": "416C18EF5082D95981C7791B073C03FFB728381E148DB2F2769AD9DAD2BC01BA"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 579208009,
+        "sha256": "F2FF526021F759ED89D114DFEC2C066CBB524A1A7AF5A250146B960D2D32BCA2"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1116938,
+        "sha256": "362438BD86F622C9032E82E5FFA1193FD16A43C7B9EA9D47D4366CE63694B23D"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 94353481,
+        "sha256": "B85C245ADA128868CBD15B5C1994200EA3AFD8BB5CCD787E7AF8EC96038E700B"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-062648-229918\\860.rar",
+        "size": 97945757,
+        "sha256": "C6C2A184854153F1B0A7F51A0379A5D5461D0F99F83C00603FC04018BE936FC0"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-062648-229918\\items.rar",
+        "size": 536686,
+        "sha256": "8D2DA5BCEBEA35166F93BFBAEDE0984BA4B1A198A47B8F08E7AD0297922F0651"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-062648-229918\\world.zip",
+        "size": 22497344,
+        "sha256": "6E9115B17FCA25C6DB35502A3D6679968D0EF391D2CDBFE78CAC54C62B1CE892"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "missile_count": 1,
+  "new_sprite_count": 8,
+  "sprite_id_range": [
+    348626,
+    348633
+  ],
+  "missiles": [
+    {
+      "sequence": 1,
+      "operation": "reserved",
+      "missile_id": 108,
+      "reference_missile_id": 147,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\lee-jutsus-20261222\\E2_missile-147-Sheet.png",
+      "file_sha256": "8135E6A0690E769E5716C1E800785687BC5437D259F726D999AC912EA14EDBBF",
+      "pixels_sha256": "4E958A5A7D4F9A2ADB5E95448BE98CFF9F2A575F2B70511997A8918A8BE76B5D",
+      "image_width": 96,
+      "image_height": 96,
+      "width_tiles": 1,
+      "height_tiles": 1,
+      "pattern_x": 3,
+      "pattern_y": 3,
+      "pattern_z": 1,
+      "frames": 1,
+      "frame_duration_ms": 100,
+      "animation_async": false,
+      "sprite_ids": [
+        348626,
+        348627,
+        348628,
+        348629,
+        0,
+        348630,
+        348631,
+        348632,
+        348633
+      ]
+    }
+  ],
+  "transaction_committed": true,
+  "output_hashes": {
+    "dat": "DAE66051A52DE8D123B65362562E941BE3333D5C2CA37FF167A1142D2CE74F90",
+    "spr": "730C1A0F8BA7160C6405FBE978D84769B6A0144007B4632A3AD1F58CCD61BBA8"
+  },
+  "dat_non_targets_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "untouched_files_preserved": true,
+  "final_validation_passed": true,
+  "warnings": [
+    "OTB possui 50 lacunas entre Server IDs"
+  ],
+  "errors": [],
+  "passed": true
+}

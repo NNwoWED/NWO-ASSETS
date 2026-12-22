@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "verified": [
+    {
+      "kind": "effects",
+      "reference": 2330,
+      "id": 3507,
+      "metadata_identical": true,
+      "pixel_match": true,
+      "source": "M2_effect-2330-Sheet.png",
+      "pixels_sha256": "932ca309c11755503a40b2fc13577a28fdef7c867189becbc12e3a5a464bdbfd"
+    },
+    {
+      "kind": "effects",
+      "reference": 2356,
+      "id": 3508,
+      "metadata_identical": true,
+      "pixel_match": true,
+      "source": "M3_effect-2356-Sheet.png",
+      "pixels_sha256": "6057f21aba07dc9e8855863afb08d04c466069c4a0d49ab874cc0bb64e35e23c"
+    },
+    {
+      "kind": "effects",
+      "reference": 2576,
+      "id": 3509,
+      "metadata_identical": true,
+      "pixel_match": true,
+      "source": "M4_effect-2576-Sheet.png",
+      "pixels_sha256": "9e7ef3501ea7f59ce4e50c761afa09dad5a561ec1e9b70917110585f3d7928a0"
+    },
+    {
+      "kind": "effects",
+      "reference": 2578,
+      "id": 3510,
+      "metadata_identical": true,
+      "pixel_match": true,
+      "source": "E2-M5_effect-2578-Sheet.png",
+      "pixels_sha256": "5f161380edaef3961b6f3fd0e64ca6ba8f6fbc1255d67df32c3eaa17c4c95eb6"
+    },
+    {
+      "kind": "effects",
+      "reference": 1063,
+      "id": 3511,
+      "metadata_identical": true,
+      "pixel_match": true,
+      "source": "E3_effect-1063-Sheet.png",
+      "pixels_sha256": "a5e71d89de0c11b5f3ffa6b95b34f0b5903ff733dbfeba8601f213f486e967c7"
+    },
+    {
+      "kind": "effects",
+      "reference": 1453,
+      "id": 3512,
+      "metadata_identical": true,
+      "pixel_match": true,
+      "source": "E4_effect-1453-Sheet.png",
+      "pixels_sha256": "f38dc5b92e068235409fcbef78987ccb4e7407490f17dec5b86cd4967f395612"
+    },
+    {
+      "kind": "missile",
+      "reference": 147,
+      "id": 108,
+      "metadata_identical": true,
+      "pixel_match": true,
+      "source": "E2_missile-147-Sheet.png",
+      "pixels_sha256": "4e958a5a7d4f9a2adb5e95448be98cff9f2a575f2b70511997a8918a8be76b5d"
+    }
+  ],
+  "otml": "37539D7B2C65EC43BE8513DF5C546CE26B894891AED838033D31B24576B5CE20"
+}

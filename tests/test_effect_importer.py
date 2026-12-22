@@ -6,7 +6,7 @@ import struct
 import tempfile
 import unittest
 
-from nwoassets.effect_importer import read_effect_manifest
+from nwoassets.effect_importer import _atlas_layout, _clone_effect_record, read_effect_manifest
 from nwoassets.errors import FormatError
 from nwoassets.otfi import OtfiConfig
 from nwoassets.png import PngImage, write_png_rgba
@@ -63,6 +63,32 @@ class EffectManifestTests(unittest.TestCase):
 
 
 class EffectDatTests(unittest.TestCase):
+    def test_directional_atlas_keeps_dat_shape_and_tile_count(self) -> None:
+        item = b"\xff" + empty_appearance()
+        outfit = b"\xff\x01\x00" + empty_appearance()
+        for width, height in [(9, 4), (4, 9)]:
+            appearance = encode_item_appearance(width, height, 1, tuple(range(1, 37)), OTFI, exact_size=32)
+            data = struct.pack("<IHHHH", 1, 100, 1, 1, 1) + item + outfit + b"\xff" + appearance + item
+            ref = next(s for s in scan_dat_record_spans(data, OTFI, "test") if s.category == "effects")
+            self.assertEqual(_atlas_layout(ref, 6, 6, 32), (width, height))
+            for shape in [(6, 5), (9, 4)]:
+                with self.assertRaises(FormatError):
+                    _atlas_layout(ref, *shape, 32)
+
+    def test_clone_preserves_light_and_variable_timing(self) -> None:
+        item = b"\xff" + empty_appearance()
+        outfit = b"\xff\x01\x00" + empty_appearance()
+        light = b"\x15\x0a\x00\x8f\x00\xff"
+        appearance = encode_item_appearance(1, 1, 2, (7, 8), OTFI, frame_duration_ms=100)
+        data = struct.pack("<IHHHH", 1, 100, 1, 1, 1) + item + outfit + light + appearance + item
+        data = data.replace(struct.pack("<IIII", 100, 100, 100, 100), struct.pack("<IIII", 100, 100, 75, 75))
+        ref = next(s for s in scan_dat_record_spans(data, OTFI, "test") if s.category == "effects")
+        clone = _clone_effect_record(data, ref, 1, 1, 2, (9, 10), extended=True)
+        self.assertEqual(clone, data[ref.start:ref.end - 8] + struct.pack("<II", 9, 10))
+        self.assertIn(struct.pack("<IIII", 100, 100, 75, 75), clone)
+        with self.assertRaises(FormatError):
+            _clone_effect_record(data, ref, 2, 1, 1, (9, 10), extended=True)
+
     def test_edits_loop_count_without_changing_pixels_or_other_records(self) -> None:
         item = b"\xFF" + empty_appearance()
         outfit = b"\xFF\x01\x00" + empty_appearance()

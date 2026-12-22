@@ -1,0 +1,362 @@
+{
+  "original_hashes": {
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\world\\mapanovo.otbm": "B85C245ADA128868CBD15B5C1994200EA3AFD8BB5CCD787E7AF8EC96038E700B",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\items.otml": "92EC5DBED21BC242E30279D3F3B216B175C8B2875C248C200A1312ECB21C0415",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr": "730C1A0F8BA7160C6405FBE978D84769B6A0144007B4632A3AD1F58CCD61BBA8",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\items\\items.otb": "CAB665E8E0F6F54EAB4C0C3404BE91AED643093A7140E6DF86ECCF0BCB48D4C7",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.otfi": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\effects.otml": "37539D7B2C65EC43BE8513DF5C546CE26B894891AED838033D31B24576B5CE20",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\things.otml": "E2852DAB5C79DDEE34ADCCFB45E7B51C31EF925AA0DD35012171EFB8672D99F5",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.glb": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\items\\items.xml": "73CD5FD5DC2CA1E375DFB373EC0A3B5ED00BD8EBDBD48BB812610CC52F327A82",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\missiles.otml": "8166C970DE415DA2B706EB189F869C7E9B333D64F675F55758F5A5BC808DA212",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat": "2CBB35A5C79EB752F1DCA8E9104991CE44D8F8A0EDA7FB66B262162E335A234C",
+    "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\creatures.otml": "E99D0DEE81438A7815296C3715D99FA641226B078A3660512B232428D84C7C7D"
+  },
+  "inputs": [
+    {
+      "sequence": 1,
+      "effect_id": 3513,
+      "reference_effect_id": 14,
+      "source_path": "fx-3513.png",
+      "frames": 11,
+      "frame_duration_ms": 100,
+      "reference_tile_atlas": 0,
+      "lookType": 437,
+      "width": 64,
+      "height": 64,
+      "durations": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "original_sha": "1F0E47F4C1BBF50BA7F02B38AFECF417DE03517B14B1ED10738CCACD158CE887"
+    },
+    {
+      "sequence": 2,
+      "effect_id": 3514,
+      "reference_effect_id": 848,
+      "source_path": "fx-3514.png",
+      "frames": 10,
+      "frame_duration_ms": 100,
+      "reference_tile_atlas": 0,
+      "lookType": 437,
+      "width": 160,
+      "height": 160,
+      "durations": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "original_sha": "11F0970E5A1CD5E3712217B64BEBC28866B0FFFAC9EE86F4B2911612CB258248"
+    },
+    {
+      "sequence": 3,
+      "effect_id": 3515,
+      "reference_effect_id": 4,
+      "source_path": "fx-3515.png",
+      "frames": 9,
+      "frame_duration_ms": 100,
+      "reference_tile_atlas": 0,
+      "lookType": 437,
+      "width": 32,
+      "height": 32,
+      "durations": [
+        70,
+        70,
+        80,
+        80,
+        70,
+        60,
+        60,
+        60,
+        60
+      ],
+      "original_sha": "3D6BEFC34DC09DA8FBA26C6176FD83125CD139280CDCCD0C451484B502DED6C4"
+    },
+    {
+      "sequence": 4,
+      "effect_id": 3516,
+      "reference_effect_id": 1144,
+      "source_path": "fx-3516.png",
+      "frames": 5,
+      "frame_duration_ms": 100,
+      "reference_tile_atlas": 0,
+      "lookType": 438,
+      "width": 160,
+      "height": 160,
+      "durations": [
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "original_sha": "41EC094A723EA768456A4A5FF55F745449ACADCEFBA0BB839984555CA3E10377"
+    },
+    {
+      "sequence": 5,
+      "effect_id": 3517,
+      "reference_effect_id": 2009,
+      "source_path": "fx-3517.png",
+      "frames": 4,
+      "frame_duration_ms": 100,
+      "reference_tile_atlas": 0,
+      "lookType": 438,
+      "width": 224,
+      "height": 224,
+      "durations": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "original_sha": "30A7BDD90630383E6C96EABB0B9290526709490BB94FAD123FD8FFB3B1C54E4B"
+    },
+    {
+      "sequence": 6,
+      "effect_id": 3518,
+      "reference_effect_id": 2010,
+      "source_path": "fx-3518.png",
+      "frames": 3,
+      "frame_duration_ms": 100,
+      "reference_tile_atlas": 0,
+      "lookType": 438,
+      "width": 224,
+      "height": 224,
+      "durations": [
+        100,
+        100,
+        100
+      ],
+      "original_sha": "7EADDEC05217B293FA9F3D2FF3F7B0E962349DA26AD8EE84BF584DBD281DF5D0"
+    },
+    {
+      "sequence": 7,
+      "effect_id": 3519,
+      "reference_effect_id": 2013,
+      "source_path": "fx-3519.png",
+      "frames": 3,
+      "frame_duration_ms": 100,
+      "reference_tile_atlas": 0,
+      "lookType": 438,
+      "width": 224,
+      "height": 224,
+      "durations": [
+        100,
+        100,
+        100
+      ],
+      "original_sha": "A7E4453E41D0F48C405F38A34D9EB73784C09E2AE7A5DD95DAFF61E26DF68774"
+    },
+    {
+      "sequence": 8,
+      "effect_id": 3520,
+      "reference_effect_id": 1005,
+      "source_path": "fx-3520.png",
+      "frames": 5,
+      "frame_duration_ms": 100,
+      "reference_tile_atlas": 1,
+      "lookType": 438,
+      "width": 128,
+      "height": 288,
+      "durations": [
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "original_sha": "DBAED73F0FA2ADE7BFB817E9EDD415A6BFC20BE75B4939BA60F9CDDC0D2E796A"
+    },
+    {
+      "sequence": 9,
+      "effect_id": 3521,
+      "reference_effect_id": 1006,
+      "source_path": "fx-3521.png",
+      "frames": 5,
+      "frame_duration_ms": 100,
+      "reference_tile_atlas": 1,
+      "lookType": 438,
+      "width": 288,
+      "height": 128,
+      "durations": [
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "original_sha": "22CFC67F681B4705430CC2071A77F2AA70CFA315218DC24C8247C5B7799DA724"
+    },
+    {
+      "sequence": 10,
+      "effect_id": 3522,
+      "reference_effect_id": 1007,
+      "source_path": "fx-3522.png",
+      "frames": 5,
+      "frame_duration_ms": 100,
+      "reference_tile_atlas": 1,
+      "lookType": 438,
+      "width": 128,
+      "height": 288,
+      "durations": [
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "original_sha": "F7BBEF69602AA225C7D1926DDEDE0A6AF755E00F557C7787B21A0015AF51C50C"
+    },
+    {
+      "sequence": 11,
+      "effect_id": 3523,
+      "reference_effect_id": 1008,
+      "source_path": "fx-3523.png",
+      "frames": 5,
+      "frame_duration_ms": 100,
+      "reference_tile_atlas": 1,
+      "lookType": 438,
+      "width": 288,
+      "height": 128,
+      "durations": [
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "original_sha": "1D1D3E2DFE76185A1C35A6A33F9CFCF0FBA8BEE99DD98C48BCAB626E76660835"
+    },
+    {
+      "sequence": 12,
+      "effect_id": 3524,
+      "reference_effect_id": 772,
+      "source_path": "fx-3524.png",
+      "frames": 8,
+      "frame_duration_ms": 100,
+      "reference_tile_atlas": 0,
+      "lookType": 438,
+      "width": 160,
+      "height": 160,
+      "durations": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "original_sha": "3BEBC65FB0200074E725784647B7DE3863E92D6391B45A892BFB95C5CE4DD927"
+    },
+    {
+      "sequence": 13,
+      "effect_id": 3525,
+      "reference_effect_id": 3044,
+      "source_path": "fx-3525.png",
+      "frames": 4,
+      "frame_duration_ms": 100,
+      "reference_tile_atlas": 0,
+      "lookType": 439,
+      "width": 128,
+      "height": 128,
+      "durations": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "original_sha": "1A8DC1B2BF146418A71464692F49DD7DEA2BF1C69ED764AC9FCF65499028CD61"
+    },
+    {
+      "sequence": 14,
+      "effect_id": 3526,
+      "reference_effect_id": 3509,
+      "source_path": "fx-3526.png",
+      "frames": 5,
+      "frame_duration_ms": 100,
+      "reference_tile_atlas": 0,
+      "lookType": 439,
+      "width": 96,
+      "height": 96,
+      "durations": [
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "original_sha": "38022B15EFBD3933DEDFE33C7FC92A7DD467EB5C7D2C39E5C632FC84E67CE75A"
+    },
+    {
+      "sequence": 15,
+      "effect_id": 3527,
+      "reference_effect_id": 3510,
+      "source_path": "fx-3527.png",
+      "frames": 5,
+      "frame_duration_ms": 100,
+      "reference_tile_atlas": 0,
+      "lookType": 439,
+      "width": 96,
+      "height": 96,
+      "durations": [
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "original_sha": "A35CCA64B7377882C14B269E25463FD18514A298C67C887015441C452F40C818"
+    },
+    {
+      "sequence": 16,
+      "effect_id": 3528,
+      "reference_effect_id": 3512,
+      "source_path": "fx-3528.png",
+      "frames": 15,
+      "frame_duration_ms": 100,
+      "reference_tile_atlas": 0,
+      "lookType": 439,
+      "width": 224,
+      "height": 224,
+      "durations": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "original_sha": "CB914B8661540F88310C15DE8D99D6F0045C880ED4E9AEF0AA1782130E883EB6"
+    }
+  ],
+  "approved_preview": "97B7FF32D1E87B923FE45F60EF92E800D6EEAD479A1B4432F8E07F29659DE842",
+  "purpose": "Novas variantes de cor exclusivas das outfits natalinas, herdar DAT e OTML, preservar OTB e mapa"
+}

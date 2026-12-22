@@ -1,5 +1,26 @@
 # Atualizacoes
 
+## 22/12/2026 — Neve e gelo nas skins natalinas
+
+- Kankuro 437 usa 3513–3515 nas invocações, dispersões e faísca do Karasu. Veneno e explosão mantêm a aparência anterior. Neji 438 usa 3516 no M2, 3517–3519 na rotação do E1, 3520–3523 no E2 e 3524 no E4. Os subIDs de cancelamento foram preservados. Rock Lee 439 usa 3525 no anel do M2, 3526 no M4, 3527 no E2 e no script inativo do M5, e 3528 no E4. O restante do lote anterior do Lee continua valendo.
+- 16 efeitos acrescentados por referência no DAT, sprites 348634–350070. O importador aceita atlas por referência para preservar o formato dos quatro jatos do Neji usando 36 blocos em 192 × 192 por quadro. Mantidos tempos, transparência, deslocamentos, ordem e repetições. Reexportação conferida pixel a pixel com as cores da prévia. Originais, folhas importadas, manifesto e função de cor em `importados/natal-gelo-20261222/`.
+- Versão `20261222-064629-506481`. Relatórios `reports/*-natal-gelo-20261222.json`. Validação profunda sem erros, com o aviso já existente sobre 50 lacunas no OTB. Conferidos 37 destinos e os arquivos RAR. SPR recebido pelo TESTESERVER e referência do RME verificada. Mapa, OTB e itens preservados.
+- Testes de seleção por outfit, cancelamento e combate simulados com Lua 5.1. O teste geral de marionetes ainda encontra divergências anteriores na configuração do efeito 117 e no formato textual do registro do Kankuro Fragment, que continua com market = true.
+
+## 22/12/2026 — Jutsus do Rock Lee Natalino
+
+- O servidor seleciona a versão natalina somente com a outfit 439 equipada. M2 2330 → 3507, M3 2356 → 3508, M4 2576 → 3509, E2 2578 → 3510, E3 1063 → 3511 e E4 1453 → 3512. O E2 usa também o projétil 108 no lugar do 147, com seleção conjunta a cada ricochete. O script do M5 compartilha o 3510 e continua sem registro ativo.
+- O importador de efeitos aceita `reference_effect_id` para herdar o registro visual do DAT ao acrescentar uma variante. Foram preservados os tempos individuais do E3, a luz do M3 e os deslocamentos e opacidades do OTML. As sete folhas reexportadas conferem com os pixels aprovados. Os originais, as adaptações e os dois manifestos ficam em `importados/lee-jutsus-20261222/`.
+- Versões testadas `20261222-062522-143877` e `20261222-062648-229918`. Novos sprites 348243–348633. OTB, XML de itens e mapa preservados. A validação profunda manteve apenas o aviso preexistente de 50 lacunas de Server IDs. Sincronização verificada nos 37 destinos, incluindo desktop, mobile, Studio e RME, com teste dos RARs e conferência da referência SPR após envio ao TESTESERVER.
+- Relatórios em `reports/*-lee-jutsus-20261222.json`. Testes dos importadores, simulação Lua 5.1 das cinco outfits com troca durante o E2 e teste de regressão do dash aprovados.
+
+## 22/12/2026 - Skins de Natal de Kankuro, Neji e Rock Lee
+
+- Importadas as outfits Kankuro Natalino (437), Neji Natalino (438) e Rock Lee Natalino (439), com referências 337, 309 e 308. Os três PNGs de 256×1024 e o manifesto estão em `importados/skins-natal-20261222/`. Os grupos Stand e Walk têm oito quadros de 100 ms nas quatro direções. A reexportação confirmou os pixels originais. Sprite IDs 347475 a 348242.
+- Loja de KC, ofertas 42 a 44, por 50 KC cada até 31/12/2026 às 23h59 de Brasília, sem desconto adicional. Desbloqueios permanentes nas storages 89079 a 89081, vocações 36, 9 e 8. Testes com saldo simulado cobriram o prazo, o preço, a compra duplicada e a permanência das skins.
+- A cópia operacional foi alinhada ao mapa oficial B85C245A… sem editar o servidor. Para preservar o evento, foram incorporados do servidor os SIDs 28100 a 28107 e a descrição do 27996. O ajuste da outfit 1555 dos clientes foi mantido. O único aviso da validação final corresponde ao intervalo livre 28050 a 28099 do OTB do servidor.
+- Versões 20261222-055517-253796 (mapa), 20261222-060010-154078 (preservação) e 20261222-060122-100497 (outfits). Sincronização verificada nos 37 destinos e nos RARs. Referência do RME enviada e verificada. Relatórios em `reports/preservar-natal-20261222.json`, `reports/import-skins-natal-20261222.json`, `reports/verify-skins-natal-20261222.json`, `reports/validation-final-skins-natal-20261222.json` e `reports/sync-runtime-skins-natal-20261222.json`.
+
 ## 22/12/2026 — Coastal Set e equipamentos do card #247
 
 - Coastal Hat 27056/26171, Vest 24231/23346, Legs 27054/26169, Shoes 27050/26165 e Ring 27061/26176 (SID/CID) receberam nomes e atributos em `assets/items/items.xml`. Dread Mask 27063/26178 e Shadow Hood 24270/23385 usam as aparências existentes. Os materiais 27511 e 11524 foram diferenciados pelo nome.
