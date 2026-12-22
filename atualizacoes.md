@@ -1,5 +1,10 @@
 # Atualizacoes
 
+## 22/12/2026 — Armas de Kirigakure e Iwagakure
+
+- Ajustados o ataque e a penetração da Mist Assassin Gloves (24300) para 1.250 e 850, da Chakra Mist Sword (24289) para 1.200 e 860 e da Iwa Gloves (24345) para 1.500 e 1.100. A Iwa Gloves passa a exigir nível 450 para equipar no servidor.
+- A sincronização atualizou o XML no servidor, no RME e no Studio. Os visuais e as propriedades do DAT e do OTB foram preservados.
+
 ## 22/12/2026 — Troca visual do Ferrão da Rainha
 
 - Mantidos o SID 28109, o CID 27156 e todas as propriedades do item. A aparência estática passou da sprite 357967 para a 357968. O PNG recebido de 28×19 foi colocado em 32×32 sem deslocar a silhueta. A reexportação confirmou a alteração de cor em 44 pixels e preservou os 165 pixels visíveis nas mesmas posições.

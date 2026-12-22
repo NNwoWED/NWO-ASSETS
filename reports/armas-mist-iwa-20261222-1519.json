@@ -1,0 +1,66 @@
+{
+  "operacao": "Substituir atributos de combate e ajustar o nível da Iwa Gloves. Mudança de balanceamento dos equipamentos no servidor.",
+  "png_dimensoes_layout": "Não se aplica. Visual inalterado.",
+  "politica": "Manter DAT, SPR, OTB e OTBM intactos. Preservar Executor Gloves.",
+  "itens": [
+    {
+      "server_id": 24300,
+      "client_id": 23415,
+      "name": "Mist Assassin Gloves",
+      "antes": {
+        "attack": 850,
+        "penetration": 600,
+        "minRequiredLevel": 250
+      },
+      "depois": {
+        "attack": 1250,
+        "penetration": 850,
+        "minRequiredLevel": 250
+      }
+    },
+    {
+      "server_id": 24345,
+      "client_id": 23460,
+      "name": "Iwa Gloves",
+      "antes": {
+        "attack": 1000,
+        "penetration": 400,
+        "minRequiredLevel": 100
+      },
+      "depois": {
+        "attack": 1500,
+        "penetration": 1100,
+        "minRequiredLevel": 450
+      }
+    },
+    {
+      "server_id": 24289,
+      "client_id": 23404,
+      "name": "Chakra Mist Sword",
+      "antes": {
+        "attack": 700,
+        "penetration": 450,
+        "minRequiredLevel": 250
+      },
+      "depois": {
+        "attack": 1200,
+        "penetration": 860,
+        "minRequiredLevel": 250
+      }
+    }
+  ],
+  "arquivos": {
+    "NWO-ASSETS\\assets\\items\\items.xml": {
+      "antes": "1ec052667b8db08f660ecada79d3b16c661ec2066bcab30ee2be4ee549b9ce20",
+      "depois": "882fb082514afda2f528405b48b4d15d34e6c9bcf5e9d50d68dac679d26bb32f"
+    },
+    "Server-Data-Nwo\\data\\movements\\movements.xml": {
+      "antes": "f91039b7db24d74c2e3ed298b644295f510db786ab92aaec4840843f037e5451",
+      "depois": "06a16849fb21b47d233a7a31b8f4d086cba6d7b9947394240893dc8dc4714dc7"
+    },
+    "Server-Data-Nwo\\data\\generated\\items.lua": {
+      "antes": "ab5d502dba7aa4cd117c1b3c43181108b8e20231cda813ce1ec0e72384c5d568",
+      "depois": "b622efb35a83ec73a5164ecf2105776b96a470f9805b7dc28becadc1869e2649"
+    }
+  }
+}

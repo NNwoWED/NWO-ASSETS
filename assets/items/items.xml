@@ -15807,8 +15807,8 @@
 		<attribute key="market" value="1" />
 	</item>
 	<item id="24300" article="a" name="Mist Assassin Gloves">
-		<attribute key="attack" value="850" />
-		<attribute key="penetration" value="600" />
+		<attribute key="attack" value="1250" />
+		<attribute key="penetration" value="850" />
 		<attribute key="manaGain" value="20" />
 		<attribute key="manaTicks" value="3000" />
 		<attribute key="slotType" value="right-hand" />
@@ -15942,8 +15942,8 @@
 		<attribute key="classe" value="2" />
 	</item>
 	<item id="24289" article="a" name="Chakra Mist Sword">
-		<attribute key="attack" value="700" />
-		<attribute key="penetration" value="450" />
+		<attribute key="attack" value="1200" />
+		<attribute key="penetration" value="860" />
 		<attribute key="slotType" value="left-hand" />
 		<attribute key="classe" value="2" />
 	</item>
@@ -21167,8 +21167,8 @@
 	</item>
 	<!-- Iwa Set: existing reserved appearances, no sprite changes -->
 	<item id="24345" article="a" name="Iwa Gloves">
-		<attribute key="attack" value="1000" />
-		<attribute key="penetration" value="400" />
+		<attribute key="attack" value="1500" />
+		<attribute key="penetration" value="1100" />
 		<attribute key="slotType" value="right-hand" />
 		<attribute key="classe" value="4" />
 		<attribute key="market" value="1" />
