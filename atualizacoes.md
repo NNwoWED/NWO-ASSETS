@@ -1,5 +1,12 @@
 # Atualizacoes
 
+## 22/12/2026 — Outfits Noel, tecidos de Iwagakure e pacotes natalinos
+
+- 30 outfits Noel novas de 440 a 469, com 4 direções e 8 quadros em pé e 8 andando. Foram preservados os deslocamentos das bases, inclusive os de aura e posição do Zabuza. Cada personagem usa a storage indicada em `importados/noel-20261222/outfits-noel-20261222.csv`, de 89200 a 89229, com valor 1 para liberar. Exemplo de uso futuro no evento — Neji Noel 448, vocação 9, SKIN_NEJI_NOEL 89208. Sem entrega automática nem oferta na loja. As skins Natalino de 437 a 439 continuam separadas.
+- Substituição visual dos tecidos 28033 a 28037, CIDs 27135 a 27139, com as propriedades anteriores. Pacotes da cama, banheira e dummy 28101, 28102 e 28103 passam a usar os CIDs exclusivos 27152, 27153 e 27154. O importador de itens clonados agora permite separar uma aparência compartilhada usando a coluna opcional `detach_from_client_id`. Mantidos os demais vínculos, inclusive 14597, 11122, 11118 e 28104. Catálogo Lua atualizado para os três pacotes.
+- Versões `20261222-071530-854474`, `20261222-071654-863085` e `20261222-072054-972757`. Sprites 350071 a 357758. Relatórios em `reports/*-noel-20261222.json`. Conferidos os 38 PNGs por reexportação, os 37 destinos e os RARs. Referência do RME atualizada e conferida após envio ao TESTESERVER. Mapa e items.xml preservados. Validação profunda sem erro, com o aviso anterior de 50 lacunas no OTB.
+- Passaram 57 testes dos importadores, 13 cenários simulados do evento e as verificações de persistência, premium e visuais de Neji e Lee. As invocações do Kankuro passaram com 437 e 469. O teste completo para na verificação do efeito 117 do E2, que já estava sem isLoop e sem o deslocamento esperado no effects.otml do PC e mobile. Esse arquivo permaneceu intacto.
+
 ## 22/12/2026 — Neve e gelo nas skins natalinas
 
 - Kankuro 437 usa 3513–3515 nas invocações, dispersões e faísca do Karasu. Veneno e explosão mantêm a aparência anterior. Neji 438 usa 3516 no M2, 3517–3519 na rotação do E1, 3520–3523 no E2 e 3524 no E4. Os subIDs de cancelamento foram preservados. Rock Lee 439 usa 3525 no anel do M2, 3526 no M4, 3527 no E2 e no script inativo do M5, e 3528 no E4. O restante do lote anterior do Lee continua valendo.

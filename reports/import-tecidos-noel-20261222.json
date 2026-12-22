@@ -1,0 +1,240 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\tecidos-noel-20261222.csv",
+  "profile": "tibia-860-v2-custom-extended",
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261222-071654-863085",
+    "created_at": "2026-12-22T07:17:11.742241-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-071654-863085",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 5062145,
+        "sha256": "B19381DE0A6A41B91C3EF4738072E76BC7159BDD6FDFB9A3207ED4F721110D9A"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 585980446,
+        "sha256": "F1F6A1E566400D4E5483EE4FBC0C904B0B7B125A0B8AE6B3E0F5CA752D3CE3FA"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1116938,
+        "sha256": "CAB665E8E0F6F54EAB4C0C3404BE91AED643093A7140E6DF86ECCF0BCB48D4C7"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 94353481,
+        "sha256": "B85C245ADA128868CBD15B5C1994200EA3AFD8BB5CCD787E7AF8EC96038E700B"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-071654-863085\\860.rar",
+        "size": 98559184,
+        "sha256": "774D4EE9E413B549C820EF5AA15DEB3AA54A72C1FC9B2043BF0B93F50D1EB36F"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-071654-863085\\items.rar",
+        "size": 536691,
+        "sha256": "2B1EA44C498E90541178A5759EF1F7461123872E3CF801C8032037A827A2EC4F"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-071654-863085\\world.zip",
+        "size": 22497344,
+        "sha256": "6E9115B17FCA25C6DB35502A3D6679968D0EF391D2CDBFE78CAC54C62B1CE892"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "sprite_hash_gate": {
+    "sample_count": 64,
+    "mismatch_count": 0,
+    "mismatches": [],
+    "passed": true
+  },
+  "item_count": 5,
+  "new_sprite_count": 5,
+  "sprite_id_range": [
+    357751,
+    357755
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "client_id": 27135,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Tecido_Vermelho.png",
+      "file_sha256": "0A13B54C703FC921A2554558BC19DD4F77D57680395EFDAE75EA03B8670C5861",
+      "pixels_sha256": "DB618B2911561D9FDB29EDF87A291113F39BFF267EBDDFA15806F73766BCA8CE",
+      "image_width": 32,
+      "image_height": 32,
+      "width_tiles": 1,
+      "height_tiles": 1,
+      "frames": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_ids": [
+        357751
+      ],
+      "sprite_hash": "D1A3A01F25969FDE8AF6BC78A1C5EB79",
+      "layout_preserved": false,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_sequence": [],
+      "frame_durations_ms": []
+    },
+    {
+      "sequence": 2,
+      "client_id": 27136,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Tecido_Azul.png",
+      "file_sha256": "216CDBFA1F40159A125066E3D944E0B2994C522A3199C644D8D3C611451D3015",
+      "pixels_sha256": "D4688358590F6A1414D5241BF5C86F9DBD349D74ABFE81492030CDF1BF81938C",
+      "image_width": 32,
+      "image_height": 32,
+      "width_tiles": 1,
+      "height_tiles": 1,
+      "frames": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_ids": [
+        357752
+      ],
+      "sprite_hash": "0D18F1845D5ABACD9DB836DF62272C17",
+      "layout_preserved": false,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_sequence": [],
+      "frame_durations_ms": []
+    },
+    {
+      "sequence": 3,
+      "client_id": 27137,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Tecido_Marrom.png",
+      "file_sha256": "7B3B25E41BCC91E0B70224DB4B7DD3B8EFD2EE7721C975AC92F5E559C702A0B1",
+      "pixels_sha256": "FE531D27D4607BE2A0081417A4AB3DC8F87CCB76953DC1346764C2BDD91FC53C",
+      "image_width": 32,
+      "image_height": 32,
+      "width_tiles": 1,
+      "height_tiles": 1,
+      "frames": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_ids": [
+        357753
+      ],
+      "sprite_hash": "0F907C3B0766D81E5461F5B5AE0C1547",
+      "layout_preserved": false,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_sequence": [],
+      "frame_durations_ms": []
+    },
+    {
+      "sequence": 4,
+      "client_id": 27138,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Tecido_Preto.png",
+      "file_sha256": "B0B03393D0D4BF4B636E8A750C64936D3E7C180EDD12DBE2E060D9F7E5817869",
+      "pixels_sha256": "F35CDC3CED6F4F67C0633C6AF47F144F8DC8D0B2EE2829F06371B80B3038FC03",
+      "image_width": 32,
+      "image_height": 32,
+      "width_tiles": 1,
+      "height_tiles": 1,
+      "frames": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_ids": [
+        357754
+      ],
+      "sprite_hash": "4CBC9E40B8616253D04FCB39C7BB6C1B",
+      "layout_preserved": false,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_sequence": [],
+      "frame_durations_ms": []
+    },
+    {
+      "sequence": 5,
+      "client_id": 27139,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Tecido_Amarelo.png",
+      "file_sha256": "4102B3275F5B207DCB7845BABDA562FC0291886BE0EC17C29BB28DA0A6CCE2DE",
+      "pixels_sha256": "0DB4A4B9DE9AF5722033B9B0C8F1085095906A7DEAA42DE1C0A6A2491DCCE5E9",
+      "image_width": 32,
+      "image_height": 32,
+      "width_tiles": 1,
+      "height_tiles": 1,
+      "frames": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_ids": [
+        357755
+      ],
+      "sprite_hash": "B12FF065BCBA0B896813E50692F8AD7D",
+      "layout_preserved": false,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_sequence": [],
+      "frame_durations_ms": []
+    }
+  ],
+  "otb_nodes_updated": {
+    "27135": 1,
+    "27136": 1,
+    "27137": 1,
+    "27138": 1,
+    "27139": 1
+  },
+  "transaction_committed": true,
+  "output_hashes": {
+    "dat": "67D79715F5A6AF961B1B9C0D30FE778E47C89F7A9D52AACEC64F50B789008E30",
+    "spr": "5741DA58BCD9BD9B5526A71F2CDD4E7CB2B714946EBF1EDF24F84C3E61FFBC96",
+    "otb": "5C4358FAE4AB109DBBBB2A095FE56DE292D843FD8BBD0C41B84CB9AAED04377D"
+  },
+  "dat_non_targets_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "layout_preserved_client_ids": [],
+  "untouched_files_preserved": true,
+  "map_byte_equal": true,
+  "final_validation_passed": true,
+  "warnings": [
+    "OTB possui 50 lacunas entre Server IDs"
+  ],
+  "errors": [],
+  "passed": true
+}

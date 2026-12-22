@@ -1,0 +1,307 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "profile": {
+    "key": "tibia-860-v2-custom-extended",
+    "client_version": 860,
+    "label": "Tibia 8.60 v2 customizado com features OTFI",
+    "dat_signature": "0x4C2C7993",
+    "spr_signature": "0x4C220594",
+    "metadata_reader": 5,
+    "otb_version_hint": "8.60"
+  },
+  "category": "items",
+  "id_kind": "server",
+  "requested_ids": [
+    28101,
+    28102,
+    28103,
+    28104,
+    11118,
+    11122,
+    14597,
+    28033,
+    28034,
+    28035,
+    28036,
+    28037
+  ],
+  "output_dir": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\noel-20261222\\itens",
+  "exported_count": 12,
+  "exported": [
+    {
+      "requested_id": 28101,
+      "client_id": 27152,
+      "server_ids": [
+        28101
+      ],
+      "name": "Pacote da Cama Natalina",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        357756
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\noel-20261222\\itens\\server-28101_client-27152_pacote-da-cama-natalina.png",
+      "size": 684,
+      "sha256": "DB9F2CD07074E590C900336A8993F251336387136B6303B57857763AACF3FE92"
+    },
+    {
+      "requested_id": 28102,
+      "client_id": 27153,
+      "server_ids": [
+        28102
+      ],
+      "name": "Pacote da Banheira Natalina",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        357757
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\noel-20261222\\itens\\server-28102_client-27153_pacote-da-banheira-natalina.png",
+      "size": 728,
+      "sha256": "11CF66F74385CBC77515737A0D86CE4DEDA07B5E5649BD07D24DA9F129B93FD1"
+    },
+    {
+      "requested_id": 28103,
+      "client_id": 27154,
+      "server_ids": [
+        28103
+      ],
+      "name": "Pacote do Dummy Natalino",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        357758
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\noel-20261222\\itens\\server-28103_client-27154_pacote-do-dummy-natalino.png",
+      "size": 684,
+      "sha256": "A0DCD8E9E435F5A033CA955590A1E5E7ED1475984634AD514DC639A91DD9219D"
+    },
+    {
+      "requested_id": 28104,
+      "client_id": 10211,
+      "server_ids": [
+        28104
+      ],
+      "name": "Pacote do Baú de Presente Natalino",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        220756
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\noel-20261222\\itens\\server-28104_client-10211_pacote-do-bau-de-presente-natalino.png",
+      "size": 712,
+      "sha256": "9A819A939623C33800DE19B5247C0FDB1509FE72783B38278A0638E95D8BD484"
+    },
+    {
+      "requested_id": 11118,
+      "client_id": 10207,
+      "server_ids": [
+        11118
+      ],
+      "name": "Dummy package",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        212297
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\noel-20261222\\itens\\server-11118_client-10207_dummy-package.png",
+      "size": 649,
+      "sha256": "C82DBC82C2A9419DC0D58704A462C23AD81BF838BB226BB33E6ACAE9C87ED061"
+    },
+    {
+      "requested_id": 11122,
+      "client_id": 10211,
+      "server_ids": [
+        11122
+      ],
+      "name": "BathTub Package",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        220756
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\noel-20261222\\itens\\server-11122_client-10211_bathtub-package.png",
+      "size": 712,
+      "sha256": "9A819A939623C33800DE19B5247C0FDB1509FE72783B38278A0638E95D8BD484"
+    },
+    {
+      "requested_id": 14597,
+      "client_id": 13718,
+      "server_ids": [
+        14597
+      ],
+      "name": "Caixa da Mesa de Madeira Horizontal",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        254551
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\noel-20261222\\itens\\server-14597_client-13718_caixa-da-mesa-de-madeira-horizontal.png",
+      "size": 712,
+      "sha256": "9A819A939623C33800DE19B5247C0FDB1509FE72783B38278A0638E95D8BD484"
+    },
+    {
+      "requested_id": 28033,
+      "client_id": 27135,
+      "server_ids": [
+        28033
+      ],
+      "name": "Red Piece of Cloth",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        357751
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\noel-20261222\\itens\\server-28033_client-27135_red-piece-of-cloth.png",
+      "size": 500,
+      "sha256": "36DB112D85B98C40BB7C602653F35036AE18D64600F8B77C92C54C50484F1393"
+    },
+    {
+      "requested_id": 28034,
+      "client_id": 27136,
+      "server_ids": [
+        28034
+      ],
+      "name": "Blue Piece of Cloth",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        357752
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\noel-20261222\\itens\\server-28034_client-27136_blue-piece-of-cloth.png",
+      "size": 495,
+      "sha256": "080BE4468E2D1BFC2AE12483ED08868C8B27B9F309A40954886698600D4CE4D2"
+    },
+    {
+      "requested_id": 28035,
+      "client_id": 27137,
+      "server_ids": [
+        28035
+      ],
+      "name": "Brown Piece of Cloth",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        357753
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\noel-20261222\\itens\\server-28035_client-27137_brown-piece-of-cloth.png",
+      "size": 498,
+      "sha256": "C7FD11E2A47986267A2F0F2CCE52FE4F7CBACD0FB7EB73C3ED88B31EAFBB2464"
+    },
+    {
+      "requested_id": 28036,
+      "client_id": 27138,
+      "server_ids": [
+        28036
+      ],
+      "name": "Black Piece of Cloth",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        357754
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\noel-20261222\\itens\\server-28036_client-27138_black-piece-of-cloth.png",
+      "size": 491,
+      "sha256": "6A694535AC8C8E60164BA70E3DBFA2CA6B09999EA0D019EF6B83B478030D54A5"
+    },
+    {
+      "requested_id": 28037,
+      "client_id": 27139,
+      "server_ids": [
+        28037
+      ],
+      "name": "Yellow Piece of Cloth",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        357755
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\noel-20261222\\itens\\server-28037_client-27139_yellow-piece-of-cloth.png",
+      "size": 505,
+      "sha256": "2FC5912E069D215559D6798F3D5EBA20BAF6EDCECB1C3A2C9312187C0E40DF78"
+    }
+  ],
+  "sources": {
+    "dat": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat",
+      "sha256": "20E28F45FB4165D4E751892307B632D441200C767496381FE33D7447134B9D45"
+    },
+    "spr": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr",
+      "sha256": "8DD5A2D2D6E1D22F2915C9CB323763D4295FE6B3EC6DD7A8CE165A879905BE43"
+    }
+  },
+  "passed": true
+}

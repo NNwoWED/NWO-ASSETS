@@ -1,0 +1,125 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\caixas-noel-20261222.csv",
+  "reference": null,
+  "item_count": 3,
+  "detached_existing_server_ids": [
+    28101,
+    28102,
+    28103
+  ],
+  "target_server_id_range": [
+    28101,
+    28103
+  ],
+  "target_client_id_range": [
+    27152,
+    27154
+  ],
+  "new_sprite_count": 3,
+  "sprite_id_range": [
+    357756,
+    357758
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 28101,
+      "source_client_id": 13718,
+      "target_server_id": 28101,
+      "target_client_id": 27152,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Caixa_Cama.png",
+      "source_sha256": "8B5AEB5532842568FDFEDE2D0353060FD360EF5939E9890225E0149F26D9922A",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        357756,
+        357756
+      ],
+      "sprite_hash": "14D98C307DC5607641B40789A7EA66A8"
+    },
+    {
+      "sequence": 2,
+      "source_server_id": 28102,
+      "source_client_id": 10211,
+      "target_server_id": 28102,
+      "target_client_id": 27153,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Caixa_Banheira.png",
+      "source_sha256": "1C79BAFF9DD6919056F1E21D40E471E3B151C2A160DBB99AA1006C926041F6EC",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        357757,
+        357757
+      ],
+      "sprite_hash": "152D833BBAF3C4E299AA8F81D4996603"
+    },
+    {
+      "sequence": 3,
+      "source_server_id": 28103,
+      "source_client_id": 10207,
+      "target_server_id": 28103,
+      "target_client_id": 27154,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Caixa_Boneco_de_Neve.png",
+      "source_sha256": "1ED2B1EDE3D0529FA25F511531379522AEEF7F21E792D8B4E93E9E1052A1937C",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        357758,
+        357758
+      ],
+      "sprite_hash": "4DF8FEE363E38E0D7306CF240AA46AC4"
+    }
+  ],
+  "xml": {
+    "preserved": true
+  },
+  "map_scan": {
+    "tiles_scanned": 9043414,
+    "item_nodes_scanned": 2515115
+  },
+  "dry_run": true,
+  "passed": true
+}

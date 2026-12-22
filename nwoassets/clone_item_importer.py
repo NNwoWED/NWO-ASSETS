@@ -44,6 +44,7 @@ class CloneItemEntry:
     pattern_x: int = 1
     pattern_y: int = 1
     pattern_z: int = 1
+    detach_from_client_id: int | None = None
 
 
 def read_clone_item_manifest(path: Path) -> list[CloneItemEntry]:
@@ -55,7 +56,7 @@ def read_clone_item_manifest(path: Path) -> list[CloneItemEntry]:
             "source_path", "frame_width", "frame_height", "frames",
             "frame_duration_ms", "animation_async",
         }
-        optional = {"layers", "pattern_x", "pattern_y", "pattern_z"}
+        optional = {"layers", "pattern_x", "pattern_y", "pattern_z", "detach_from_client_id"}
         received = set(reader.fieldnames or ())
         if not required.issubset(received) or received - required - optional:
             raise FormatError(
@@ -69,6 +70,8 @@ def read_clone_item_manifest(path: Path) -> list[CloneItemEntry]:
                 source_server_id = int(row["source_server_id"])
                 target_server_id = int(row["target_server_id"])
                 target_client_id = int(row["target_client_id"])
+                detach_id = (row.get("detach_from_client_id") or "").strip()
+                detach_from = int(detach_id) if detach_id else None
                 frame_width = int(row["frame_width"])
                 frame_height = int(row["frame_height"])
                 frames = int(row["frames"])
@@ -111,7 +114,7 @@ def read_clone_item_manifest(path: Path) -> list[CloneItemEntry]:
             entries.append(CloneItemEntry(
                 sequence, source_server_id, target_server_id, target_client_id,
                 source, frame_width, frame_height, frames, duration, async_raw == "1",
-                layers, pattern_x, pattern_y, pattern_z,
+                layers, pattern_x, pattern_y, pattern_z, detach_from,
             ))
     if not entries or [e.sequence for e in entries] != list(range(1, len(entries) + 1)):
         raise FormatError(f"{path}: sequence deve ser continua a partir de 1")
@@ -251,6 +254,20 @@ def write_dat_with_clones(
         output.write(data[boundary:])
 
 
+def _validate_detach(entries: list[CloneItemEntry], nodes: dict[int, OtbNode]) -> None:
+    """Require explicit, current aliases and leave a holder of every original appearance."""
+    by_sid = {sid: _otb_node_ids(node, str(sid))[1] for sid, node in nodes.items()}
+    targets = {e.target_server_id for e in entries}
+    retained = {cid for sid, cid in by_sid.items() if sid not in targets}
+    for e in entries:
+        if (not e.detach_from_client_id or e.source_server_id != e.target_server_id
+                or by_sid.get(e.target_server_id) != e.detach_from_client_id
+                or e.detach_from_client_id not in retained or e.target_client_id in by_sid.values()):
+            raise FormatError(f"vinculo compartilhado invalido para Server ID {e.target_server_id}")
+        if (e.frame_width, e.frame_height, e.frames, e.layers, e.pattern_x, e.pattern_y, e.pattern_z) != (32, 32, 1, 1, 1, 1, 1):
+            raise FormatError("separacao de aparencia exige item simples 32x32")
+
+
 def write_otb_with_clones(
     source: Path, destination: Path, nodes: list[OtbNode]
 ) -> None:
@@ -291,7 +308,6 @@ def import_cloned_items(
     ):
         raise FormatError("target_client_id deve continuar o DAT sem lacunas")
     otb_version, otb_root = parse_otb_tree(paths["otb"])
-    del otb_version
     source_nodes: dict[int, OtbNode] = {}
     existing_server_ids: list[int] = []
     for index, node in enumerate(otb_root.children):
@@ -303,7 +319,10 @@ def import_cloned_items(
         source_nodes[server_id] = node
         existing_server_ids.append(server_id)
     old_server_max = max(existing_server_ids)
-    if [entry.target_server_id for entry in entries] != list(
+    detach = any(e.detach_from_client_id is not None for e in entries)
+    if detach:
+        _validate_detach(entries, source_nodes)
+    elif [entry.target_server_id for entry in entries] != list(
         range(old_server_max + 1, old_server_max + len(entries) + 1)
     ):
         raise FormatError("target_server_id deve continuar o OTB sem lacunas")
@@ -323,6 +342,11 @@ def import_cloned_items(
         _, source_client_id = _otb_node_ids(source_node, str(paths["otb"]))
         if source_client_id not in dat_items:
             raise FormatError(f"referencia {entry.source_server_id} aponta para DAT inexistente")
+        source_span = dat_items[source_client_id]
+        source_appearance = source_span.appearances[0]
+        if detach and (len(source_span.appearances) != 1 or len(source_appearance.sprite_ids) != 1
+                       or not source_appearance.sprite_ids[0] or source_node.data[4] & 1):
+            raise FormatError("referencia deve ser um item estatico simples")
         image = normalize_rgba(read_png_rgba(
             entry.source_path,
             max_width=entry.frame_width * entry.layers * entry.pattern_x,
@@ -351,32 +375,38 @@ def import_cloned_items(
                     expected_tiles[next_sprite_id] = tile
                     blocks.append(encode_sprite_rgba(tile))
                     next_sprite_id += 1
-        source_appearance = dat_items[source_client_id].appearances[0]
-        exact_size = None
-        width_tiles = entry.frame_width // 32
-        height_tiles = entry.frame_height // 32
-        source_size = (source_appearance.width, source_appearance.height)
-        if (width_tiles, height_tiles) == source_size and max(width_tiles, height_tiles) > 1:
-            exact_size = source_appearance.exact_size or 32
-        appearance = encode_item_appearance(
-            width_tiles,
-            height_tiles,
-            entry.frames,
-            tuple(sprite_ids),
-            otfi,
-            frame_duration_ms=entry.frame_duration_ms,
-            animation_async=entry.animation_async,
-            exact_size=exact_size,
-            allow_zero_sprite_ids=True,
-            layers=entry.layers,
-            pattern_x=entry.pattern_x,
-            pattern_y=entry.pattern_y,
-            pattern_z=entry.pattern_z,
-        )
-        properties = source_data[
-            dat_items[source_client_id].start : dat_items[source_client_id].properties_end
-        ]
-        records.append(properties + appearance)
+        if detach and not any(sprite_ids):
+            raise FormatError("aparencia vazia para item compartilhado")
+        if not detach:
+            exact_size = None
+            width_tiles = entry.frame_width // 32
+            height_tiles = entry.frame_height // 32
+            source_size = (source_appearance.width, source_appearance.height)
+            if (width_tiles, height_tiles) == source_size and max(width_tiles, height_tiles) > 1:
+                exact_size = source_appearance.exact_size or 32
+            appearance = encode_item_appearance(
+                width_tiles,
+                height_tiles,
+                entry.frames,
+                tuple(sprite_ids),
+                otfi,
+                frame_duration_ms=entry.frame_duration_ms,
+                animation_async=entry.animation_async,
+                exact_size=exact_size,
+                allow_zero_sprite_ids=True,
+                layers=entry.layers,
+                pattern_x=entry.pattern_x,
+                pattern_y=entry.pattern_y,
+                pattern_z=entry.pattern_z,
+            )
+            properties = source_data[
+                dat_items[source_client_id].start : dat_items[source_client_id].properties_end
+            ]
+            records.append(properties + appearance)
+        else:
+            sprite_table_start = source_span.end - 4 * len(source_appearance.sprite_ids)
+            header = source_data[source_span.start:sprite_table_start]
+            records.append(header + struct.pack(f"<{len(sprite_ids)}I", *sprite_ids))
         digest = sprite_hash([
             tile for group in groups[:entry.layers] for tile in group
         ])
@@ -419,10 +449,18 @@ def import_cloned_items(
         maps[0], {entry.target_server_id for entry in entries}
     )
     original_xml = paths["xml"].read_bytes()
-    prepared_xml, xml_report = clone_xml_definitions(
-        original_xml,
-        {entry.target_server_id: entry.source_server_id for entry in entries},
-    )
+    if detach:
+        prepared_xml, xml_report = original_xml, {"preserved": True}
+        updated = {e.target_server_id: node for e, node in zip(entries, new_nodes)}
+        expected_children = [
+            updated.get(_otb_node_ids(node, "otb")[0], node) for node in otb_root.children
+        ]
+    else:
+        prepared_xml, xml_report = clone_xml_definitions(
+            original_xml,
+            {entry.target_server_id: entry.source_server_id for entry in entries},
+        )
+        expected_children = [*otb_root.children, *new_nodes]
     protected = {
         path: sha256_file(path)
         for path in (root / "assets").rglob("*")
@@ -433,6 +471,7 @@ def import_cloned_items(
         "root": str(root),
         "manifest": str(manifest_path),
         "item_count": len(entries),
+        "detached_existing_server_ids": [e.target_server_id for e in entries] if detach else [],
         "target_server_id_range": [entries[0].target_server_id, entries[-1].target_server_id],
         "target_client_id_range": [entries[0].target_client_id, entries[-1].target_client_id],
         "new_sprite_count": len(blocks),
@@ -446,7 +485,7 @@ def import_cloned_items(
 
     pending = {
         name: _transaction_path(paths[name], "pending")
-        for name in ("dat", "spr", "otb", "xml")
+        for name in (("dat", "spr", "otb") if detach else ("dat", "spr", "otb", "xml"))
     }
     if any(path.exists() for path in pending.values()):
         raise FormatError("arquivos temporarios de importacao ja existem")
@@ -454,9 +493,12 @@ def import_cloned_items(
     try:
         append_spr_blocks(paths["spr"], pending["spr"], otfi, blocks)
         write_dat_with_clones(paths["dat"], pending["dat"], otfi, records)
-        write_otb_with_clones(paths["otb"], pending["otb"], new_nodes)
-        with atomic_binary_output(pending["xml"]) as stream:
-            stream.write(prepared_xml)
+        if detach:
+            write_otb_document(otb_version, OtbNode(otb_root.data, expected_children), pending["otb"])
+        else:
+            write_otb_with_clones(paths["otb"], pending["otb"], new_nodes)
+            with atomic_binary_output(pending["xml"]) as stream:
+                stream.write(prepared_xml)
         pending_spr = inspect_spr(pending["spr"], otfi, deep=deep_spr)
         pending_dat = inspect_dat(
             pending["dat"], otfi,
@@ -482,15 +524,9 @@ def import_cloned_items(
             if staged_data[span.start:span.end] != record:
                 raise FormatError(f"Client ID novo nao persistiu: {entry.target_client_id}")
         _, staged_otb = parse_otb_tree(pending["otb"])
-        if len(staged_otb.children) != len(otb_root.children) + len(new_nodes):
-            raise FormatError("quantidade de nos OTB preparada diverge")
-        for before, after in zip(otb_root.children, staged_otb.children):
-            if before.data != after.data or before.children != after.children:
-                raise FormatError("no OTB antigo mudou")
-        for expected, actual in zip(new_nodes, staged_otb.children[len(otb_root.children):]):
-            if expected.data != actual.data or actual.children:
-                raise FormatError("no OTB novo nao persistiu")
-        if pending["xml"].read_bytes() != prepared_xml:
+        if staged_otb.data != otb_root.data or staged_otb.children != expected_children:
+            raise FormatError("OTB preparado diverge dos nos esperados")
+        if pending.get("xml", paths["xml"]).read_bytes() != prepared_xml:
             raise FormatError("items.xml preparado nao persistiu")
         old_body_start = int(baseline["spr"]["table_end"])
         new_body_start = int(pending_spr["table_end"])
@@ -513,7 +549,7 @@ def import_cloned_items(
             raise FormatError("PNG de origem mudou durante a preparacao")
         final = _commit_transaction(
             root,
-            {paths[name]: pending[name] for name in ("dat", "spr", "otb", "xml")},
+            {paths[name]: path for name, path in pending.items()},
             deep_spr=deep_spr,
         )
     except BaseException:
@@ -525,9 +561,11 @@ def import_cloned_items(
     return {
         **common,
         "version_backup": backup,
+        "output_hashes": {name: sha256_file(paths[name]) for name in pending},
         "transaction_committed": True,
         "old_dat_records_preserved": True,
-        "old_otb_nodes_preserved": True,
+        "old_otb_nodes_preserved": not detach,
+        "non_target_otb_nodes_preserved": True,
         "old_sprite_payload_preserved": True,
         "new_sprite_pixels_verified": True,
         "final_validation_passed": final["passed"],

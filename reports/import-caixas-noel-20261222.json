@@ -1,0 +1,211 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\caixas-noel-20261222.csv",
+  "reference": null,
+  "item_count": 3,
+  "detached_existing_server_ids": [
+    28101,
+    28102,
+    28103
+  ],
+  "target_server_id_range": [
+    28101,
+    28103
+  ],
+  "target_client_id_range": [
+    27152,
+    27154
+  ],
+  "new_sprite_count": 3,
+  "sprite_id_range": [
+    357756,
+    357758
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 28101,
+      "source_client_id": 13718,
+      "target_server_id": 28101,
+      "target_client_id": 27152,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Caixa_Cama.png",
+      "source_sha256": "8B5AEB5532842568FDFEDE2D0353060FD360EF5939E9890225E0149F26D9922A",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        357756,
+        357756
+      ],
+      "sprite_hash": "14D98C307DC5607641B40789A7EA66A8"
+    },
+    {
+      "sequence": 2,
+      "source_server_id": 28102,
+      "source_client_id": 10211,
+      "target_server_id": 28102,
+      "target_client_id": 27153,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Caixa_Banheira.png",
+      "source_sha256": "1C79BAFF9DD6919056F1E21D40E471E3B151C2A160DBB99AA1006C926041F6EC",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        357757,
+        357757
+      ],
+      "sprite_hash": "152D833BBAF3C4E299AA8F81D4996603"
+    },
+    {
+      "sequence": 3,
+      "source_server_id": 28103,
+      "source_client_id": 10207,
+      "target_server_id": 28103,
+      "target_client_id": 27154,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\Caixa_Boneco_de_Neve.png",
+      "source_sha256": "1ED2B1EDE3D0529FA25F511531379522AEEF7F21E792D8B4E93E9E1052A1937C",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        357758,
+        357758
+      ],
+      "sprite_hash": "4DF8FEE363E38E0D7306CF240AA46AC4"
+    }
+  ],
+  "xml": {
+    "preserved": true
+  },
+  "map_scan": {
+    "tiles_scanned": 9043414,
+    "item_nodes_scanned": 2515115
+  },
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261222-072054-972757",
+    "created_at": "2026-12-22T07:21:11.053200-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-072054-972757",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 5062145,
+        "sha256": "67D79715F5A6AF961B1B9C0D30FE778E47C89F7A9D52AACEC64F50B789008E30"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 585993771,
+        "sha256": "5741DA58BCD9BD9B5526A71F2CDD4E7CB2B714946EBF1EDF24F84C3E61FFBC96"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1116938,
+        "sha256": "5C4358FAE4AB109DBBBB2A095FE56DE292D843FD8BBD0C41B84CB9AAED04377D"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 94353481,
+        "sha256": "B85C245ADA128868CBD15B5C1994200EA3AFD8BB5CCD787E7AF8EC96038E700B"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-072054-972757\\860.rar",
+        "size": 98554716,
+        "sha256": "E598A2D7A6232CFBB873D57ED47E1EEC258ED03F7E5940B9BAACAA541A29DFDE"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-072054-972757\\items.rar",
+        "size": 536691,
+        "sha256": "1F0FDE83CF7472849691C21639F73292FA552B789CCE76B0D5010127739CFBB1"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-072054-972757\\world.zip",
+        "size": 22497344,
+        "sha256": "6E9115B17FCA25C6DB35502A3D6679968D0EF391D2CDBFE78CAC54C62B1CE892"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "output_hashes": {
+    "dat": "20E28F45FB4165D4E751892307B632D441200C767496381FE33D7447134B9D45",
+    "spr": "8DD5A2D2D6E1D22F2915C9CB323763D4295FE6B3EC6DD7A8CE165A879905BE43",
+    "otb": "4745E9507C254CFCBE35EA263AED75238E3E6F79F45D7761D0EC1405E909DF56"
+  },
+  "transaction_committed": true,
+  "old_dat_records_preserved": true,
+  "old_otb_nodes_preserved": false,
+  "non_target_otb_nodes_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "final_validation_passed": true,
+  "warnings": [
+    "OTB possui 50 lacunas entre Server IDs"
+  ],
+  "errors": [],
+  "passed": true
+}

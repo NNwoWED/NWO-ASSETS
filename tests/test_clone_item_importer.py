@@ -5,6 +5,7 @@ import tempfile
 import unittest
 
 from nwoassets.clone_item_importer import (
+    _validate_detach,
     CloneItemEntry,
     clone_otb_node,
     read_clone_item_manifest,
@@ -20,6 +21,27 @@ OTFI = OtfiConfig(True, True, True, True, "Tibia.dat", "Tibia.spr", 32, 4096)
 
 
 class CloneItemImporterTests(unittest.TestCase):
+    def test_detach_requires_a_real_shared_appearance_and_retains_original(self):
+        from dataclasses import replace
+        from nwoassets.errors import FormatError
+
+        def make_node(sid, cid):
+            return clone_otb_node(OtbNode(bytes(5), []), server_id=sid, client_id=cid,
+                                  digest=bytes(16), animated=False)
+
+        nodes = {1: make_node(1, 101), 2: make_node(2, 101), 3: make_node(3, 102)}
+        entry = CloneItemEntry(1, 2, 2, 103, Path("new.png"), 32, 32, 1, None, False,
+                               detach_from_client_id=101)
+        _validate_detach([entry], nodes)
+        for invalid in [dict(detach_from_client_id=None), dict(detach_from_client_id=102),
+                        dict(target_client_id=102), dict(source_server_id=1), dict(frames=2),
+                        dict(source_server_id=3, target_server_id=3, detach_from_client_id=102)]:
+            with self.assertRaises(FormatError):
+                _validate_detach([replace(entry, **invalid)], nodes)
+        with self.assertRaises(FormatError):
+            _validate_detach([entry, replace(entry, source_server_id=1, target_server_id=1,
+                                             target_client_id=104)], nodes)
+
     def test_grid_is_split_left_to_right_then_top_to_bottom(self):
         colors = [bytes((red, 0, 0, 255)) * (32 * 32) for red in (1, 2, 3, 4)]
         rgba = bytearray(64 * 64 * 4)
