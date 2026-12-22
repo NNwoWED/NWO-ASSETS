@@ -4124,7 +4124,7 @@
 	<item id="3059" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
 		<attribute key="corpseType" value="undead" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="599" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="3065" article="a" name="Ninja tombstone">
@@ -4135,13 +4135,13 @@
 	</item>
 	<item id="3066" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="599" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="25064" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
@@ -15640,6 +15640,11 @@
 		<attribute key="market" value="1" />
 	</item>
 --------------------------------------------------------------------------
+	<item id="24270" article="a" name="Shadow Hood">
+		<attribute key="armor" value="100" />
+		<attribute key="showattributes" value="1" />
+		<attribute key="slotType" value="head" />
+	</item>
 	<item id="24273" article="a" name="Bandit Gloves">
         <attribute key="penetration" value="40" />
 		<attribute key="slotType" value="right-hand" />
@@ -15851,6 +15856,11 @@
 		<attribute key="slotType" value="left-hand" />
 		<attribute key="classe" value="0" />
 		<attribute key="market" value="1" />
+	</item>
+	<item id="24231" article="a" name="Coastal Vest">
+		<attribute key="armor" value="150" />
+		<attribute key="showattributes" value="1" />
+		<attribute key="slotType" value="body" />
 	</item>
 	<item id="24237" article="an" name="Assassin Dagger">
 		<attribute key="attack" value="800" />
@@ -16977,19 +16987,19 @@
 		<attribute key="weight" value="50" />
 		<attribute key="market" value="1" />
 	</item>
-	<item id="14556" article="a" name="Sopa de Carpa">
+	<item id="14556" article="a" name="Sopa de Peixe">
 		<attribute key="clientid" value="13679" />
-		<attribute key="description" value="Requisito: nível 50 | Cura: 50 HP/s | Duração: 10 minutos." />
+		<attribute key="description" value="Requisito: nível 80 | Cura: 80 HP/s | Duração: 10 minutos." />
 		<attribute key="weight" value="30" />
 		<attribute key="market" value="1" />
 	</item>
 	<item id="14557" article="a" name="Ensopado de Peixe do Oásis">
 		<attribute key="clientid" value="13680" />
-		<attribute key="description" value="Requisito: nível 100 | Cura: 100 HP/s | Duração: 10 minutos." />
+		<attribute key="description" value="Requisito: nível 150 | Cura: 100 HP/s | Duração: 10 minutos." />
 		<attribute key="weight" value="30" />
 		<attribute key="market" value="1" />
 	</item>
-	<item id="14558" article="a" name="Postas de Robalo">
+	<item id="14558" article="a" name="Postas de Peixe">
 		<attribute key="clientid" value="13681" />
 		<attribute key="description" value="Requisito: nível 250 | Cura: 120 HP/s | Duração: 10 minutos." />
 		<attribute key="weight" value="30" />
@@ -19079,385 +19089,385 @@
 	<item id="14271" article="a" name="Grave Tombstone" />
 	<item id="14272" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14273" article="a" name="Grave Tombstone" />
 	<item id="14274" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14275" article="a" name="Grave Tombstone" />
 	<item id="14276" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14277" article="a" name="Grave Tombstone" />
 	<item id="14278" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14279" article="a" name="Grave Tombstone" />
 	<item id="14280" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14281" article="a" name="Grave Tombstone" />
 	<item id="14282" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14283" article="a" name="Grave Tombstone" />
 	<item id="14284" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14285" article="a" name="Grave Tombstone" />
 	<item id="14286" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14287" article="a" name="Grave Tombstone" />
 	<item id="14288" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14289" article="a" name="Grave Tombstone" />
 	<item id="14290" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14291" article="a" name="Grave Tombstone" />
 	<item id="14292" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14293" article="a" name="Grave Tombstone" />
 	<item id="14294" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14295" article="a" name="Grave Tombstone" />
 	<item id="14296" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14297" article="a" name="Grave Tombstone" />
 	<item id="14298" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14299" article="a" name="Grave Tombstone" />
 	<item id="14300" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14301" article="a" name="Grave Tombstone" />
 	<item id="14302" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14303" article="a" name="Grave Tombstone" />
 	<item id="14304" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14305" article="a" name="Grave Tombstone" />
 	<item id="14306" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14307" article="a" name="Grave Tombstone" />
 	<item id="14308" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14309" article="a" name="Grave Tombstone" />
 	<item id="14310" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14311" article="a" name="Grave Tombstone" />
 	<item id="14312" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14313" article="a" name="Grave Tombstone" />
 	<item id="14314" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14315" article="a" name="Grave Tombstone" />
 	<item id="14316" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14317" article="a" name="Grave Tombstone" />
 	<item id="14318" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14319" article="a" name="Grave Tombstone" />
 	<item id="14320" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14321" article="a" name="Grave Tombstone" />
 	<item id="14322" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14323" article="a" name="Grave Tombstone" />
 	<item id="14324" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14325" article="a" name="Grave Tombstone" />
 	<item id="14326" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14327" article="a" name="Grave Tombstone" />
 	<item id="14328" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14329" article="a" name="Grave Tombstone" />
 	<item id="14330" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14331" article="a" name="Grave Tombstone" />
 	<item id="14332" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14333" article="a" name="Grave Tombstone" />
 	<item id="14334" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14335" article="a" name="Grave Tombstone" />
 	<item id="14336" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14337" article="a" name="Grave Tombstone" />
 	<item id="14338" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14339" article="a" name="Grave Tombstone" />
 	<item id="14340" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14341" article="a" name="Grave Tombstone" />
 	<item id="14342" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14343" article="a" name="Grave Tombstone" />
 	<item id="14344" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14345" article="a" name="Grave Tombstone" />
 	<item id="14346" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14347" article="a" name="Grave Tombstone" />
 	<item id="14348" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14349" article="a" name="Grave Tombstone" />
 	<item id="14350" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14351" article="a" name="Grave Tombstone" />
 	<item id="14352" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14353" article="a" name="Grave Tombstone" />
 	<item id="14354" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14355" article="a" name="Grave Tombstone" />
 	<item id="14356" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14357" article="a" name="Grave Tombstone" />
 	<item id="14358" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14359" article="a" name="Grave Tombstone" />
 	<item id="14360" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14361" article="a" name="Grave Tombstone" />
 	<item id="14362" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14363" article="a" name="Grave Tombstone" />
 	<item id="14364" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14365" article="a" name="Grave Tombstone" />
 	<item id="14366" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14367" article="a" name="Grave Tombstone" />
 	<item id="14368" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14369" article="a" name="Grave Tombstone" />
 	<item id="14370" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14371" article="a" name="Grave Tombstone" />
 	<item id="14372" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14373" article="a" name="Grave Tombstone" />
 	<item id="14374" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14375" article="a" name="Grave Tombstone" />
 	<item id="14376" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14377" article="a" name="Grave Tombstone" />
 	<item id="14378" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
 	<item id="14379" article="a" name="Grave Tombstone" />
 	<item id="14380" article="a" name="Ninja tombstone">
 		<attribute key="containerSize" value="10" />
-		<attribute key="duration" value="299" />
+		<attribute key="duration" value="600" />
 		<attribute key="corpseType" value="undead" />
 		<attribute key="decayTo" value="0" />
 	</item>
@@ -20558,7 +20568,10 @@
 	<item id="27049" article="a" name="19-103 Legs" >
 		<attribute key="slotType" value="legs" />
 	</item>
-	<item id="27050" article="a" name="19-104 Boots" >
+	<item id="27050" article="the" name="Coastal Shoes">
+		<attribute key="armor" value="55" />
+		<attribute key="speed" value="5" />
+		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="feet" />
 	</item>
 	<item id="27051" article="a" name="19-105 Glove" >
@@ -20570,13 +20583,17 @@
 	<item id="27053" article="a" name="19-107 Boots" >
 		<attribute key="slotType" value="feet" />
 	</item>
-	<item id="27054" article="a" name="19-108 Legs" >
+	<item id="27054" article="the" name="Coastal Legs">
+		<attribute key="armor" value="70" />
+		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="legs" />
 	</item>
 	<item id="27055" article="a" name="19-109 Cloth" >
 		<attribute key="slotType" value="body" />
 	</item>
-	<item id="27056" article="a" name="19-110 Helmet" >
+	<item id="27056" article="a" name="Coastal Hat">
+		<attribute key="armor" value="60" />
+		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="head" />
 	</item>
 	<item id="27057" article="a" name="19-111 Glove" >
@@ -20591,13 +20608,17 @@
 	<item id="27060" article="a" name="19-114 Ring" >
 		<attribute key="slotType" value="ring" />
 	</item>
-	<item id="27061" article="a" name="19-115 Ring" >
+	<item id="27061" article="a" name="Coastal Ring">
+		<attribute key="armor" value="60" />
+		<attribute key="penetration" value="25" />
 		<attribute key="slotType" value="ring" />
 	</item>
 	<item id="27062" article="a" name="19-116 Helmet" >
 		<attribute key="slotType" value="head" />
 	</item>
-	<item id="27063" article="a" name="19-117 Helmet" >
+	<item id="27063" article="a" name="Dread Mask">
+		<attribute key="armor" value="120" />
+		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="head" />
 	</item>
 	<item id="27064" article="an" name="Anel Golem Estrelado" >
@@ -20925,6 +20946,10 @@
 	</item>
 	<item id="27505" name="Red Wanderer's Hat">
 		<attribute key="weight" value="80" />
+		<attribute key="armor" value="100" />
+		<attribute key="defense" value="120" />
+		<attribute key="showattributes" value="1" />
+		<attribute key="slotType" value="head" />
 	</item>
 	<item id="27506" name="Lizard Claw">
 		<attribute key="weight" value="80" />
@@ -20941,7 +20966,7 @@
 	<item id="27510" name="Lizard Essence">
 		<attribute key="weight" value="80" />
 	</item>
-	<item id="27511" name="Dread Mask">
+	<item id="27511" name="Dread Mask (Material)">
 		<attribute key="weight" value="80" />
 	</item>
 	<item id="27512" name="Obsidian Carapace">
@@ -21121,7 +21146,11 @@
 		<attribute key="slotType" value="ammo" />
 		<attribute key="itemCategory" value="shuriken" />
 	</item>
-	<item id="14526" article="a" name="Iwa Vest" />
+	<item id="14526" article="a" name="Iwa Vest">
+		<attribute key="armor" value="335" />
+		<attribute key="showattributes" value="1" />
+		<attribute key="slotType" value="body" />
+	</item>
 	<item id="7453" article="a" name="Prospector Pants" />
 	<item id="27714" article="a" name="Calça Roxa">
 		<attribute key="description" value="They offer little protection but will at least provide some comfort and warmth." />
@@ -21257,7 +21286,7 @@
 	<item id="11523" article="a" name="Assassin's Medallion" plural="Assassin's Medallions">
 		<attribute key="market" value="1" />
 	</item>
-	<item id="11524" article="a" name="Shadow Hood" plural="Shadow Hoods">
+	<item id="11524" article="a" name="Shadow Hood (Material)" plural="Shadow Hoods (Material)">
 		<attribute key="market" value="1" />
 	</item>
 	<item id="11525" article="a" name="Tinta" plural="Tintas">
@@ -21718,7 +21747,9 @@
 		<attribute key="movable" value="0" />
 		<attribute key="forceSerialize" value="1" />
 	</item>
-	<item id="27996" article="uma" name="Bengala Doce de Natal" />
+	<item id="27996" article="uma" name="Bengala Doce de Natal">
+		<attribute key="description" value="Requisito: nível 1 | Cura: 40 HP/s | Duração: 10 minutos." />
+	</item>
 	<item id="27997" article="um" name="Baú de Presente Natalino">
 		<attribute key="weight" value="8000" />
 		<attribute key="containerSize" value="15" />
@@ -21818,10 +21849,22 @@
 	</item>
 	<item id="28040" article="um" name="Pilar destruído (variante)"  plural="Pilares destruídos (variante)"/>
 	<item id="28041" article="um" name="Peixe Grelhado" plural="Peixes Grelhados">
+		<attribute key="clientid" value="27143" />
+		<attribute key="description" value="Requisito: nível 60 | Cura: 70 HP/s | Duração: 10 minutos." />
+		<attribute key="weight" value="30" />
+		<attribute key="market" value="1" />
 	</item>
 	<item id="28042" article="um" name="Sashimi de Fugu" plural="Sashimis de Fugu">
+		<attribute key="clientid" value="27144" />
+		<attribute key="description" value="Requisito: nível 300 | Cura: 130 HP/s | Duração: 10 minutos." />
+		<attribute key="weight" value="30" />
+		<attribute key="market" value="1" />
 	</item>
 	<item id="28043" article="um" name="Unagi ao Molho" plural="Unagis ao Molho">
+		<attribute key="clientid" value="27145" />
+		<attribute key="description" value="Requisito: nível 100 | Cura: 90 HP/s | Duração: 10 minutos." />
+		<attribute key="weight" value="30" />
+		<attribute key="market" value="1" />
 	</item>
 <item id="28044" article="uma" name="Placa de Pressão de Fogo Levantada (Variante)" plural="Placas de Pressão de Fogo Levantadas (Variante)">
 		<attribute key="description" value="It seems to be a switch." />
@@ -21840,5 +21883,34 @@
 	</item>
 	<item id="28049" article="a" name="Red cloth" plural="Red cloths">
 		<attribute key="market" value="1" />
+	</item>
+	<item id="28100" article="uma" name="Bala Doce" plural="Balas Doces">
+		<attribute key="description" value="Doce do evento de Natal. Use para ganhar mais experiência por um tempo." />
+		<attribute key="weight" value="10" />
+	</item>
+	<item id="28101" article="um" name="Pacote da Cama Natalina">
+		<attribute key="description" value="Use em uma cama vertical da sua house para transformá-la na Cama Natalina." />
+		<attribute key="weight" value="3500" />
+	</item>
+	<item id="28102" article="um" name="Pacote da Banheira Natalina">
+		<attribute key="description" value="Coloque no piso da sua house e use para montar a Banheira Natalina." />
+		<attribute key="weight" value="3500" />
+	</item>
+	<item id="28103" article="um" name="Pacote do Dummy Natalino">
+		<attribute key="description" value="Coloque no piso da sua house e use para montar o Dummy Natalino." />
+		<attribute key="weight" value="3500" />
+	</item>
+	<item id="28104" article="um" name="Pacote do Baú de Presente Natalino">
+		<attribute key="description" value="Coloque no piso da sua house e use para montar o Baú de Presente Natalino." />
+		<attribute key="weight" value="3500" />
+	</item>
+	<item id="28105" article="um" name="Presente Natalino Roxo">
+		<attribute key="description" value="Presente roubado pelos duendes. Clique ou pise para coletar." />
+	</item>
+	<item id="28106" article="um" name="Presente Natalino Verde">
+		<attribute key="description" value="Presente roubado pelos duendes. Clique ou pise para coletar." />
+	</item>
+	<item id="28107" article="um" name="Presente Natalino Vermelho">
+		<attribute key="description" value="Presente roubado pelos duendes. Clique ou pise para coletar." />
 	</item>
 </items>

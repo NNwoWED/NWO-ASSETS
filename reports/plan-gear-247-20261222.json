@@ -1,0 +1,85 @@
+{
+  "card": "https://trello.com/c/hkwuOLJd/247",
+  "purpose": "Itens de Iwagakure e capuz do Ninja. Reaproveitar as aparências existentes sem alterar PNGs, SPR ou mapa.",
+  "items": [
+    {
+      "sid": 27505,
+      "cid": 26620,
+      "previous": "Red Wanderer's Hat",
+      "name": "Red Wanderer's Hat",
+      "slot": "head",
+      "level": 250,
+      "stats": {
+        "armor": 100,
+        "defense": 120
+      },
+      "png": "export/coastal247-20261222/server-27505_client-26620_red-wanderer-s-hat.png",
+      "layout": "32x32, 1 frame",
+      "operation": "Substituir cadastro",
+      "policy": "Remover apenas stackable do DAT e do OTB"
+    },
+    {
+      "sid": 14526,
+      "cid": 13649,
+      "previous": "Iwa Vest",
+      "name": "Iwa Vest",
+      "slot": "body",
+      "level": 150,
+      "stats": {
+        "armor": 335
+      },
+      "png": "export/coastal247-20261222/server-14526_client-13649_iwa-vest.png",
+      "layout": "32x32, 1 frame",
+      "operation": "Substituir cadastro",
+      "policy": "Remover apenas stackable do DAT e do OTB"
+    },
+    {
+      "sid": 27063,
+      "cid": 26178,
+      "previous": "19-117 Helmet",
+      "name": "Dread Mask",
+      "slot": "head",
+      "level": 150,
+      "stats": {
+        "armor": 120
+      },
+      "png": "export/coastal247-20261222/server-27063_client-26178_19-117-helmet.png",
+      "layout": "32x32, 1 frame",
+      "operation": "Usar item reservado",
+      "policy": "Preservar DAT e OTB"
+    },
+    {
+      "sid": 24270,
+      "cid": 23385,
+      "previous": null,
+      "name": "Shadow Hood",
+      "slot": "head",
+      "level": 0,
+      "stats": {
+        "armor": 100
+      },
+      "png": "export/coastal247-20261222/server-24270_client-23385.png",
+      "layout": "32x32, 1 frame",
+      "operation": "Usar item reservado",
+      "policy": "Preservar DAT e OTB"
+    }
+  ],
+  "legacy": [
+    {
+      "sid": 11524,
+      "cid": 10647,
+      "name": "Shadow Hood",
+      "operation": "Distinguir o material empilhável pelo nome e preservar seus atributos e o visual",
+      "png": "export/coastal247-20261222/server-11524_client-10647_shadow-hood.png",
+      "layout": "32x32, 1 frame"
+    },
+    {
+      "sid": 27511,
+      "cid": 26626,
+      "name": "Dread Mask",
+      "operation": "Distinguir o material empilhável pelo nome e preservar seus atributos e o visual",
+      "png": "export/coastal247-20261222/server-27511_client-26626_dread-mask.png",
+      "layout": "32x32, 1 frame"
+    }
+  ]
+}

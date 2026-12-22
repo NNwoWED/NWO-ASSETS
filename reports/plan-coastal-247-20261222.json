@@ -1,0 +1,78 @@
+{
+  "card": "https://trello.com/c/hkwuOLJd/247",
+  "purpose": "Coastal Set para os quatro Swordsmen",
+  "items": [
+    {
+      "sid": 27056,
+      "cid": 26171,
+      "previous": "19-110 Helmet",
+      "name": "Coastal Hat",
+      "slot": "head",
+      "level": 60,
+      "stats": {
+        "armor": 60
+      },
+      "png": "export/coastal247-20261222/server-27056_client-26171_19-110-helmet.png",
+      "layout": "32x32, 1 frame",
+      "operation": "Usar item reservado para o País das Ondas. Reaproveitar visual, sem importar PNG. Manter DAT/SPR/OTB e mapa."
+    },
+    {
+      "sid": 24231,
+      "cid": 23346,
+      "previous": null,
+      "name": "Coastal Vest",
+      "slot": "body",
+      "level": 60,
+      "stats": {
+        "armor": 150
+      },
+      "png": "export/coastal247-20261222/server-24231_client-23346.png",
+      "layout": "32x32, 1 frame",
+      "operation": "Usar item reservado para o País das Ondas. Reaproveitar visual, sem importar PNG. Manter DAT/SPR/OTB e mapa."
+    },
+    {
+      "sid": 27054,
+      "cid": 26169,
+      "previous": "19-108 Legs",
+      "name": "Coastal Legs",
+      "slot": "legs",
+      "level": 60,
+      "stats": {
+        "armor": 70
+      },
+      "png": "export/coastal247-20261222/server-27054_client-26169_19-108-legs.png",
+      "layout": "32x32, 1 frame",
+      "operation": "Usar item reservado para o País das Ondas. Reaproveitar visual, sem importar PNG. Manter DAT/SPR/OTB e mapa."
+    },
+    {
+      "sid": 27050,
+      "cid": 26165,
+      "previous": "19-104 Boots",
+      "name": "Coastal Shoes",
+      "slot": "feet",
+      "level": 60,
+      "stats": {
+        "armor": 55,
+        "speed": 5
+      },
+      "png": "export/coastal247-20261222/server-27050_client-26165_19-104-boots.png",
+      "layout": "32x32, 1 frame",
+      "operation": "Usar item reservado para o País das Ondas. Reaproveitar visual, sem importar PNG. Manter DAT/SPR/OTB e mapa."
+    },
+    {
+      "sid": 27061,
+      "cid": 26176,
+      "previous": "19-115 Ring",
+      "name": "Coastal Ring",
+      "slot": "ring",
+      "level": 60,
+      "stats": {
+        "armor": 60,
+        "penetration": 25
+      },
+      "png": "export/coastal247-20261222/server-27061_client-26176_19-115-ring.png",
+      "layout": "32x32, 1 frame",
+      "operation": "Usar item reservado para o País das Ondas. Reaproveitar visual, sem importar PNG. Manter DAT/SPR/OTB e mapa."
+    }
+  ]
+}

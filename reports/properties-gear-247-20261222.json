@@ -1,0 +1,140 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\propriedades-equipamentos-247-20261222.csv",
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261222-063247-871423",
+    "created_at": "2026-12-22T06:33:03.165116-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-063247-871423",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 5016154,
+        "sha256": "DAE66051A52DE8D123B65362562E941BE3333D5C2CA37FF167A1142D2CE74F90"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 579223137,
+        "sha256": "730C1A0F8BA7160C6405FBE978D84769B6A0144007B4632A3AD1F58CCD61BBA8"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1116938,
+        "sha256": "362438BD86F622C9032E82E5FFA1193FD16A43C7B9EA9D47D4366CE63694B23D"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 94353481,
+        "sha256": "B85C245ADA128868CBD15B5C1994200EA3AFD8BB5CCD787E7AF8EC96038E700B"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-063247-871423\\860.rar",
+        "size": 97820196,
+        "sha256": "28EB96C5CCDCFB6FE933A2677DA3D7F718AFF0154F66917BF61454CDCE62DAE6"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-063247-871423\\items.rar",
+        "size": 536686,
+        "sha256": "8D2DA5BCEBEA35166F93BFBAEDE0984BA4B1A198A47B8F08E7AD0297922F0651"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261222-063247-871423\\world.zip",
+        "size": 22497344,
+        "sha256": "6E9115B17FCA25C6DB35502A3D6679968D0EF391D2CDBFE78CAC54C62B1CE892"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "item_count": 2,
+  "items": [
+    {
+      "sequence": 1,
+      "server_id": 27505,
+      "client_id": 26620,
+      "dat": {
+        "before": [
+          "stackable",
+          "pickupable"
+        ],
+        "after": [
+          "pickupable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x000000E0",
+        "after_mask": "0x00000060",
+        "before": [
+          "pickupable",
+          "movable",
+          "stackable"
+        ],
+        "after": [
+          "pickupable",
+          "movable"
+        ]
+      }
+    },
+    {
+      "sequence": 2,
+      "server_id": 14526,
+      "client_id": 13649,
+      "dat": {
+        "before": [
+          "stackable",
+          "pickupable"
+        ],
+        "after": [
+          "pickupable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x000000E0",
+        "after_mask": "0x00000060",
+        "before": [
+          "pickupable",
+          "movable",
+          "stackable"
+        ],
+        "after": [
+          "pickupable",
+          "movable"
+        ]
+      }
+    }
+  ],
+  "transaction_committed": true,
+  "untouched_assets_preserved": true,
+  "final_validation_passed": true,
+  "warnings": [
+    "OTB possui 50 lacunas entre Server IDs"
+  ],
+  "errors": [],
+  "passed": true
+}

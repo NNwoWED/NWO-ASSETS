@@ -1,0 +1,330 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "profile": {
+    "key": "tibia-860-v2-custom-extended",
+    "client_version": 860,
+    "label": "Tibia 8.60 v2 customizado com features OTFI",
+    "dat_signature": "0x4C2C7993",
+    "spr_signature": "0x4C220594",
+    "metadata_reader": 5,
+    "otb_version_hint": "8.60"
+  },
+  "category": "items",
+  "id_kind": "server",
+  "requested_ids": [
+    27056,
+    24231,
+    27054,
+    27050,
+    27061,
+    27063,
+    24270,
+    11524,
+    14526,
+    24348,
+    27505,
+    27511,
+    27782
+  ],
+  "output_dir": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\coastal247-20261222",
+  "exported_count": 13,
+  "exported": [
+    {
+      "requested_id": 27056,
+      "client_id": 26171,
+      "server_ids": [
+        27056
+      ],
+      "name": "19-110 Helmet",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        301558
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\coastal247-20261222\\server-27056_client-26171_19-110-helmet.png",
+      "size": 494,
+      "sha256": "35040497D872FCB172579926FCD11F78AB6AA9A94B5D5C0B453C4FB5E650804C"
+    },
+    {
+      "requested_id": 24231,
+      "client_id": 23346,
+      "server_ids": [
+        24231
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        175064
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\coastal247-20261222\\server-24231_client-23346.png",
+      "size": 585,
+      "sha256": "4CC922C69D7DA3E1F31F4225C4F690E1ACF1D713D30199C3C811B879D78DBE8C"
+    },
+    {
+      "requested_id": 27054,
+      "client_id": 26169,
+      "server_ids": [
+        27054
+      ],
+      "name": "19-108 Legs",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        301556
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\coastal247-20261222\\server-27054_client-26169_19-108-legs.png",
+      "size": 635,
+      "sha256": "936CF38CF60F3AB969BA86C659F1435816D144E8BAECF5C0DE6DB3A6DEE97D5C"
+    },
+    {
+      "requested_id": 27050,
+      "client_id": 26165,
+      "server_ids": [
+        27050
+      ],
+      "name": "19-104 Boots",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        301552
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\coastal247-20261222\\server-27050_client-26165_19-104-boots.png",
+      "size": 442,
+      "sha256": "FD3D451AAB7392D8BA04D3889A3F3F5DDC7E18A8332FD486836B933733F83BBB"
+    },
+    {
+      "requested_id": 27061,
+      "client_id": 26176,
+      "server_ids": [
+        27061
+      ],
+      "name": "19-115 Ring",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        301563
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\coastal247-20261222\\server-27061_client-26176_19-115-ring.png",
+      "size": 312,
+      "sha256": "B23A5DB720ED68304428479C1A39C4D0CEBDEB792A7D6387CA1D3938E7289965"
+    },
+    {
+      "requested_id": 27063,
+      "client_id": 26178,
+      "server_ids": [
+        27063
+      ],
+      "name": "19-117 Helmet",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        301565
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\coastal247-20261222\\server-27063_client-26178_19-117-helmet.png",
+      "size": 371,
+      "sha256": "0A670C6321A486C69C179332FF6C423AF5C7E5FD73A9BE4643A506EC136AC0CF"
+    },
+    {
+      "requested_id": 24270,
+      "client_id": 23385,
+      "server_ids": [
+        24270
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        210310
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\coastal247-20261222\\server-24270_client-23385.png",
+      "size": 458,
+      "sha256": "D6F7817ED17BB81148FC3DAC3712A3DD5F97A00ADC512FE5C320E234F1ED22E1"
+    },
+    {
+      "requested_id": 11524,
+      "client_id": 10647,
+      "server_ids": [
+        11524
+      ],
+      "name": "Shadow Hood",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        330438
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\coastal247-20261222\\server-11524_client-10647_shadow-hood.png",
+      "size": 409,
+      "sha256": "6EBF8B94E0B0D7C53092824B6512DA3E637FF87A535578E42420F5A1FE2D6BB0"
+    },
+    {
+      "requested_id": 14526,
+      "client_id": 13649,
+      "server_ids": [
+        14526
+      ],
+      "name": "Iwa Vest",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        213091
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\coastal247-20261222\\server-14526_client-13649_iwa-vest.png",
+      "size": 495,
+      "sha256": "B9B43F2CFC5CACC36E16E0CE27A31311DF7E5707864DC0885769940C67E19C44"
+    },
+    {
+      "requested_id": 24348,
+      "client_id": 23463,
+      "server_ids": [
+        24348
+      ],
+      "name": "Iwa Vest",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        213058
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\coastal247-20261222\\server-24348_client-23463_iwa-vest.png",
+      "size": 477,
+      "sha256": "F987C62D806D28BFE05558E86A71D6E3D7F77EC752F506FAF5384E4433B1C2E1"
+    },
+    {
+      "requested_id": 27505,
+      "client_id": 26620,
+      "server_ids": [
+        27505
+      ],
+      "name": "Red Wanderer's Hat",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        313778
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\coastal247-20261222\\server-27505_client-26620_red-wanderer-s-hat.png",
+      "size": 524,
+      "sha256": "67D0DF353A40B4BFF9E4C3D5A30BBD1AEBA2A05965E90B853F8775BBB838EA8E"
+    },
+    {
+      "requested_id": 27511,
+      "client_id": 26626,
+      "server_ids": [
+        27511
+      ],
+      "name": "Dread Mask",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        313784
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\coastal247-20261222\\server-27511_client-26626_dread-mask.png",
+      "size": 455,
+      "sha256": "0858F62742984AF6D98B8CC0C1343971B0E95DAD63F5F6BAB65D00ECCAFBC6DD"
+    },
+    {
+      "requested_id": 27782,
+      "client_id": 26897,
+      "server_ids": [
+        27782
+      ],
+      "name": "Wanderer's Hat",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        337140
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\coastal247-20261222\\server-27782_client-26897_wanderer-s-hat.png",
+      "size": 540,
+      "sha256": "74D42B1D47A5B5FF9F7AE5DCD5F3093E0FFA612074A610FE401CA96DEEDF6076"
+    }
+  ],
+  "sources": {
+    "dat": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat",
+      "sha256": "85A7049DC55A78A5420F51D77E6F46E129D21D3C352BC133F9F2219CDFDD449C"
+    },
+    "spr": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr",
+      "sha256": "38ACCD71138A5269AB9771023ED65CD937A3E5D67444729D9904F1AF127B249C"
+    }
+  },
+  "passed": true
+}

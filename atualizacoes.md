@@ -1,5 +1,11 @@
 # Atualizacoes
 
+## 22/12/2026 — Coastal Set e equipamentos do card #247
+
+- Coastal Hat 27056/26171, Vest 24231/23346, Legs 27054/26169, Shoes 27050/26165 e Ring 27061/26176 (SID/CID) receberam nomes e atributos em `assets/items/items.xml`. Dread Mask 27063/26178 e Shadow Hood 24270/23385 usam as aparências existentes. Os materiais 27511 e 11524 foram diferenciados pelo nome.
+- Red Wanderer's Hat 27505/26620 e Iwa Vest 14526/13649 passaram a equipamentos individuais. A única propriedade alterada no DAT e no OTB foi a retirada de `stackable`. Preservados o Iwa Vest 24348, o SPR e o mapa. Versão `20261222-063247-871423` e manifesto em `importados/equipamentos-247-20261222/propriedades-equipamentos-247-20261222.csv`.
+- Conferidos 13 PNGs antes e depois e os 37 destinos da sincronização, incluindo servidor, PC, mobile, RME e Studio. Arquivos compactados testados e referência do RME verificada. Relatórios em `reports/properties-gear-247-20261222.json`, `reports/sync-runtime-gear-247-20261222.json` e `reports/validation-final-gear-247-20261222.json`. As 50 lacunas de SIDs já existiam na validação inicial.
+
 ## 22/12/2026 — Golden Stinger da Bee Dungeon (#246)
 
 - Atualizados somente os nomes e atributos de oito equipamentos em `assets/items/items.xml`. Pares SID/CID do elmo 28006/27121, colete 28002/27117, calças 28007/27122, botas 28003/27118, luvas 28004/27119, lâmina 27988/27103, amuleto 28001/27116 e anel 28008/27123. Capuz 28005/27120 reservado. As aparências de 15/12 foram reaproveitadas sem alterações em DAT, SPR, OTB ou mapa.
