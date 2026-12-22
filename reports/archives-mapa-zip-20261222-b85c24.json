@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "version": "20261222-055517-253796",
+  "previousZip": "534A86429BDBB3FFD483DE7118474FC8B00FE99E0B70F04F3F5D298445098207",
+  "archives": [
+    {
+      "file": "Server-Data-Nwo\\data\\world\\mapanovo.zip",
+      "sha256": "205C9DB0C06686D7E25F469644B3C9D23127A901717628A88BD86F11B1BC36EE",
+      "size": 22497344,
+      "crc32": 1289159804,
+      "content": "B85C245ADA128868CBD15B5C1994200EA3AFD8BB5CCD787E7AF8EC96038E700B"
+    },
+    {
+      "file": "NWO-ASSETS\\assets\\world\\mapanovo.zip",
+      "sha256": "205C9DB0C06686D7E25F469644B3C9D23127A901717628A88BD86F11B1BC36EE",
+      "size": 22497344,
+      "crc32": 1289159804,
+      "content": "B85C245ADA128868CBD15B5C1994200EA3AFD8BB5CCD787E7AF8EC96038E700B"
+    },
+    {
+      "file": "NWO-STUDIO\\assets\\world\\mapanovo.zip",
+      "sha256": "205C9DB0C06686D7E25F469644B3C9D23127A901717628A88BD86F11B1BC36EE",
+      "size": 22497344,
+      "crc32": 1289159804,
+      "content": "B85C245ADA128868CBD15B5C1994200EA3AFD8BB5CCD787E7AF8EC96038E700B"
+    }
+  ],
+  "checked": "2026-12-22T06:08:36.669930-03:00",
+  "studio_rar": {
+    "name": "mapanovo.rar",
+    "entries": [
+      "mapanovo.otbm"
+    ],
+    "sha256": "73C83A36DEF5790286D0B5EA113E26AF158E7A42D8468D30E18295CE87724459",
+    "content": "B85C245ADA128868CBD15B5C1994200EA3AFD8BB5CCD787E7AF8EC96038E700B"
+  },
+  "runtime_destinations_verified": 37,
+  "client_archives_match": true,
+  "rme_check": true
+}

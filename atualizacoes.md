@@ -879,3 +879,9 @@ Versão anterior à edição `20261204-013952-092559`. Resultado em [relatório 
 
 - Os quatro itens receberam os valores aprovados de `absorbPercentAll` e descrições correspondentes: Hood (SID/CID 24293/23408) 4→2%, Armor (24294/23409) 5→3%, Legs (24295/23410) 3→2% e Boots (24296/23411) 3→1%. Total de 15% para 8%.
 - Validações profundas inicial e final sem erros ou avisos, 37 destinos conferidos e referência SPR do RME aprovada. DAT, SPR, OTB, mapa e os cinco OTML canônicos tiveram hashes preservados. Relatórios `reports/validation-before-mist-survivor-protect-20261221.json`, `reports/validation-final-mist-survivor-protect-20261221.json`, `reports/verify-mist-survivor-protect-20261221.json` e `reports/sync-runtime-mist-survivor-protect-20261221.json`.
+
+## 22/12/2026 — Mapa de Iwagakure e decoração de Natal
+
+- O pacote do servidor acompanha o cadastro de 69 casas de Iwagakure e duas posições de decoração natalina. Os três ZIPs do servidor, NWO-ASSETS e NWO-STUDIO contêm somente o mapa oficial, com SHA-256 do OTBM `B85C245ADA128868CBD15B5C1994200EA3AFD8BB5CCD787E7AF8EC96038E700B` e do ZIP `205C9DB0C06686D7E25F469644B3C9D23127A901717628A88BD86F11B1BC36EE`.
+- Os 231 cadastros de casas conferem com as respectivas áreas caminháveis. O mapa usa 10.634 IDs distintos de itens, todos presentes no OTB. Nenhum pertence à faixa de 50 IDs livres apontada na validação.
+- Backup `20261222-055517-253796`. A validação profunda, o RAR do mapa do Studio e a referência SPR do RME passaram na conferência. Os relatórios estão em `reports/archives-mapa-zip-20261222-b85c24.json` e `reports/validation-final-mapa-zip-20261222-b85c24.json`.
