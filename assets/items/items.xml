@@ -21679,9 +21679,9 @@
 	<item id="27984" article="a" name="Wall" />
 	<item id="27985" article="a" name="Wall" />
 	<item id="27987" article="um" name="Pilar da Colmeia" />
-	<item id="27988" article="uma" name="Lâmina da Colmeia">
-		<attribute key="attack" value="1000" />
-		<attribute key="penetration" value="700" />
+	<item id="27988" article="the" name="Death Stinger">
+		<attribute key="attack" value="1300" />
+		<attribute key="penetration" value="1100" />
 		<attribute key="slotType" value="left-hand" />
 		<attribute key="classe" value="0" />
 		<attribute key="market" value="1" />
@@ -21733,28 +21733,49 @@
 	<item id="28000" article="um" name="Presente Natalino Vermelho">
 		<attribute key="weight" value="600" />
 	</item>
-	<item id="28001" article="um" name="Amuleto da Colmeia">
+	<item id="28001" article="a" name="Golden Stinger Amulet">
+		<attribute key="attack" value="350" />
+		<attribute key="penetration" value="250" />
 		<attribute key="slotType" value="necklace" />
 	</item>
-	<item id="28002" article="uma" name="Armadura da Colmeia">
+	<item id="28002" article="a" name="Golden Stinger Vest">
+		<attribute key="armor" value="400" />
+		<attribute key="attack" value="400" />
+		<attribute key="defense" value="30" />
+		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="body" />
 	</item>
-	<item id="28003" article="umas" name="Botas da Colmeia">
+	<item id="28003" article="the" name="Golden Stinger Boots">
+		<attribute key="attack" value="150" />
+		<attribute key="defense" value="30" />
+		<attribute key="speed" value="25" />
+		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="feet" />
 	</item>
-	<item id="28004" article="umas" name="Luvas da Colmeia">
+	<item id="28004" article="the" name="Fatal Sting">
+		<attribute key="attack" value="1200" />
+		<attribute key="penetration" value="1000" />
 		<attribute key="slotType" value="right-hand" />
 	</item>
 	<item id="28005" article="um" name="Capuz da Colmeia">
 		<attribute key="slotType" value="head" />
 	</item>
-	<item id="28006" article="um" name="Elmo da Colmeia">
+	<item id="28006" article="a" name="Golden Stinger Helmet">
+		<attribute key="armor" value="200" />
+		<attribute key="attack" value="200" />
+		<attribute key="defense" value="30" />
+		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="head" />
 	</item>
-	<item id="28007" article="umas" name="Calças da Colmeia">
+	<item id="28007" article="the" name="Golden Stinger Legs">
+		<attribute key="armor" value="250" />
+		<attribute key="attack" value="250" />
+		<attribute key="defense" value="30" />
+		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="legs" />
 	</item>
-	<item id="28008" article="um" name="Anel da Colmeia">
+	<item id="28008" article="a" name="Golden Ring">
+		<attribute key="attack" value="350" />
 		<attribute key="slotType" value="ring" />
 	</item>
 	<item id="28009" name="Pegadas na Neve - Diagonal" />

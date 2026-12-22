@@ -1,0 +1,122 @@
+{
+  "card": "https://trello.com/c/79S6tkgd/246",
+  "operation": "Substituir nomes e atributos no XML dos equipamentos já importados. Nenhuma alteração em DAT, SPR, OTB, OTBM ou PNG.",
+  "purpose": "Recompensa final da Bee Dungeon em teste. 1% independente por peça por rodada, nível 450.",
+  "xml_sha": "99F10BB2A8938657449B87815E316B0CF3A3619201D42F245C789B5AF3C0BA8B",
+  "otb_sha": "17F7B5CD69888A4E44B84FACDB3F250CE0C8A0D189FA52FD428CAE934585A4FB",
+  "map_sha": "B85C245ADA128868CBD15B5C1994200EA3AFD8BB5CCD787E7AF8EC96038E700B",
+  "items": [
+    {
+      "sid": 28006,
+      "cid": 27121,
+      "name": "Golden Stinger Helmet",
+      "previous": "Elmo da Colmeia",
+      "slot": "head",
+      "png": "importados/restante-colmeia-natal-20261215/originais/helmet2.png",
+      "layout": "32x32, 1 frame",
+      "stats": {
+        "armor": 200,
+        "attack": 200,
+        "defense": 30
+      }
+    },
+    {
+      "sid": 28002,
+      "cid": 27117,
+      "name": "Golden Stinger Vest",
+      "previous": "Armadura da Colmeia",
+      "slot": "body",
+      "png": "importados/restante-colmeia-natal-20261215/preparados/armadura-colmeia.png",
+      "layout": "32x32, 1 frame",
+      "stats": {
+        "armor": 400,
+        "attack": 400,
+        "defense": 30
+      }
+    },
+    {
+      "sid": 28007,
+      "cid": 27122,
+      "name": "Golden Stinger Legs",
+      "previous": "Calças da Colmeia",
+      "slot": "legs",
+      "png": "importados/restante-colmeia-natal-20261215/originais/legs.png",
+      "layout": "32x32, 1 frame",
+      "stats": {
+        "armor": 250,
+        "attack": 250,
+        "defense": 30
+      }
+    },
+    {
+      "sid": 28003,
+      "cid": 27118,
+      "name": "Golden Stinger Boots",
+      "previous": "Botas da Colmeia",
+      "slot": "feet",
+      "png": "importados/restante-colmeia-natal-20261215/originais/boots.png",
+      "layout": "32x32, 1 frame",
+      "stats": {
+        "attack": 150,
+        "defense": 30,
+        "speed": 25
+      }
+    },
+    {
+      "sid": 28004,
+      "cid": 27119,
+      "name": "Fatal Sting",
+      "previous": "Luvas da Colmeia",
+      "slot": "right-hand",
+      "png": "importados/restante-colmeia-natal-20261215/originais/gloves.png",
+      "layout": "32x32, 1 frame",
+      "stats": {
+        "attack": 1200,
+        "penetration": 1000
+      }
+    },
+    {
+      "sid": 27988,
+      "cid": 27103,
+      "name": "Death Stinger",
+      "previous": "Lâmina da Colmeia",
+      "slot": "left-hand",
+      "png": "importados/pilar-colmeia-arma-20261215/originais/kunai.png",
+      "layout": "32x32, 1 frame",
+      "stats": {
+        "attack": 1300,
+        "penetration": 1100
+      }
+    },
+    {
+      "sid": 28001,
+      "cid": 27116,
+      "name": "Golden Stinger Amulet",
+      "previous": "Amuleto da Colmeia",
+      "slot": "necklace",
+      "png": "importados/restante-colmeia-natal-20261215/originais/amulet.png",
+      "layout": "32x32, 1 frame",
+      "stats": {
+        "attack": 350,
+        "penetration": 250
+      }
+    },
+    {
+      "sid": 28008,
+      "cid": 27123,
+      "name": "Golden Ring",
+      "previous": "Anel da Colmeia",
+      "slot": "ring",
+      "png": "importados/restante-colmeia-natal-20261215/originais/ring.png",
+      "layout": "32x32, 1 frame",
+      "stats": {
+        "attack": 350
+      }
+    }
+  ],
+  "reserved": {
+    "sid": 28005,
+    "cid": 27120,
+    "name": "Capuz da Colmeia"
+  }
+}

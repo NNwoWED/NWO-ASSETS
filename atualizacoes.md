@@ -1,5 +1,11 @@
 # Atualizacoes
 
+## 22/12/2026 — Golden Stinger da Bee Dungeon (#246)
+
+- Atualizados somente os nomes e atributos de oito equipamentos em `assets/items/items.xml`. Pares SID/CID do elmo 28006/27121, colete 28002/27117, calças 28007/27122, botas 28003/27118, luvas 28004/27119, lâmina 27988/27103, amuleto 28001/27116 e anel 28008/27123. Capuz 28005/27120 reservado. As aparências de 15/12 foram reaproveitadas sem alterações em DAT, SPR, OTB ou mapa.
+- No servidor de testes, cada peça tem chance independente de 1% por rodada da recompensa final. Nível 450 para equipar. Oito peças com 100% dos atributos somam 4.200 de Attack no +0 e 10.600 no +8.
+- Validação profunda sem erros. Mantido o aviso anterior de 50 lacunas entre IDs do OTB. A sincronização atualizou o XML do servidor, do RME e do Studio, validou os pacotes e conferiu 37 destinos. Referência do RME aprovada. Relatórios em `reports/{plan,validation-before,validation-xml,sync-runtime,validation-final}-golden-stinger-246-20261222.json`.
+
 ## 21/12/2026 — Mapa das 19h07 e minimapas de Iwagakure
 
 - Os ZIPs de distribuição do servidor e do Studio foram atualizados pelo NWO-ASSETS. Os três ZIPs e o RAR do Studio contêm somente mapanovo.otbm e conferem com o mapa oficial de SHA-256 81ca26c2f42b268f5321e3b9cbb947ef7aca77dd142c1be36ef3b9b5875770f9. Nenhum OTBM ou XML foi editado.
