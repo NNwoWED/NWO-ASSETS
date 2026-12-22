@@ -108,14 +108,32 @@
 	<spawn centerx="383" centery="456" centerz="2" radius="1">
 		<monster name="Enraged Monk" x="0" y="0" z="2" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="830" centery="679" centerz="2" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="2" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="834" centery="680" centerz="2" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="2" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="836" centery="681" centerz="2" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="2" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="941" centery="681" centerz="2" radius="1">
 		<monster name="Iwagane Samurai" x="0" y="0" z="2" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="827" centery="682" centerz="2" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="2" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="831" centery="682" centerz="2" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="2" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="952" centery="682" centerz="2" radius="1">
 		<monster name="Iwagane Monk" x="0" y="0" z="2" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="950" centery="683" centerz="2" radius="1">
 		<monster name="Iwagane Samurai" x="0" y="0" z="2" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="829" centery="685" centerz="2" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="2" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="943" centery="685" centerz="2" radius="1">
 		<monster name="Iwagane Monk" x="0" y="0" z="2" spawntime="60" direction="2" />
@@ -125,6 +143,12 @@
 	</spawn>
 	<spawn centerx="948" centery="686" centerz="2" radius="1">
 		<monster name="Iwagane Samurai" x="0" y="0" z="2" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="830" centery="687" centerz="2" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="2" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="834" centery="687" centerz="2" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="2" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="938" centery="688" centerz="2" radius="1">
 		<monster name="Iwagane Samurai" x="0" y="0" z="2" spawntime="60" direction="2" />
@@ -137,6 +161,27 @@
 	</spawn>
 	<spawn centerx="947" centery="690" centerz="2" radius="1">
 		<monster name="Iwagane Samurai" x="0" y="0" z="2" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="920" centery="727" centerz="2" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="2" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="914" centery="728" centerz="2" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="2" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="916" centery="728" centerz="2" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="2" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="924" centery="730" centerz="2" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="2" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="915" centery="732" centerz="2" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="2" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="919" centery="733" centerz="2" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="2" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="922" centery="734" centerz="2" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="2" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="2330" centery="738" centerz="2" radius="1">
 		<monster name="Ninja Assassin" x="0" y="0" z="2" spawntime="60" direction="2" />
@@ -657,8 +702,14 @@
 	<spawn centerx="2183" centery="673" centerz="3" radius="1">
 		<monster name="Water Shinobi" x="0" y="0" z="3" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="833" centery="682" centerz="3" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="3" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="949" centery="682" centerz="3" radius="1">
 		<monster name="Iwagane Samurai" x="0" y="0" z="3" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="830" centery="684" centerz="3" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="3" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="945" centery="684" centerz="3" radius="1">
 		<monster name="Iwagane Monk" x="0" y="0" z="3" spawntime="60" direction="2" />
@@ -689,6 +740,21 @@
 	</spawn>
 	<spawn centerx="908" centery="708" centerz="3" radius="1">
 		<monster name="Iwagane Samurai" x="0" y="0" z="3" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="916" centery="728" centerz="3" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="3" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="922" centery="728" centerz="3" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="3" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="918" centery="731" centerz="3" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="3" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="916" centery="733" centerz="3" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="3" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="922" centery="733" centerz="3" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="3" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="2342" centery="739" centerz="3" radius="1">
 		<monster name="Ninja Assassin" x="0" y="0" z="3" spawntime="60" direction="2" />
@@ -1670,14 +1736,14 @@
 	<spawn centerx="418" centery="300" centerz="4" radius="1">
 		<monster name="Earth Monk" x="0" y="0" z="4" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="473" centery="300" centerz="4" radius="1">
+		<monster name="Enraged Monk" x="0" y="0" z="4" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="415" centery="301" centerz="4" radius="1">
 		<monster name="Enraged Monk" x="0" y="0" z="4" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="471" centery="301" centerz="4" radius="1">
 		<monster name="Earth Monk" x="0" y="0" z="4" spawntime="60" direction="2" />
-	</spawn>
-	<spawn centerx="473" centery="300" centerz="4" radius="1">
-		<monster name="Enraged Monk" x="0" y="0" z="4" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="477" centery="302" centerz="4" radius="1">
 		<monster name="Earth Monk" x="0" y="0" z="4" spawntime="60" direction="2" />
@@ -2165,6 +2231,9 @@
 	<spawn centerx="2152" centery="675" centerz="4" radius="1">
 		<monster name="Water Shinobi" x="0" y="0" z="4" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="830" centery="677" centerz="4" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="4" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="2136" centery="677" centerz="4" radius="1">
 		<monster name="Water Assassin" x="0" y="0" z="4" spawntime="60" direction="2" />
 	</spawn>
@@ -2179,6 +2248,9 @@
 	</spawn>
 	<spawn centerx="2137" centery="680" centerz="4" radius="1">
 		<monster name="Water Shinobi" x="0" y="0" z="4" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="832" centery="681" centerz="4" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="4" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="2147" centery="681" centerz="4" radius="1">
 		<monster name="Water Assassin" x="0" y="0" z="4" spawntime="60" direction="2" />
@@ -2198,11 +2270,20 @@
 	<spawn centerx="950" centery="682" centerz="4" radius="1">
 		<monster name="Iwagane Samurai" x="0" y="0" z="4" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="827" centery="683" centerz="4" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="4" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="835" centery="683" centerz="4" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="4" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="2154" centery="683" centerz="4" radius="1">
 		<monster name="Water Assassin" x="0" y="0" z="4" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="939" centery="685" centerz="4" radius="1">
 		<monster name="Iwagane Samurai" x="0" y="0" z="4" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="832" centery="686" centerz="4" radius="1">
+		<monster name="Iwagane Monk" x="0" y="0" z="4" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="946" centery="686" centerz="4" radius="1">
 		<monster name="Iwagane Samurai" x="0" y="0" z="4" spawntime="60" direction="2" />
@@ -9922,9 +10003,6 @@
 	<spawn centerx="721" centery="576" centerz="6" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
-	<spawn centerx="1021" centery="577" centerz="6" radius="1">
-		<monster name="Ancient Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
-	</spawn>
 	<spawn centerx="1034" centery="576" centerz="6" radius="1">
 		<monster name="Ancient Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -9947,6 +10025,9 @@
 		<monster name="Chakra Golem" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1016" centery="577" centerz="6" radius="1">
+		<monster name="Ancient Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1021" centery="577" centerz="6" radius="1">
 		<monster name="Ancient Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1588" centery="577" centerz="6" radius="1">
@@ -16017,11 +16098,11 @@
 	<spawn centerx="863" centery="281" centerz="7" radius="1">
 		<monster name="Doton Soldier" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
-	<spawn centerx="670" centery="283" centerz="7" radius="1">
-		<monster name="Dirt Pugilist" x="0" y="0" z="7" spawntime="60" direction="2" />
-	</spawn>
 	<spawn centerx="1824" centery="282" centerz="7" radius="1">
 		<monster name="Concentrate Monk" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="670" centery="283" centerz="7" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="707" centery="283" centerz="7" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="7" spawntime="60" direction="2" />
@@ -17987,9 +18068,6 @@
 	<spawn centerx="553" centery="504" centerz="7" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
-	<spawn centerx="653" centery="505" centerz="7" radius="1">
-		<monster name="Chakra Golem" x="0" y="0" z="7" spawntime="60" direction="2" />
-	</spawn>
 	<spawn centerx="733" centery="504" centerz="7" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
@@ -18003,6 +18081,9 @@
 		<monster name="Gorila" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="422" centery="505" centerz="7" radius="1">
+		<monster name="Chakra Golem" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="653" centery="505" centerz="7" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="692" centery="505" centerz="7" radius="1">

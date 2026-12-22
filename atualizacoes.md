@@ -1,5 +1,12 @@
 # Atualizacoes
 
+## 22/12/2026 — O Caminho Silencioso e Iwagane Monk
+
+- No andar 8 de O Caminho Silencioso, 1.304 posições entre x 2716 e 2780, y 811 e 842 deixaram de ser zona de proteção e mantiveram a marcação de PvP. Os pisos e itens foram preservados.
+- Iwagakure recebeu 27 novos pontos de Iwagane Monk, com reaparecimento em 60 segundos. São 15 no andar 2, sete no andar 3 e cinco no andar 4. A auditoria confirmou que estão livres de bloqueios e duplicações. Nenhum ponto anterior foi removido.
+- O servidor, o NWO-ASSETS e o Studio compartilham o ZIP de SHA-256 `AE77DF693121116AF69F0EA6B83C7CDCA6F4A888583692AFCA8939EC1F6CCAD0` e o XML de spawns de SHA-256 `9799107DA41C2AF0E65EA149AF6A580DCE940B97FA8CB99975F3D50B96E5F397`. O ZIP e o RAR do Studio contêm somente `mapanovo.otbm`, de SHA-256 `836CB030A4DFF4EE37BE0E7ECEDF14331BB0704A66D1ED2BA3B0C69A40164153`.
+- Versão de recuperação `20261222-183951-969578` testada e 37 destinos conferidos. Verificação do SPR no RME aprovada. Validação profunda sem erros, com o aviso anterior de 50 lacunas entre IDs no OTB. Relatórios em `reports/*-mapa-spawns-20261222-836cb0.json`.
+
 ## 22/12/2026 — Armas de Kirigakure e Iwagakure
 
 - Ajustados o ataque e a penetração da Mist Assassin Gloves (24300) para 1.250 e 850, da Chakra Mist Sword (24289) para 1.200 e 860 e da Iwa Gloves (24345) para 1.500 e 1.100. A Iwa Gloves passa a exigir nível 450 para equipar no servidor.
