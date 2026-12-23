@@ -1,5 +1,12 @@
 # Atualizacoes
 
+## 23/12/2026 — Ajustes de PvP e itens do mapa
+
+- O mapa do servidor recebeu a marcação PvP em 4.490 posições dos andares 2 a 7 na região da dungeon do Boneco de Neve, entre x 873 e 933, y 2580 e 2632. As zonas de proteção e os vínculos das casas foram preservados.
+- Houve ajustes de itens em outras 24 posições. No andar 6 foram retirados uma árvore, um presente e duas pilhas de presentes entre x 1255 e 1257, y 825 e 826. Os demais ajustes ficam nos andares 8 e 9, entre x 905 e 916, y 571 e 598. Os XMLs, inclusive o de spawns, permaneceram iguais aos da publicação anterior.
+- O servidor, o NWO-ASSETS e o Studio compartilham o ZIP de SHA-256 `38B6DF235C14B4B416790A2AAB556C4E695CAA887C6293363F8AC45B1E89F6A7`. O ZIP e o RAR do Studio contêm apenas `mapanovo.otbm`, de SHA-256 `FB811FC61E02B0B013189BBB3A5CEBA265EA99F3225E6A7E7D4E0F9193BB1D83`.
+- Versão de recuperação `20261223-134904-720000` testada e 37 destinos conferidos. Verificação do SPR no RME aprovada. Validação profunda sem erros, com o aviso anterior de 50 lacunas entre IDs no OTB. Relatórios em `reports/*-mapa-20261223-fb811f.json`.
+
 ## 22/12/2026 — O Caminho Silencioso e Iwagane Monk
 
 - No andar 8 de O Caminho Silencioso, 1.304 posições entre x 2716 e 2780, y 811 e 842 deixaram de ser zona de proteção e mantiveram a marcação de PvP. Os pisos e itens foram preservados.
