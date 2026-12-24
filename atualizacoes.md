@@ -1,5 +1,11 @@
 # Atualizacoes
 
+## 24/12/2026 — Destaque de 19 materiais de loot
+
+- Em `assets/items/items.xml`, receberam `very_rare` os itens 11469, 11515, 11517, 11519, 11521, 11523, 14487, 27510, 27512, 27782, 28108 e 28109. Receberam `rare` os itens 14507, 27504, 27506, 27509, 28033, 28039 e 28049.
+- Alteração exclusiva de classificação visual, sem alteração em chance, equipamento, DAT, SPR, OTB ou mapa. Os materiais passam a ter destaque na mochila e confirmação de venda nos NPCs que os compram.
+- Validação profunda sem erros, preservando o aviso anterior de 50 lacunas no OTB. Sincronização, compactados e referência SPR do RME conferidos. Relatórios em `reports/*drop-rarity-20261224-011259.json`.
+
 ## 24/12/2026 — Queimadura do vulcão
 
 - A outfit 1592 usa as sprites 357971–358121 para sobrepor as chamas ao jogador. A folha de 256×704 reúne norte, leste, sul e oeste em células de 64×64. Direita e esquerda são idênticas nos arquivos recebidos. O DAT contém um grupo Idle de 11 quadros de 100 ms com `animateAlways` ativo e deslocamento (0, 0).

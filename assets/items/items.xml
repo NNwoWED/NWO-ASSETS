@@ -13575,6 +13575,7 @@
 	<item id="11469" article="a" name="Asa de Abelha">
 		<attribute key="description" value="Uma asa que preserva o aroma da colmeia." />
 		<attribute key="weight" value="30" />
+		<attribute key="dropRarity" value="very_rare" />
 	</item>
 	<item id="11470" article="a" name="Biju Gobi">
 		<attribute key="description" value="Essa pergaminho possui poder de uma Biju!" />
@@ -16708,6 +16709,7 @@
 	<item id="14486" article="a" name="Black boar coat" />
 	<item id="14487" article="a" name="Earth core" plural="Earth cores">
 		<attribute key="market" value="1" />
+		<attribute key="dropRarity" value="very_rare" />
 	</item>
 	<item id="14488" article="a" name="Shark tooth" plural="Shark teeth">
 		<attribute key="market" value="1" />
@@ -16759,6 +16761,7 @@
 	<item id="14506" article="a" name="Cursed pickaxe"/>
 	<item id="14507" article="a" name="Fragment of a storm" plural="Fragments of a storm">
 		<attribute key="market" value="1" />
+		<attribute key="dropRarity" value="rare" />
 	</item>
 	<item id="14508" article="a" name="Ticket NNG Founder Aura" plural="Tickets NNG Founder Aura"/>
 	<item id="14426" article="a" name="Battle Pass Ticket"/>
@@ -20940,6 +20943,7 @@
 	</item>
 	<item id="27504" name="Earthbound Staff">
 		<attribute key="weight" value="80" />
+		<attribute key="dropRarity" value="rare" />
 	</item>
 	<item id="27505" name="Red Wanderer's Hat">
 		<attribute key="weight" value="80" />
@@ -20950,6 +20954,7 @@
 	</item>
 	<item id="27506" name="Lizard Claw">
 		<attribute key="weight" value="80" />
+		<attribute key="dropRarity" value="rare" />
 	</item>
 	<item id="27507" name="Magma Fragment">
 		<attribute key="weight" value="80" />
@@ -20959,15 +20964,18 @@
 	</item>
 	<item id="27509" name="Volcanic Core">
 		<attribute key="weight" value="80" />
+		<attribute key="dropRarity" value="rare" />
 	</item>
 	<item id="27510" name="Lizard Essence">
 		<attribute key="weight" value="80" />
+		<attribute key="dropRarity" value="very_rare" />
 	</item>
 	<item id="27511" name="Dread Mask (Material)">
 		<attribute key="weight" value="80" />
 	</item>
 	<item id="27512" name="Obsidian Carapace">
 		<attribute key="weight" value="80" />
+		<attribute key="dropRarity" value="very_rare" />
 	</item>
 <item id="27538" article="a" name="Carpet" />
 <item id="27539" article="a" name="Carpet" />
@@ -21258,30 +21266,35 @@
 	<!-- Mist craft materials and regional teleport components -->
 	<item id="11515" article="a" name="Dark Sickle" plural="Dark Sickles">
 		<attribute key="market" value="1" />
+		<attribute key="dropRarity" value="very_rare" />
 	</item>
 	<item id="11516" article="a" name="Broken Dark Sickle" plural="Broken Dark Sickles">
 		<attribute key="market" value="1" />
 	</item>
 	<item id="11517" article="a" name="Assassin Knife" plural="Assassin Knives">
 		<attribute key="market" value="1" />
+		<attribute key="dropRarity" value="very_rare" />
 	</item>
 	<item id="11518" article="a" name="Broken Assassin Knife" plural="Broken Assassin Knives">
 		<attribute key="market" value="1" />
 	</item>
 	<item id="11519" article="a" name="Assassin's Axe" plural="Assassin's Axes">
 		<attribute key="market" value="1" />
+		<attribute key="dropRarity" value="very_rare" />
 	</item>
 	<item id="11520" article="a" name="Broken Assassin's Axe" plural="Broken Assassin's Axes">
 		<attribute key="market" value="1" />
 	</item>
 	<item id="11521" article="a" name="Shadow Dagger" plural="Shadow Daggers">
 		<attribute key="market" value="1" />
+		<attribute key="dropRarity" value="very_rare" />
 	</item>
 	<item id="11522" article="a" name="Broken Shadow Dagger" plural="Broken Shadow Daggers">
 		<attribute key="market" value="1" />
 	</item>
 	<item id="11523" article="a" name="Assassin's Medallion" plural="Assassin's Medallions">
 		<attribute key="market" value="1" />
+		<attribute key="dropRarity" value="very_rare" />
 	</item>
 	<item id="11524" article="a" name="Shadow Hood (Material)" plural="Shadow Hoods (Material)">
 		<attribute key="market" value="1" />
@@ -21431,6 +21444,7 @@
 	</item>
 	<item id="27782" name="Wanderer's Hat">
 		<attribute key="weight" value="80" />
+		<attribute key="dropRarity" value="very_rare" />
 	</item>
 	<item id="27783" article="a" name="Honey Pot" plural="Honey Pots">
 		<attribute key="market" value="1" />
@@ -21825,6 +21839,7 @@
 	<item fromid="28020" toid="28032" name="Poça de Mel" />
 	<item id="28033" article="a" name="Red Piece of Cloth" plural="Red Pieces of Cloth">
 		<attribute key="market" value="1" />
+		<attribute key="dropRarity" value="rare" />
 	</item>
 	<item id="28034" article="a" name="Blue Piece of Cloth" plural="Blue Pieces of Cloth">
 		<attribute key="market" value="1" />
@@ -21843,6 +21858,7 @@
 	</item>
 	<item id="28039" article="um" name="Fragmento de Katana" plural="Fragmentos de Katana">
 		<attribute key="market" value="1" />
+		<attribute key="dropRarity" value="rare" />
 	</item>
 	<item id="28040" article="um" name="Pilar destruído (variante)"  plural="Pilares destruídos (variante)"/>
 	<item id="28041" article="um" name="Peixe Grelhado" plural="Peixes Grelhados">
@@ -21880,6 +21896,7 @@
 	</item>
 	<item id="28049" article="a" name="Red cloth" plural="Red cloths">
 		<attribute key="market" value="1" />
+		<attribute key="dropRarity" value="rare" />
 	</item>
 	<item id="28100" article="uma" name="Bala Doce" plural="Balas Doces">
 		<attribute key="description" value="Doce do evento de Natal. Use para ganhar mais experiência por um tempo." />
@@ -21912,9 +21929,11 @@
 	</item>
 	<item id="28108" article="um" name="Núcleo Vulcânico" plural="Núcleos Vulcânicos">
 		<attribute key="market" value="1" />
+		<attribute key="dropRarity" value="very_rare" />
 	</item>
 	<item id="28109" article="um" name="Ferrão da Rainha" plural="Ferrões da Rainha">
 		<attribute key="market" value="1" />
+		<attribute key="dropRarity" value="very_rare" />
 	</item>
 	<item id="28110" article="a" name="Kakashi's Guizos">
 		<attribute key="description" value="Ative de 25/12/2026 às 10h até 27/12/2026 às 23h59, no horário do servidor. Cada Guizo concede 1 hora de Double XP. O bônus ativado permanece até completar sua duração, mesmo após o prazo." />
