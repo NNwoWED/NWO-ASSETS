@@ -1,5 +1,11 @@
 # Atualizacoes
 
+## 24/12/2026 — Queimadura do vulcão
+
+- A outfit 1592 usa as sprites 357971–358121 para sobrepor as chamas ao jogador. A folha de 256×704 reúne norte, leste, sul e oeste em células de 64×64. Direita e esquerda são idênticas nos arquivos recebidos. O DAT contém um grupo Idle de 11 quadros de 100 ms com `animateAlways` ativo e deslocamento (0, 0).
+- A reexportação reproduziu os pixels e a transparência das quatro direções. OTB, XML, OTML e mapa foram preservados. Validação profunda sem erros e com o aviso anterior de 50 lacunas no OTB. Conferidos os 37 destinos, os arquivos compactados e a referência SPR do RME após o envio.
+- Versão de recuperação `20261224-004059-596899`. PNGs e manifesto em `importados/queimadura-vulcao-20261224/`. Relatórios em `reports/*-queimadura-vulcao-20261224.json`.
+
 ## 23/12/2026 — Guizos de dezembro
 
 - Adicionados Kakashi's Guizos ativo (SID 28110, CID 27157) e vencido (SID 28111, CID 27158). Os PNGs 32×32 e as propriedades foram preservados a partir dos itens 27501 e 27502. O prazo do novo Guizo vai de 25/12/2026 às 10h até 27/12/2026 às 23h59.
