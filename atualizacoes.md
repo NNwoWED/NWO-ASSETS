@@ -1,5 +1,27 @@
 # Atualizacoes
 
+## 24/12/2026 — Cama Natalina ocupada
+
+- O pacote 28101 mantém as camas vazias 27990/27991 na vertical e 28112/28113 na horizontal. Ao dormir, o servidor escolhe a cabeceira pelo sexo do personagem. Ao acordar, as duas partes voltam ao par vazio da mesma orientação.
+- Na vertical, a cabeceira masculina usa SID 27992 e CID 27107, a feminina usa SID 28116 e CID 27163 e a peseira comum usa SID 27993 e CID 27108.
+- Na horizontal, a cabeceira masculina usa SID 28114 e CID 27161, a feminina usa SID 28117 e CID 27164 e a peseira comum usa SID 28115 e CID 27162.
+- A [conferência visual](export/cama-natalina-ocupada-20261224/conferencia.html) usa as dez peças reexportadas do DAT/SPR. Os pixels coincidem com a prévia aprovada. As seis combinações mantêm 41 pixels de contato entre as partes. As simulações cobriram 234 camas em 203 casas, com 468 usos do pacote e 936 verificações do ciclo de IDs.
+- A versão 20261224-040254-610929 precede o alinhamento da cópia operacional com o mapa oficial, que permaneceu intacto. As versões 20261224-040826-648510 e 20261224-040933-925841 precedem a criação das duas cabeceiras e a substituição das quatro peças ocupadas existentes, respectivamente.
+- PNGs e manifestos em `importados/cama-natalina-ocupada-20261224/`. Relatórios em `reports/*cama-natalina-ocupada-20261224.json`. Validação profunda aprovada, com as 50 lacunas preexistentes de IDs no OTB. Sincronização conferida no servidor, PC, mobile, Studio e RME, com envio confirmado do SPR e verificação da referência do RME.
+
+## 24/12/2026 — Peseira da Cama Natalina vertical
+
+- As peseiras vazia (SID 27991, CID 27106) e ocupada (SID 27993, CID 27108) subiram 4 pixels na tela de 64 × 64. A emenda fecha com 41 pixels de contato. O DAT preserva o layout, e o OTB conserva os IDs e as propriedades.
+- A versão 20261224-031503-590528 precede a operação. Os PNGs e o manifesto estão em `importados/cama-natalina-peseira-20261224/`. Os relatórios estão em `reports/*cama-natalina-peseira-20261224.json`.
+- A [prévia aprovada](export/cama-natalina-peseira-20261224/camas-ordem-do-client.html) segue a ordem de desenho do PC e do mobile. Na mesma diagonal, os SQMs são desenhados em ordem crescente de X. Isso corrige o recorte que aparecia na simulação anterior da casa 95 de Sunagakure. As duas peças mantêm a posição horizontal original.
+- Validação profunda aprovada com os mesmos avisos da base. O mapa foi preservado. Sincronização com servidor, PC, mobile, RME e Studio concluída, com referência do SPR do RME verificada.
+
+## 24/12/2026 — Cama Natalina horizontal
+
+- O pacote 28101 agora serve em camas horizontais e verticais. A versão horizontal usa os SIDs 28112–28113 quando vazia e 28114–28115 quando ocupada, com CIDs 27159–27162. Os dois estados usam a mesma arte, conforme a versão vertical.
+- `import-cloned-items` usou as referências 17832, 17833, 17881 e 17882, com versão 20261224-024719-477187. As artes 64 × 64 e o manifesto estão em `importados/cama-natalina-horizontal-20261224/`.
+- Os testes de pixels, a validação profunda, a sincronização para servidor, PC, mobile, RME e Studio e a verificação da referência do SPR do RME passaram. Relatórios em `reports/*cama-natalina-horizontal-20261224.json`. O mapa e a cama vertical foram preservados.
+
 ## 24/12/2026 — Destaque de 19 materiais de loot
 
 - Em `assets/items/items.xml`, receberam `very_rare` os itens 11469, 11515, 11517, 11519, 11521, 11523, 14487, 27510, 27512, 27782, 28108 e 28109. Receberam `rare` os itens 14507, 27504, 27506, 27509, 28033, 28039 e 28049.

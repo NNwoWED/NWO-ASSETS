@@ -1,0 +1,28 @@
+{
+  "passou": true,
+  "html": "camas-ordem-do-client.html",
+  "server_ids": {
+    "27990": 27105,
+    "27991": 27106,
+    "27992": 27107,
+    "27993": 27108,
+    "28112": 27159,
+    "28113": 27160,
+    "28114": 27161,
+    "28115": 27162
+  },
+  "pixels_iguais": true,
+  "estado_ocupado_igual": true,
+  "mapa_oficial_sha256": "6E3373ED220FB5E7AD79DF0F671CA077C9B96EFEE2F2254822C9B637F91BFF23",
+  "casas": 203,
+  "camas": {
+    "vertical": 136,
+    "horizontal": 98
+  },
+  "cliques_simulados_28101": 468,
+  "clientes": [
+    "PC",
+    "mobile"
+  ],
+  "verificacao": "Scripts Lua com API simulada, pontos do mapa e pixels do DAT/SPR. Sem executar o jogo."
+}

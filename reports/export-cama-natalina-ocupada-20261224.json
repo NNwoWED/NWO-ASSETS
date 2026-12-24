@@ -1,0 +1,3311 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "profile": {
+    "key": "tibia-860-v2-custom-extended",
+    "client_version": 860,
+    "label": "Tibia 8.60 v2 customizado com features OTFI",
+    "dat_signature": "0x4C2C7993",
+    "spr_signature": "0x4C220594",
+    "metadata_reader": 5,
+    "otb_version_hint": "8.60"
+  },
+  "category": "items",
+  "id_kind": "server",
+  "requested_ids": [
+    1754,
+    1755,
+    1756,
+    1757,
+    1758,
+    1759,
+    1760,
+    1761,
+    1762,
+    1763,
+    1764,
+    7778,
+    7779,
+    7780,
+    7787,
+    7788,
+    7789,
+    7790,
+    7791,
+    7792,
+    7793,
+    7794,
+    7795,
+    7796,
+    7797,
+    7798,
+    7799,
+    7800,
+    7801,
+    7802,
+    7803,
+    7804,
+    7805,
+    7806,
+    7807,
+    7808,
+    7809,
+    7810,
+    7811,
+    7812,
+    7813,
+    7814,
+    17786,
+    17787,
+    17788,
+    17789,
+    17790,
+    17791,
+    17792,
+    17793,
+    17794,
+    17795,
+    17796,
+    17797,
+    17798,
+    17799,
+    17800,
+    17801,
+    17802,
+    17803,
+    17804,
+    17805,
+    17806,
+    17807,
+    17808,
+    17809,
+    17810,
+    17811,
+    17812,
+    17813,
+    17814,
+    17815,
+    17816,
+    17817,
+    17818,
+    17819,
+    17820,
+    17821,
+    17822,
+    17823,
+    17824,
+    17825,
+    17826,
+    17827,
+    17828,
+    17829,
+    17830,
+    17831,
+    17832,
+    17833,
+    17834,
+    17835,
+    17836,
+    17837,
+    17838,
+    17839,
+    17840,
+    17841,
+    17843,
+    17844,
+    17845,
+    17846,
+    17847,
+    17848,
+    17849,
+    17850,
+    17852,
+    17853,
+    17854,
+    17855,
+    17856,
+    17857,
+    17858,
+    17859,
+    17879,
+    17880,
+    17881,
+    17882,
+    17883,
+    17884,
+    17885,
+    17886,
+    27990,
+    27991,
+    27992,
+    27993,
+    28112,
+    28113,
+    28114,
+    28115
+  ],
+  "output_dir": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias",
+  "exported_count": 130,
+  "exported": [
+    {
+      "requested_id": 1754,
+      "client_id": 2487,
+      "server_ids": [
+        1754
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        129016
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-1754_client-2487_bed.png",
+      "size": 1789,
+      "sha256": "FBD2F71C25C8ECFECC82C55FB7DB99CE79C86889A6FE8E76A00E4205566E5E19"
+    },
+    {
+      "requested_id": 1755,
+      "client_id": 2488,
+      "server_ids": [
+        1755
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        129015
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-1755_client-2488_bed.png",
+      "size": 1689,
+      "sha256": "3256AD9AFDAA5BD29C5B88C130EB519FBFFD92AFBC1B77191DA7A803E8DA20D3"
+    },
+    {
+      "requested_id": 1756,
+      "client_id": 2489,
+      "server_ids": [
+        1756
+      ],
+      "name": "Cot",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        129014
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-1756_client-2489_cot.png",
+      "size": 1963,
+      "sha256": "E5A915DF41157F4A8822F3364B4C86261154F04471FB8D149C37A053B7A93046"
+    },
+    {
+      "requested_id": 1757,
+      "client_id": 2490,
+      "server_ids": [
+        1757
+      ],
+      "name": "Cot",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        129013
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-1757_client-2490_cot.png",
+      "size": 1775,
+      "sha256": "9A7997AA5F1F615391CA10415DD1C86D3FE9D7C10404E39C97FBC9E3D0940DE5"
+    },
+    {
+      "requested_id": 1758,
+      "client_id": 2491,
+      "server_ids": [
+        1758
+      ],
+      "name": "Cot",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        129012
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-1758_client-2491_cot.png",
+      "size": 1993,
+      "sha256": "D8E409F036C2F05C1601AC5A5F57533FAEC408D95B5DCE8F390F7C88F83741AF"
+    },
+    {
+      "requested_id": 1759,
+      "client_id": 2492,
+      "server_ids": [
+        1759
+      ],
+      "name": "Cot",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        129011
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-1759_client-2492_cot.png",
+      "size": 1780,
+      "sha256": "760503789F730233E0E8B50F1B9A1A3A5E9B013E4FCAAEF97FF13078AE9516A8"
+    },
+    {
+      "requested_id": 1760,
+      "client_id": 2493,
+      "server_ids": [
+        1760
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        129010
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-1760_client-2493_bed.png",
+      "size": 1870,
+      "sha256": "52E5F0E310881416B4A841C074A8477AEFDBC1946CCE10E447242146FCE9A496"
+    },
+    {
+      "requested_id": 1761,
+      "client_id": 2494,
+      "server_ids": [
+        1761
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        129009
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-1761_client-2494_bed.png",
+      "size": 1695,
+      "sha256": "1B85F20F2536BD727EA0F7AD383E40A3CDEED1A16D86CB20F9E4032EF0B0780A"
+    },
+    {
+      "requested_id": 1762,
+      "client_id": 2495,
+      "server_ids": [
+        1762
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        800
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-1762_client-2495_bed.png",
+      "size": 2077,
+      "sha256": "53E16CF4262B7A94608E2B53FE5AB5A3A06D993252577BF49012A96D05BE579A"
+    },
+    {
+      "requested_id": 1763,
+      "client_id": 695,
+      "server_ids": [
+        1763
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        801
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-1763_client-695_bed.png",
+      "size": 2013,
+      "sha256": "EC761466E99F68B20043AF5C9F10E1A69379435BCD214AA262566F5E9C08E950"
+    },
+    {
+      "requested_id": 1764,
+      "client_id": 2497,
+      "server_ids": [
+        1764
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        129008
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-1764_client-2497_bed.png",
+      "size": 2126,
+      "sha256": "88637835B7F09ED59150C70BB2AAF2ECB45B10A07DEE240DA64C93AB33F98783"
+    },
+    {
+      "requested_id": 7778,
+      "client_id": 694,
+      "server_ids": [
+        7778
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7579
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7778_client-694_bed.png",
+      "size": 2109,
+      "sha256": "E992FBEEB3CB677DB4F4C3989FECB5EA6B63D9CD9F3DF56A74F8F78FD62191A7"
+    },
+    {
+      "requested_id": 7779,
+      "client_id": 696,
+      "server_ids": [
+        7779
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7580
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7779_client-696_bed.png",
+      "size": 2150,
+      "sha256": "A700056BD70456DF0AE6D0E6F2A717AFBE1CF6C2D78068DF38C37C9A02DC687A"
+    },
+    {
+      "requested_id": 7780,
+      "client_id": 697,
+      "server_ids": [
+        7780
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        129007
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7780_client-697_bed.png",
+      "size": 1990,
+      "sha256": "4C79ED3AAB503BB3D8842D9D6949DC65AE356E419131F134A8FDDA217C5EE986"
+    },
+    {
+      "requested_id": 7787,
+      "client_id": 706,
+      "server_ids": [
+        7787
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7514,
+        7515
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7787_client-706_bed.png",
+      "size": 2205,
+      "sha256": "91C5394E761EF7FE9A2FF349C8D039A8E61BA0420EDBA07CCC209CA4E421053B"
+    },
+    {
+      "requested_id": 7788,
+      "client_id": 707,
+      "server_ids": [
+        7788
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7516,
+        7517
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7788_client-707_bed.png",
+      "size": 1742,
+      "sha256": "40026067460DFA8FA5B96D0F958828A214F119EAE4235A9C5B703C1565E0603C"
+    },
+    {
+      "requested_id": 7789,
+      "client_id": 708,
+      "server_ids": [
+        7789
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7519,
+        7518
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7789_client-708_bed.png",
+      "size": 2211,
+      "sha256": "E31EA4BDE8BF69AA431227627C45B7BEE598016B05E852EB5675C1D16E9E7CA5"
+    },
+    {
+      "requested_id": 7790,
+      "client_id": 709,
+      "server_ids": [
+        7790
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7520,
+        7519,
+        7521,
+        7518
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7790_client-709_bed.png",
+      "size": 3443,
+      "sha256": "8DC46A092EB1E400EAE378E19520C1479EFDC35711C622E1CCAE8A4F68B0E9C2"
+    },
+    {
+      "requested_id": 7791,
+      "client_id": 710,
+      "server_ids": [
+        7791
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        2996,
+        7282
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7791_client-710_bed.png",
+      "size": 2481,
+      "sha256": "16CD48834E5D2CB37CEFD587C22EBCEC83F6E1B9BDE273EAD4A5A18C4E7580EF"
+    },
+    {
+      "requested_id": 7792,
+      "client_id": 711,
+      "server_ids": [
+        7792
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7283,
+        7284
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7792_client-711_bed.png",
+      "size": 1825,
+      "sha256": "2E63CA17C50F08101799D49D361239E66662DD8EF3E64BA09F983F5C6C4ACD91"
+    },
+    {
+      "requested_id": 7793,
+      "client_id": 712,
+      "server_ids": [
+        7793
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        3877,
+        7286
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7793_client-712_bed.png",
+      "size": 2504,
+      "sha256": "729B162584F2360F0293D92641EAA6271C939A2F2490F77EF7202F0140FA55F8"
+    },
+    {
+      "requested_id": 7794,
+      "client_id": 713,
+      "server_ids": [
+        7794
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7287,
+        7288
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7794_client-713_bed.png",
+      "size": 1790,
+      "sha256": "F0A672A989034CF32A6519BCEC9EE1C13EC334220E8CB84BE55C4D012F61DE32"
+    },
+    {
+      "requested_id": 7795,
+      "client_id": 714,
+      "server_ids": [
+        7795
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7289
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7795_client-714_bed.png",
+      "size": 2445,
+      "sha256": "C1EF76559605F0E749D8026D401B02BFE00080B28262337FFC417FF22880A7D4"
+    },
+    {
+      "requested_id": 7796,
+      "client_id": 715,
+      "server_ids": [
+        7796
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7290
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7796_client-715_bed.png",
+      "size": 2284,
+      "sha256": "247BAAF24101CADADCCDAE80D71EE6B69F625FF730C9EA994509AF252DEB0813"
+    },
+    {
+      "requested_id": 7797,
+      "client_id": 716,
+      "server_ids": [
+        7797
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7291
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7797_client-716_bed.png",
+      "size": 2491,
+      "sha256": "1F6435924D7D536BE71A332517359AFA53740A0BE5A3E3B292F5C2E76DC0A63A"
+    },
+    {
+      "requested_id": 7798,
+      "client_id": 717,
+      "server_ids": [
+        7798
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7292
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7798_client-717_bed.png",
+      "size": 2276,
+      "sha256": "FCDC8BDB2E8CF0AC40368C246E3EFB8AD69C047C10A7B8C0CAE17C4503BED7CC"
+    },
+    {
+      "requested_id": 7799,
+      "client_id": 718,
+      "server_ids": [
+        7799
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7522,
+        7523
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7799_client-718_bed.png",
+      "size": 2169,
+      "sha256": "CC29B10EECD26D33B55E0D9ABEDEF9CE34E9C4DDC82194166CB3BE60C37DD855"
+    },
+    {
+      "requested_id": 7800,
+      "client_id": 719,
+      "server_ids": [
+        7800
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7524,
+        7517
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7800_client-719_bed.png",
+      "size": 1724,
+      "sha256": "006EDCA2CDE8259B8BD7F493FFEAF737722E294674F95537B7B8CA02FE2CCF77"
+    },
+    {
+      "requested_id": 7801,
+      "client_id": 720,
+      "server_ids": [
+        7801
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7526,
+        7525
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7801_client-720_bed.png",
+      "size": 2179,
+      "sha256": "684E18EA9480600D12DD9395C1EE7831FAC68829F152725057E51312E7E76C5D"
+    },
+    {
+      "requested_id": 7802,
+      "client_id": 721,
+      "server_ids": [
+        7802
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7527,
+        7526,
+        7521,
+        7525
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7802_client-721_bed.png",
+      "size": 3386,
+      "sha256": "84DF95A79A0862F7BAFE474E7BDBD9D06BD015AADAEF45A789ADD43596BDC0FB"
+    },
+    {
+      "requested_id": 7803,
+      "client_id": 722,
+      "server_ids": [
+        7803
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7654,
+        7282
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7803_client-722_bed.png",
+      "size": 2464,
+      "sha256": "28C0089F0466A2538CA06B761E047E3C9F0521CF4B3EFC6A656722EA5028663A"
+    },
+    {
+      "requested_id": 7804,
+      "client_id": 723,
+      "server_ids": [
+        7804
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7283,
+        7284
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7804_client-723_bed.png",
+      "size": 1825,
+      "sha256": "2E63CA17C50F08101799D49D361239E66662DD8EF3E64BA09F983F5C6C4ACD91"
+    },
+    {
+      "requested_id": 7805,
+      "client_id": 724,
+      "server_ids": [
+        7805
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7655,
+        7286
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7805_client-724_bed.png",
+      "size": 2495,
+      "sha256": "DC94AD343D287BD1127D5E0AF2DB347DE339C4CBE57B2436A54250C008FFB60C"
+    },
+    {
+      "requested_id": 7806,
+      "client_id": 725,
+      "server_ids": [
+        7806
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7287,
+        7288
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7806_client-725_bed.png",
+      "size": 1790,
+      "sha256": "F0A672A989034CF32A6519BCEC9EE1C13EC334220E8CB84BE55C4D012F61DE32"
+    },
+    {
+      "requested_id": 7807,
+      "client_id": 726,
+      "server_ids": [
+        7807
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7295
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7807_client-726_bed.png",
+      "size": 2416,
+      "sha256": "E311B22BE623AE77D6927BAA48227CE18C8F7D176BF2F10808616A08A0BF4638"
+    },
+    {
+      "requested_id": 7808,
+      "client_id": 731,
+      "server_ids": [
+        7808
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7290
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7808_client-731_bed.png",
+      "size": 2284,
+      "sha256": "247BAAF24101CADADCCDAE80D71EE6B69F625FF730C9EA994509AF252DEB0813"
+    },
+    {
+      "requested_id": 7809,
+      "client_id": 732,
+      "server_ids": [
+        7809
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7300
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7809_client-732_bed.png",
+      "size": 2462,
+      "sha256": "0CB81B19C12DB29C5D37C35A5E0CB5B6E2678B5291CC0108A2AA9FE3B79FE2A7"
+    },
+    {
+      "requested_id": 7810,
+      "client_id": 733,
+      "server_ids": [
+        7810
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7292
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7810_client-733_bed.png",
+      "size": 2276,
+      "sha256": "FCDC8BDB2E8CF0AC40368C246E3EFB8AD69C047C10A7B8C0CAE17C4503BED7CC"
+    },
+    {
+      "requested_id": 7811,
+      "client_id": 734,
+      "server_ids": [
+        7811
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7528,
+        7529
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7811_client-734_bed.png",
+      "size": 1785,
+      "sha256": "A122D6F8FDE03F05564490BD0EE49178C08DD777DD2F5C3012501E7FB703EAFC"
+    },
+    {
+      "requested_id": 7812,
+      "client_id": 735,
+      "server_ids": [
+        7812
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7530,
+        7531
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7812_client-735_bed.png",
+      "size": 1444,
+      "sha256": "3FD32ECE7E057D0BE63692995210D80B285378CD98802D4467F5045B857856D6"
+    },
+    {
+      "requested_id": 7813,
+      "client_id": 736,
+      "server_ids": [
+        7813
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 32,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7532,
+        7533
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7813_client-736_bed.png",
+      "size": 1798,
+      "sha256": "2B7386B44675C3EE8423ED1C6E2EBDDA84D9295653B7CFBDF8179556521B73CC"
+    },
+    {
+      "requested_id": 7814,
+      "client_id": 737,
+      "server_ids": [
+        7814
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        7534,
+        7532,
+        7535,
+        7533
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-7814_client-737_bed.png",
+      "size": 2803,
+      "sha256": "2EEA37BC50E043CFFB7D0C6197EE7F50BD60F177F4226D6B8C13405D08F08354"
+    },
+    {
+      "requested_id": 17786,
+      "client_id": 16901,
+      "server_ids": [
+        17786
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116158,
+        116159,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17786_client-16901.png",
+      "size": 546,
+      "sha256": "23673CA7A7A20B606FDB941C4F57296DB7E010899209068443892962F7EC6A79"
+    },
+    {
+      "requested_id": 17787,
+      "client_id": 16902,
+      "server_ids": [
+        17787
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116160,
+        116161,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17787_client-16902.png",
+      "size": 373,
+      "sha256": "DAD8CA0BC29B32D44903E64325268870AE540E855A641DA94CD83ACD9C4FA808"
+    },
+    {
+      "requested_id": 17788,
+      "client_id": 16903,
+      "server_ids": [
+        17788
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116162,
+        0,
+        116163,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17788_client-16903.png",
+      "size": 579,
+      "sha256": "F7F8652CD43D471A8AC347F934DC3E804F90E3910A7C11848F1054A18DF8E96B"
+    },
+    {
+      "requested_id": 17789,
+      "client_id": 16904,
+      "server_ids": [
+        17789
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116164,
+        0,
+        116165,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17789_client-16904.png",
+      "size": 391,
+      "sha256": "2169BBF4C99566E203AD08B590011D3297EF04D27D223CD007FC01B4E876B49C"
+    },
+    {
+      "requested_id": 17790,
+      "client_id": 16905,
+      "server_ids": [
+        17790
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116166,
+        116167,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17790_client-16905.png",
+      "size": 1193,
+      "sha256": "FA8E1129A95DADFF19B4DED70D1CD0704FD13F147EDDD1897DF3D2654DE22405"
+    },
+    {
+      "requested_id": 17791,
+      "client_id": 16906,
+      "server_ids": [
+        17791
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116168,
+        116169,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17791_client-16906.png",
+      "size": 956,
+      "sha256": "7C222D1A5909BC568C5E9428A58E2836F239673055BACE5822CC016E75F05629"
+    },
+    {
+      "requested_id": 17792,
+      "client_id": 16907,
+      "server_ids": [
+        17792
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116170,
+        0,
+        116171,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17792_client-16907.png",
+      "size": 1252,
+      "sha256": "D57A39B1F2022386B97E567DF7C553FC26C6C7334DABA45527127D3B32F2DD3D"
+    },
+    {
+      "requested_id": 17793,
+      "client_id": 16908,
+      "server_ids": [
+        17793
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116172,
+        0,
+        116173,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17793_client-16908.png",
+      "size": 977,
+      "sha256": "F8FF3060E1CC6D478D237D2D15FE05359DF002690C68115FC55D92F4EBA4B5AA"
+    },
+    {
+      "requested_id": 17794,
+      "client_id": 16909,
+      "server_ids": [
+        17794
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116174,
+        116175,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17794_client-16909.png",
+      "size": 456,
+      "sha256": "4957C52BDD29CAB0A94C486246DC691BC64E396830ED96B9F238296075136CB9"
+    },
+    {
+      "requested_id": 17795,
+      "client_id": 16910,
+      "server_ids": [
+        17795
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116176,
+        116177,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17795_client-16910.png",
+      "size": 336,
+      "sha256": "9C4BDA56BE76D76C0AC35C119ADDBFA6B5249FCB838C1F01A76062272A35F8C6"
+    },
+    {
+      "requested_id": 17796,
+      "client_id": 16911,
+      "server_ids": [
+        17796
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116178,
+        0,
+        116179,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17796_client-16911.png",
+      "size": 486,
+      "sha256": "8329D69C2AE5B4F0CD4632FC361D6586354E8BC8AF02F0E14A2F36BE7C4D7796"
+    },
+    {
+      "requested_id": 17797,
+      "client_id": 16912,
+      "server_ids": [
+        17797
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116180,
+        0,
+        116181,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17797_client-16912.png",
+      "size": 368,
+      "sha256": "AF8182C4E71B9B6A487B89D01A6612F828462BD286EE6D9B636054824995399D"
+    },
+    {
+      "requested_id": 17798,
+      "client_id": 16913,
+      "server_ids": [
+        17798
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116182,
+        116183,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17798_client-16913.png",
+      "size": 587,
+      "sha256": "F7B87C170DED4E4CDAA89BDE338BD9E16E1D69004A7673313573F1E3C161E89A"
+    },
+    {
+      "requested_id": 17799,
+      "client_id": 16914,
+      "server_ids": [
+        17799
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116184,
+        116185,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17799_client-16914.png",
+      "size": 374,
+      "sha256": "1CE29B99F11BE80DCB1E01798BD103E926D68591F93C572E6C78BD5127D527F4"
+    },
+    {
+      "requested_id": 17800,
+      "client_id": 16915,
+      "server_ids": [
+        17800
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116186,
+        0,
+        116187,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17800_client-16915.png",
+      "size": 668,
+      "sha256": "B86467313C59EB9244149EB00B773BE39A29915ED8C656A01A93FD6E67223AB5"
+    },
+    {
+      "requested_id": 17801,
+      "client_id": 16916,
+      "server_ids": [
+        17801
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116188,
+        0,
+        116189,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17801_client-16916.png",
+      "size": 428,
+      "sha256": "762C47118E9567910C591BE9D40D9B4AA3167633DA95E007B7E3D00FD41000E5"
+    },
+    {
+      "requested_id": 17802,
+      "client_id": 16917,
+      "server_ids": [
+        17802
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116190,
+        116191,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17802_client-16917.png",
+      "size": 356,
+      "sha256": "B9FA4CBF960235A74C53F46C5C7449432058A95BFC8F894CD5DC960B420EC4AE"
+    },
+    {
+      "requested_id": 17803,
+      "client_id": 16918,
+      "server_ids": [
+        17803
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116192,
+        116193,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17803_client-16918.png",
+      "size": 240,
+      "sha256": "DAA370228194DC83C96B509231C0AEDBBE4337D75FCAAF970134CEC5D42691EB"
+    },
+    {
+      "requested_id": 17804,
+      "client_id": 16919,
+      "server_ids": [
+        17804
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116194,
+        0,
+        116195,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17804_client-16919.png",
+      "size": 399,
+      "sha256": "F1E7BB1B234F0338A4381CBB49F8078ECA075F82F2C182EE2E8B16D1D42BD44C"
+    },
+    {
+      "requested_id": 17805,
+      "client_id": 16920,
+      "server_ids": [
+        17805
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116196,
+        0,
+        116197,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17805_client-16920.png",
+      "size": 277,
+      "sha256": "B3118A4471F701AA5C753DCCADC5743BB62A812938AEDA544C800D515866C16C"
+    },
+    {
+      "requested_id": 17806,
+      "client_id": 16921,
+      "server_ids": [
+        17806
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116198,
+        116199,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17806_client-16921.png",
+      "size": 483,
+      "sha256": "0B914D1E865327A7BBF02C9F01A777090DB8E873BB8B4C2D282AAB491C517985"
+    },
+    {
+      "requested_id": 17807,
+      "client_id": 16922,
+      "server_ids": [
+        17807
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116200,
+        116201,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17807_client-16922.png",
+      "size": 318,
+      "sha256": "9F032C820CA6F4BA5B9F665BF8F812E4E04CA3EF4E12CD50A83CD32CF620BBA4"
+    },
+    {
+      "requested_id": 17808,
+      "client_id": 16923,
+      "server_ids": [
+        17808
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116202,
+        0,
+        116203,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17808_client-16923.png",
+      "size": 529,
+      "sha256": "DAAE4C58433A3E1176A7B8A80ED078A9CCEE792FAA6FACBC422769273732BF91"
+    },
+    {
+      "requested_id": 17809,
+      "client_id": 16924,
+      "server_ids": [
+        17809
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116204,
+        0,
+        116205,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17809_client-16924.png",
+      "size": 359,
+      "sha256": "BD14557119E5D878C163C2B74FAFBF458189ED179ADD4F0A4510EED07A33D1D8"
+    },
+    {
+      "requested_id": 17810,
+      "client_id": 16925,
+      "server_ids": [
+        17810
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116206,
+        116207,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17810_client-16925_bed.png",
+      "size": 564,
+      "sha256": "8B9B1403E17826A5C16DC40FBFB5829131E3968C791C5FE793CA424BF0F4EE30"
+    },
+    {
+      "requested_id": 17811,
+      "client_id": 16926,
+      "server_ids": [
+        17811
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116208,
+        116209,
+        0,
+        150482
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17811_client-16926_bed.png",
+      "size": 503,
+      "sha256": "0E0D34B345FBCF959DC4555372AB6A7CB696BC070F932D8F581316A42F162BFA"
+    },
+    {
+      "requested_id": 17812,
+      "client_id": 16927,
+      "server_ids": [
+        17812
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116210,
+        0,
+        116211,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17812_client-16927_bed.png",
+      "size": 624,
+      "sha256": "8D4512482A9B3434B6C71E75DA7094384F85FD3676EFBFD10A0AEEFC890E975E"
+    },
+    {
+      "requested_id": 17813,
+      "client_id": 16928,
+      "server_ids": [
+        17813
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116212,
+        0,
+        116213,
+        150481
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17813_client-16928_bed.png",
+      "size": 523,
+      "sha256": "7BB825DBCE4953140E01A30ABBA156E61850AD4DAB486E8D7C5439FFCA65E7A8"
+    },
+    {
+      "requested_id": 17814,
+      "client_id": 16929,
+      "server_ids": [
+        17814
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116214,
+        116215,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17814_client-16929_bed.png",
+      "size": 563,
+      "sha256": "72A66AC498743CE3AFDFA5CED2F5124E7417E60D2113D50658167CA8DC2CCE2A"
+    },
+    {
+      "requested_id": 17815,
+      "client_id": 16930,
+      "server_ids": [
+        17815
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116216,
+        116217,
+        0,
+        150480
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17815_client-16930_bed.png",
+      "size": 501,
+      "sha256": "F88B25DC28089232BB5C07D811C58CCAD4E9D62AA0B98733A61B92C7BAEA3F28"
+    },
+    {
+      "requested_id": 17816,
+      "client_id": 16931,
+      "server_ids": [
+        17816
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116218,
+        0,
+        116219,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17816_client-16931_bed.png",
+      "size": 623,
+      "sha256": "DB027A00BEB72DB3EFAC5EA85C3E6789245699EF6CA9E86D46AE178929158758"
+    },
+    {
+      "requested_id": 17817,
+      "client_id": 16932,
+      "server_ids": [
+        17817
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116220,
+        0,
+        116221,
+        150479
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17817_client-16932_bed.png",
+      "size": 522,
+      "sha256": "535D8D41C49643EDCDB2E88CA8B56D41142928BF1D27E3CC772D366CFFE3D93A"
+    },
+    {
+      "requested_id": 17818,
+      "client_id": 16933,
+      "server_ids": [
+        17818
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116222,
+        116223,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17818_client-16933_bed.png",
+      "size": 541,
+      "sha256": "BF8AB8DB491064F864E8FEFFB0511F008590A36D721EF2F6B493779A36D20F25"
+    },
+    {
+      "requested_id": 17819,
+      "client_id": 16934,
+      "server_ids": [
+        17819
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116224,
+        116225,
+        0,
+        150478
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17819_client-16934_bed.png",
+      "size": 508,
+      "sha256": "6110B343DBBE5EAFBDD247F1B2BEE8A3AE1EF26330EC2CE4C7DF25140D8A4286"
+    },
+    {
+      "requested_id": 17820,
+      "client_id": 16935,
+      "server_ids": [
+        17820
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116226,
+        0,
+        116227,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17820_client-16935_bed.png",
+      "size": 588,
+      "sha256": "342F21554997F1F4C80A96B233AD9B51EB4FDCEBA7C175228FCEBE0E0A3C0C8D"
+    },
+    {
+      "requested_id": 17821,
+      "client_id": 16936,
+      "server_ids": [
+        17821
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116228,
+        0,
+        116229,
+        150477
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17821_client-16936_bed.png",
+      "size": 528,
+      "sha256": "664799A8D0F185214672B46D43BC2DB645AA2877170AB20A8E3A45AC28E5A3E2"
+    },
+    {
+      "requested_id": 17822,
+      "client_id": 16937,
+      "server_ids": [
+        17822
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116230,
+        116231,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17822_client-16937_bed.png",
+      "size": 563,
+      "sha256": "7E2BCE5E5D836A2135F9E96C95876572C9886E114F03B46C7A8B2D75BA0BA4CC"
+    },
+    {
+      "requested_id": 17823,
+      "client_id": 16938,
+      "server_ids": [
+        17823
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116232,
+        116233,
+        0,
+        150476
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17823_client-16938_bed.png",
+      "size": 499,
+      "sha256": "0AF45806CDFD50CACD7454614F90F28DD1A81744F8354CE7EAB8AD6DCFA6352E"
+    },
+    {
+      "requested_id": 17824,
+      "client_id": 16939,
+      "server_ids": [
+        17824
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116234,
+        0,
+        116235,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17824_client-16939_bed.png",
+      "size": 623,
+      "sha256": "38E56113496D178D237193D74F506746710D96546F35804F31880228DE05B3A5"
+    },
+    {
+      "requested_id": 17825,
+      "client_id": 16940,
+      "server_ids": [
+        17825
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116236,
+        0,
+        116237,
+        150475
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17825_client-16940_bed.png",
+      "size": 519,
+      "sha256": "EDE4C3E54034BF661233D445D6255E47DA1BCE08201F2BC28D5659E4DC62EAD7"
+    },
+    {
+      "requested_id": 17826,
+      "client_id": 16941,
+      "server_ids": [
+        17826
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116238,
+        116239,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17826_client-16941_bed.png",
+      "size": 565,
+      "sha256": "0EF2C6E54A851A012E10A618003406E9BFEFB72B4DDD31370F2B41357CCA70FE"
+    },
+    {
+      "requested_id": 17827,
+      "client_id": 16942,
+      "server_ids": [
+        17827
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116240,
+        116241,
+        0,
+        150474
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17827_client-16942_bed.png",
+      "size": 503,
+      "sha256": "A83F23DCF5D138F448415D962E7906CD99D8CC6D2BBE6DF600B2F16F4DD553F6"
+    },
+    {
+      "requested_id": 17828,
+      "client_id": 16943,
+      "server_ids": [
+        17828
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116242,
+        0,
+        116243,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17828_client-16943_bed.png",
+      "size": 625,
+      "sha256": "060E8905CDB4117762AAE537DB7555E542B50D8891DF24D5D9D56E0BA3BDBAAB"
+    },
+    {
+      "requested_id": 17829,
+      "client_id": 16944,
+      "server_ids": [
+        17829
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116244,
+        0,
+        116245,
+        150473
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17829_client-16944_bed.png",
+      "size": 522,
+      "sha256": "5BB1ABEF4C068CE5F2F4578FB784C79FBBFA8C09075E23EAE509EB226E0C7309"
+    },
+    {
+      "requested_id": 17830,
+      "client_id": 16945,
+      "server_ids": [
+        17830
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116246,
+        116247,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17830_client-16945_bed.png",
+      "size": 557,
+      "sha256": "FEE9093EE2527B3E3DDEDB55DDAE83CF2B0F5D556D491785544A73156AEA331A"
+    },
+    {
+      "requested_id": 17831,
+      "client_id": 16946,
+      "server_ids": [
+        17831
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116248,
+        116249,
+        0,
+        150472
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17831_client-16946_bed.png",
+      "size": 490,
+      "sha256": "1A931E805782CEA37CCBC260E6CFC75757B4C07089F758C516F2B0AF659A7806"
+    },
+    {
+      "requested_id": 17832,
+      "client_id": 16947,
+      "server_ids": [
+        17832
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116250,
+        0,
+        116251,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17832_client-16947_bed.png",
+      "size": 616,
+      "sha256": "C004060090D8451682B636EB5356F988A920226250C7556D312D996D03F3C291"
+    },
+    {
+      "requested_id": 17833,
+      "client_id": 16948,
+      "server_ids": [
+        17833
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116252,
+        0,
+        116253,
+        150471
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17833_client-16948_bed.png",
+      "size": 510,
+      "sha256": "69ADD1D6F60492D0EAE542E799D24EB11F68BDEE4AB754D06F499D33C32FA15C"
+    },
+    {
+      "requested_id": 17834,
+      "client_id": 16949,
+      "server_ids": [
+        17834
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116254,
+        116255,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17834_client-16949_bed.png",
+      "size": 733,
+      "sha256": "845ADAD6264A9F8BF95FDC8772FD8F46D2888A5E4607C6AD9A1039EFEC7BD65B"
+    },
+    {
+      "requested_id": 17835,
+      "client_id": 16950,
+      "server_ids": [
+        17835
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116256,
+        116257,
+        0,
+        150470
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17835_client-16950_bed.png",
+      "size": 572,
+      "sha256": "D0335F3929FC20F654409F14FFCF4692BCF4AA6CC6CE3AF27EF75C3E0759C385"
+    },
+    {
+      "requested_id": 17836,
+      "client_id": 16951,
+      "server_ids": [
+        17836
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116258,
+        0,
+        116259,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17836_client-16951_bed.png",
+      "size": 764,
+      "sha256": "E14507478BA139A2DF0C6B6F604EF0B80EC9BA8FCEC843EC60C12A34624CC8EC"
+    },
+    {
+      "requested_id": 17837,
+      "client_id": 16952,
+      "server_ids": [
+        17837
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116260,
+        0,
+        116261,
+        150469
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17837_client-16952_bed.png",
+      "size": 558,
+      "sha256": "390538E013028E5F15A10A352F41A50A63FA783793A2D498BDDAEF58AEF5D58F"
+    },
+    {
+      "requested_id": 17838,
+      "client_id": 16953,
+      "server_ids": [
+        17838
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116262,
+        116263,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17838_client-16953_bed.png",
+      "size": 809,
+      "sha256": "87325E4E595CD14104A6D7B810B97451351D8EBD977297F323BC0294A4A74CA2"
+    },
+    {
+      "requested_id": 17839,
+      "client_id": 16954,
+      "server_ids": [
+        17839
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116256,
+        116257,
+        0,
+        150470
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17839_client-16954.png",
+      "size": 572,
+      "sha256": "D0335F3929FC20F654409F14FFCF4692BCF4AA6CC6CE3AF27EF75C3E0759C385"
+    },
+    {
+      "requested_id": 17840,
+      "client_id": 16955,
+      "server_ids": [
+        17840
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116264,
+        0,
+        116265,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17840_client-16955_bed.png",
+      "size": 839,
+      "sha256": "A5DFB08BA501585ACA1F385BD43E3761A14DB1077A8B77F96C666DF73EDB23CE"
+    },
+    {
+      "requested_id": 17841,
+      "client_id": 16956,
+      "server_ids": [
+        17841
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116260,
+        0,
+        116261,
+        150469
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17841_client-16956.png",
+      "size": 558,
+      "sha256": "390538E013028E5F15A10A352F41A50A63FA783793A2D498BDDAEF58AEF5D58F"
+    },
+    {
+      "requested_id": 17843,
+      "client_id": 16958,
+      "server_ids": [
+        17843
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116267,
+        116268,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17843_client-16958_bed.png",
+      "size": 732,
+      "sha256": "8DAFED303EEA97977D675845C08CB6D7E8DC82A3DAD6856475C11B9426672881"
+    },
+    {
+      "requested_id": 17844,
+      "client_id": 16959,
+      "server_ids": [
+        17844
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116269,
+        116270,
+        0,
+        150468
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17844_client-16959_bed.png",
+      "size": 567,
+      "sha256": "57920246962695D56AC5B428A3BB8BD6DED713D3815014D0D6E45C980C1ABC16"
+    },
+    {
+      "requested_id": 17845,
+      "client_id": 16960,
+      "server_ids": [
+        17845
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116271,
+        0,
+        116272,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17845_client-16960_bed.png",
+      "size": 763,
+      "sha256": "7ECD6737F2FF1F2F927250C273C4A0D2B7702F91A8CB75938A30D73E3F1B5D21"
+    },
+    {
+      "requested_id": 17846,
+      "client_id": 16961,
+      "server_ids": [
+        17846
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116273,
+        0,
+        116274,
+        150467
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17846_client-16961_bed.png",
+      "size": 555,
+      "sha256": "A08E14CFE99ACF35B50CBCB2EE5ADD58084B76A612AF5598B3EFB22A5D54F50C"
+    },
+    {
+      "requested_id": 17847,
+      "client_id": 16962,
+      "server_ids": [
+        17847
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116275,
+        116276,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17847_client-16962_bed.png",
+      "size": 808,
+      "sha256": "37BE20C482B1799E216997CB839A126F016A2D2B76881FB7F50D2776E97A7EFD"
+    },
+    {
+      "requested_id": 17848,
+      "client_id": 16963,
+      "server_ids": [
+        17848
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116269,
+        116270,
+        0,
+        150468
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17848_client-16963.png",
+      "size": 567,
+      "sha256": "57920246962695D56AC5B428A3BB8BD6DED713D3815014D0D6E45C980C1ABC16"
+    },
+    {
+      "requested_id": 17849,
+      "client_id": 16964,
+      "server_ids": [
+        17849
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116277,
+        0,
+        116278,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17849_client-16964_bed.png",
+      "size": 838,
+      "sha256": "660E52004E939A5BF0738F8A3192CE0B9135E0A558848D01BA960826E1DC9BB8"
+    },
+    {
+      "requested_id": 17850,
+      "client_id": 16965,
+      "server_ids": [
+        17850
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116273,
+        0,
+        116274,
+        150467
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17850_client-16965.png",
+      "size": 555,
+      "sha256": "A08E14CFE99ACF35B50CBCB2EE5ADD58084B76A612AF5598B3EFB22A5D54F50C"
+    },
+    {
+      "requested_id": 17852,
+      "client_id": 16967,
+      "server_ids": [
+        17852
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116280,
+        116281,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17852_client-16967_bed.png",
+      "size": 731,
+      "sha256": "F6E5D3F3C5F3B3A3F9242E5566A64885C5BD6FB2327CA1B35D122907CC40087C"
+    },
+    {
+      "requested_id": 17853,
+      "client_id": 16968,
+      "server_ids": [
+        17853
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116282,
+        116283,
+        0,
+        150466
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17853_client-16968_bed.png",
+      "size": 574,
+      "sha256": "79289C68B31F0CEC14DBEE9A5B3706556749A38B7A4CA01F848C312D6D9CC2EA"
+    },
+    {
+      "requested_id": 17854,
+      "client_id": 16969,
+      "server_ids": [
+        17854
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116284,
+        0,
+        116285,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17854_client-16969_bed.png",
+      "size": 763,
+      "sha256": "E1F754B20E4E80352ADE62E9DB084F32E881D198154247E0484EE208A52EE1E1"
+    },
+    {
+      "requested_id": 17855,
+      "client_id": 16970,
+      "server_ids": [
+        17855
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116286,
+        0,
+        116287,
+        150465
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17855_client-16970_bed.png",
+      "size": 561,
+      "sha256": "51061D6E7098E1F22563E54B9EF3CC020EB4657D4054F5758C22D759A49B0BEC"
+    },
+    {
+      "requested_id": 17856,
+      "client_id": 16971,
+      "server_ids": [
+        17856
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116288,
+        116289,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17856_client-16971_bed.png",
+      "size": 808,
+      "sha256": "9974CFA6AFDEAAF18B5D8DDBDDF5D803F600CDE86E249DC697A8C378B3B63722"
+    },
+    {
+      "requested_id": 17857,
+      "client_id": 16972,
+      "server_ids": [
+        17857
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116282,
+        116283,
+        0,
+        150466
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17857_client-16972.png",
+      "size": 574,
+      "sha256": "79289C68B31F0CEC14DBEE9A5B3706556749A38B7A4CA01F848C312D6D9CC2EA"
+    },
+    {
+      "requested_id": 17858,
+      "client_id": 16973,
+      "server_ids": [
+        17858
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116290,
+        0,
+        116291,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17858_client-16973_bed.png",
+      "size": 838,
+      "sha256": "E17F89EF00B0D72DB831CB8A36339102A36A8EFE8EC45E7D5EDC0B76B323C8EC"
+    },
+    {
+      "requested_id": 17859,
+      "client_id": 16974,
+      "server_ids": [
+        17859
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116286,
+        0,
+        116287,
+        150465
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17859_client-16974.png",
+      "size": 561,
+      "sha256": "51061D6E7098E1F22563E54B9EF3CC020EB4657D4054F5758C22D759A49B0BEC"
+    },
+    {
+      "requested_id": 17879,
+      "client_id": 16994,
+      "server_ids": [
+        17879
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116319,
+        116320,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17879_client-16994_bed.png",
+      "size": 721,
+      "sha256": "3750A77D87004C025F615EAA553A2037B9C43AB3E7211680AC30B877E2661630"
+    },
+    {
+      "requested_id": 17880,
+      "client_id": 16995,
+      "server_ids": [
+        17880
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116321,
+        116322,
+        0,
+        150459
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17880_client-16995_bed.png",
+      "size": 557,
+      "sha256": "7597666BA94D477E080D7C7610C30DC0832D6323DEB083B0CDD0175D10D5BF6A"
+    },
+    {
+      "requested_id": 17881,
+      "client_id": 16996,
+      "server_ids": [
+        17881
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116323,
+        0,
+        116324,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17881_client-16996_bed.png",
+      "size": 753,
+      "sha256": "320BC33767F0E450C9FA4A2B6587606D3A3037BA6D9C9466E4EAFF04AA370450"
+    },
+    {
+      "requested_id": 17882,
+      "client_id": 16997,
+      "server_ids": [
+        17882
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116325,
+        0,
+        116326,
+        150460
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17882_client-16997_bed.png",
+      "size": 545,
+      "sha256": "3CA6D3F4ED552A091F1A3E599C0368F7B1FF6A9CCFB39D4870EE4F88E9A32FB4"
+    },
+    {
+      "requested_id": 17883,
+      "client_id": 16998,
+      "server_ids": [
+        17883
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116327,
+        116328,
+        0,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17883_client-16998_bed.png",
+      "size": 801,
+      "sha256": "3CA1042C75F440544A7F7D6E15E8F898B6FED9D3F2B7F0AAFB2CD4E7F6E24322"
+    },
+    {
+      "requested_id": 17884,
+      "client_id": 16999,
+      "server_ids": [
+        17884
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116321,
+        116322,
+        0,
+        150459
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17884_client-16999.png",
+      "size": 557,
+      "sha256": "7597666BA94D477E080D7C7610C30DC0832D6323DEB083B0CDD0175D10D5BF6A"
+    },
+    {
+      "requested_id": 17885,
+      "client_id": 17000,
+      "server_ids": [
+        17885
+      ],
+      "name": "Bed",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116329,
+        0,
+        116330,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17885_client-17000_bed.png",
+      "size": 832,
+      "sha256": "CC8B3CA4CDA91878632B39D6BB3CA22A8DFBD4A41A706006C07421A033D8A916"
+    },
+    {
+      "requested_id": 17886,
+      "client_id": 17001,
+      "server_ids": [
+        17886
+      ],
+      "name": null,
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        116325,
+        0,
+        116326,
+        150460
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-17886_client-17001.png",
+      "size": 545,
+      "sha256": "3CA6D3F4ED552A091F1A3E599C0368F7B1FF6A9CCFB39D4870EE4F88E9A32FB4"
+    },
+    {
+      "requested_id": 27990,
+      "client_id": 27105,
+      "server_ids": [
+        27990
+      ],
+      "name": "Cama Natalina",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        345239,
+        345240,
+        345241,
+        345242
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-27990_client-27105_cama-natalina.png",
+      "size": 1303,
+      "sha256": "475D1735960F92F1C2ED7357EC4C27045A1F0EB83C994AEACA37D97283BB48FE"
+    },
+    {
+      "requested_id": 27991,
+      "client_id": 27106,
+      "server_ids": [
+        27991
+      ],
+      "name": "Cama Natalina",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        358134,
+        358135,
+        358136,
+        358137
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-27991_client-27106_cama-natalina.png",
+      "size": 691,
+      "sha256": "5F2E8600918A31909432CACE9AA2BDCAA3AB0BDD74C6E485258F44F279DD5785"
+    },
+    {
+      "requested_id": 27992,
+      "client_id": 27107,
+      "server_ids": [
+        27992
+      ],
+      "name": "Cama Natalina",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        345245,
+        345246,
+        345247,
+        345248
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-27992_client-27107_cama-natalina.png",
+      "size": 1303,
+      "sha256": "475D1735960F92F1C2ED7357EC4C27045A1F0EB83C994AEACA37D97283BB48FE"
+    },
+    {
+      "requested_id": 27993,
+      "client_id": 27108,
+      "server_ids": [
+        27993
+      ],
+      "name": "Cama Natalina",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        358138,
+        358139,
+        358140,
+        358141
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-27993_client-27108_cama-natalina.png",
+      "size": 691,
+      "sha256": "5F2E8600918A31909432CACE9AA2BDCAA3AB0BDD74C6E485258F44F279DD5785"
+    },
+    {
+      "requested_id": 28112,
+      "client_id": 27159,
+      "server_ids": [
+        28112
+      ],
+      "name": "Cama Natalina",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        358122,
+        358123,
+        358124,
+        358125
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-28112_client-27159_cama-natalina.png",
+      "size": 1336,
+      "sha256": "7174C4881038C7F042EA24CA438F7EA741A253592C47BC1227E369C3038F72F5"
+    },
+    {
+      "requested_id": 28113,
+      "client_id": 27160,
+      "server_ids": [
+        28113
+      ],
+      "name": "Cama Natalina",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        358126,
+        0,
+        358127,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-28113_client-27160_cama-natalina.png",
+      "size": 781,
+      "sha256": "3125A5CB3C519DA4EB7244A591153DD137B5456EA448FCF616A0109931AD8907"
+    },
+    {
+      "requested_id": 28114,
+      "client_id": 27161,
+      "server_ids": [
+        28114
+      ],
+      "name": "Cama Natalina",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        358128,
+        358129,
+        358130,
+        358131
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-28114_client-27161_cama-natalina.png",
+      "size": 1336,
+      "sha256": "7174C4881038C7F042EA24CA438F7EA741A253592C47BC1227E369C3038F72F5"
+    },
+    {
+      "requested_id": 28115,
+      "client_id": 27162,
+      "server_ids": [
+        28115
+      ],
+      "name": "Cama Natalina",
+      "group_index": 0,
+      "width": 64,
+      "height": 64,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        358132,
+        0,
+        358133,
+        0
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\cama-natalina-ocupada-20261224\\referencias\\server-28115_client-27162_cama-natalina.png",
+      "size": 781,
+      "sha256": "3125A5CB3C519DA4EB7244A591153DD137B5456EA448FCF616A0109931AD8907"
+    }
+  ],
+  "sources": {
+    "dat": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat",
+      "sha256": "5720D93337F46D11903E43F3EDBD25777B1250D2D46552F303160DDEED35567C"
+    },
+    "spr": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr",
+      "sha256": "4CA6A7144B0E800AEA61962A0AA4F179A84238D3CF8901E90FF9EF697A47DADF"
+    }
+  },
+  "passed": true
+}

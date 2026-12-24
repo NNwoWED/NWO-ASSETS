@@ -1,0 +1,231 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\cama-natalina-ocupada-20261224\\substituir.csv",
+  "profile": "tibia-860-v2-custom-extended",
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261224-040933-925841",
+    "created_at": "2026-12-24T04:09:46.727373-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261224-040933-925841",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 5064729,
+        "sha256": "D7E0F0BD4C3482A10D0DDD57E13FFFA547EE9DF410ADA3472459BD7B9C889E40"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 586536977,
+        "sha256": "9C7805CC586AE575163CF79C6CD16AEF44DD5AB1F9BEB4E3E56297FFA91E1D6E"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1117298,
+        "sha256": "A66FADF80DD6A658CE1FC8EE0EA7E8CC14967E729E43377848A8526C100D0025"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 94375811,
+        "sha256": "6E3373ED220FB5E7AD79DF0F671CA077C9B96EFEE2F2254822C9B637F91BFF23"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261224-040933-925841\\860.rar",
+        "size": 98615731,
+        "sha256": "DF49646E936FE52DE466B68EA296B415AFADAD004FB9FC6A8AE2C982E214ED22"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261224-040933-925841\\items.rar",
+        "size": 536923,
+        "sha256": "494381AC375F380E6EC2F5E7FE53E9C1DE5153EDDC7CE3CD43D9C4874B4BBCA4"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261224-040933-925841\\world.zip",
+        "size": 22497977,
+        "sha256": "5D19DA0AA3F6472F99C381B0575C88E6F6DE132A9C1BF6DAECA6E63179B19851"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "sprite_hash_gate": {
+    "sample_count": 64,
+    "mismatch_count": 0,
+    "mismatches": [],
+    "passed": true
+  },
+  "item_count": 4,
+  "new_sprite_count": 16,
+  "sprite_id_range": [
+    358150,
+    358165
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "client_id": 27107,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\cama-natalina-ocupada-20261224\\vertical-cabeceira-masculina.png",
+      "file_sha256": "A81CECD737B982EFD23349C04E8B36E05C4F440FE117BA8C8094D1D7DCA088E9",
+      "pixels_sha256": "7566C1109044C41AAA967664EBE5B8C1D03F7226F9BBE71CBB675E6B368260F5",
+      "image_width": 64,
+      "image_height": 64,
+      "width_tiles": 2,
+      "height_tiles": 2,
+      "frames": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_ids": [
+        358150,
+        358151,
+        358152,
+        358153
+      ],
+      "sprite_hash": "C01FE323F700B596B551551C4F52A15A",
+      "layout_preserved": true,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_sequence": [],
+      "frame_durations_ms": []
+    },
+    {
+      "sequence": 2,
+      "client_id": 27108,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\cama-natalina-ocupada-20261224\\vertical-peseira-comum.png",
+      "file_sha256": "CAA34F8F8EB5B78ED58C2532268A70AFF0E9927ADE36D9CAFE3B944B8F1A7A0D",
+      "pixels_sha256": "191FB57001B901D8C4D055CD9D50C51BA092EC847C30BBEEE27453F50CEC6DBF",
+      "image_width": 64,
+      "image_height": 64,
+      "width_tiles": 2,
+      "height_tiles": 2,
+      "frames": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_ids": [
+        358154,
+        358155,
+        358156,
+        358157
+      ],
+      "sprite_hash": "E5031020FC7D3F0C256E3E75E3241E6B",
+      "layout_preserved": true,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_sequence": [],
+      "frame_durations_ms": []
+    },
+    {
+      "sequence": 3,
+      "client_id": 27161,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\cama-natalina-ocupada-20261224\\horizontal-cabeceira-masculina.png",
+      "file_sha256": "E6EC3833D2A51F33221C6570D858742E3F44C18D14487CDE995A84B964A31948",
+      "pixels_sha256": "6E3223361F3A724301013830EE84E53F44A606AE59B99D09B78B5ECC76CE67C7",
+      "image_width": 64,
+      "image_height": 64,
+      "width_tiles": 2,
+      "height_tiles": 2,
+      "frames": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_ids": [
+        358158,
+        358159,
+        358160,
+        358161
+      ],
+      "sprite_hash": "EE5BB3B39D7B1BCF67DB0870D68DDCE7",
+      "layout_preserved": true,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_sequence": [],
+      "frame_durations_ms": []
+    },
+    {
+      "sequence": 4,
+      "client_id": 27162,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\cama-natalina-ocupada-20261224\\horizontal-peseira-comum.png",
+      "file_sha256": "EBA7179A34119FDB13F8F4704EF7F9FB13B8952AECC9CBDFB6F51AE8C9D4170D",
+      "pixels_sha256": "1D582EF031F0FD8975727BDF9BDB45CBE433FBF1E7E0A23A0A8F378C9F188721",
+      "image_width": 64,
+      "image_height": 64,
+      "width_tiles": 2,
+      "height_tiles": 2,
+      "frames": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_ids": [
+        358162,
+        358163,
+        358164,
+        358165
+      ],
+      "sprite_hash": "4709DE2357A139068F01BBC472B464A5",
+      "layout_preserved": true,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_sequence": [],
+      "frame_durations_ms": []
+    }
+  ],
+  "otb_nodes_updated": {
+    "27107": 1,
+    "27108": 1,
+    "27161": 1,
+    "27162": 1
+  },
+  "transaction_committed": true,
+  "output_hashes": {
+    "dat": "096A67A9A34648053E923C47CCA0E55DF82E08816F6F42DA699D1DAA058FCC1A",
+    "spr": "F5286B9355DBF44979AB7A1223E449EB1E787D8711F9E522CD009A4E3E4BD0C3",
+    "otb": "66E83E96CD8C3F733EEE8F2D161B488F9C8318357D77D57DBD849A758E25272F"
+  },
+  "dat_non_targets_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "layout_preserved_client_ids": [
+    27107,
+    27108,
+    27161,
+    27162
+  ],
+  "untouched_files_preserved": true,
+  "map_byte_equal": true,
+  "final_validation_passed": true,
+  "warnings": [
+    "OTB possui 50 lacunas entre Server IDs"
+  ],
+  "errors": [],
+  "passed": true
+}

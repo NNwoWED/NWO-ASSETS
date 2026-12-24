@@ -1,0 +1,97 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\cama-natalina-ocupada-20261224\\clonar.csv",
+  "reference": null,
+  "item_count": 2,
+  "detached_existing_server_ids": [],
+  "target_server_id_range": [
+    28116,
+    28117
+  ],
+  "target_client_id_range": [
+    27163,
+    27164
+  ],
+  "new_sprite_count": 8,
+  "sprite_id_range": [
+    358142,
+    358149
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 27992,
+      "source_client_id": 27107,
+      "target_server_id": 28116,
+      "target_client_id": 27163,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\cama-natalina-ocupada-20261224\\vertical-cabeceira-feminina.png",
+      "source_sha256": "9FB727C71ACFE66EE523A795D18D3C617C7DDEB89819AA9187198269AAE38B9F",
+      "image_size": [
+        64,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 4,
+      "sprite_id_range": [
+        358142,
+        358145
+      ],
+      "sprite_hash": "76896443DB8DF9E6F5BFFB07E8772651"
+    },
+    {
+      "sequence": 2,
+      "source_server_id": 28114,
+      "source_client_id": 27161,
+      "target_server_id": 28117,
+      "target_client_id": 27164,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\cama-natalina-ocupada-20261224\\horizontal-cabeceira-feminina.png",
+      "source_sha256": "66307F7CF5E0D805F4294DD81EE5AC9372853B84AD9F3DFE4D0853A536C1C7DD",
+      "image_size": [
+        64,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 4,
+      "sprite_id_range": [
+        358146,
+        358149
+      ],
+      "sprite_hash": "F859B73B06D41B1953711F9288FF216B"
+    }
+  ],
+  "xml": {
+    "source_definitions": 2,
+    "target_definitions_written": 2,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      28116,
+      28117
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 9043414,
+    "item_nodes_scanned": 2515092
+  },
+  "dry_run": true,
+  "passed": true
+}

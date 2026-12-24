@@ -1,0 +1,36 @@
+[
+  {
+    "operation": "substituir",
+    "item": "Cama Natalina",
+    "purpose": "Peseira vertical vazia do pacote 28101",
+    "server_id": 27991,
+    "client_id": 27106,
+    "source": "importados\\restante-colmeia-natal-20261215\\originais\\auto-slice-f0001-r0002 (1).png",
+    "sha256": "F153EAF97CD90446F91B30D3DDA222C60A5174C5223DE654F7FC5D2424C9CBB0",
+    "original": "originais/auto-slice-f0001-r0002 (1).png",
+    "png": "preparados/peseira-vazia.png",
+    "layout": "64x64 RGBA 8-bit estatico, 2x2, 1 camada",
+    "delta": [
+      0,
+      -4
+    ],
+    "dat_otb": "preservar layout, flags, exactSize e vinculos. Alterar somente pixels, Sprite IDs e SpriteHash."
+  },
+  {
+    "operation": "substituir",
+    "item": "Cama Natalina",
+    "purpose": "Peseira vertical ocupada do pacote 28101",
+    "server_id": 27993,
+    "client_id": 27108,
+    "source": "importados\\restante-colmeia-natal-20261215\\preparados\\cama-pe-ocupado.png",
+    "sha256": "84C6E0BA96A7CAEA7D178398848B60C679E810F729645BC82B4F17059243FFDB",
+    "original": "originais/cama-pe-ocupado.png",
+    "png": "preparados/peseira-ocupada.png",
+    "layout": "64x64 RGBA 8-bit estatico, 2x2, 1 camada",
+    "delta": [
+      0,
+      -4
+    ],
+    "dat_otb": "preservar layout, flags, exactSize e vinculos. Alterar somente pixels, Sprite IDs e SpriteHash."
+  }
+]

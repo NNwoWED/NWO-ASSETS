@@ -21731,7 +21731,7 @@
 		<attribute key="type" value="bed" />
 		<attribute key="partnerDirection" value="2" />
 		<attribute key="maleTransformTo" value="27992" />
-		<attribute key="femaleTransformTo" value="27992" />
+		<attribute key="femaleTransformTo" value="28116" />
 	</item>
 	<item id="27991" article="uma" name="Cama Natalina">
 		<attribute key="type" value="bed" />
@@ -21903,7 +21903,7 @@
 		<attribute key="weight" value="10" />
 	</item>
 	<item id="28101" article="um" name="Pacote da Cama Natalina">
-		<attribute key="description" value="Use em uma cama vertical da sua house para transformá-la na Cama Natalina." />
+		<attribute key="description" value="Use em uma cama vazia da sua house, na vertical ou na horizontal, para transformá-la na Cama Natalina." />
 		<attribute key="weight" value="3500" />
 	</item>
 	<item id="28102" article="um" name="Pacote da Banheira Natalina">
@@ -21940,5 +21940,37 @@
 	</item>
 	<item id="28111" article="a" name="Kakashi's Guizos">
 		<attribute key="description" value="Uma oportunidade perdida." />
+	</item>
+	<item id="28112" article="uma" name="Cama Natalina">
+		<attribute key="type" value="bed" />
+		<attribute key="partnerDirection" value="1" />
+		<attribute key="maleTransformTo" value="28114" />
+		<attribute key="femaleTransformTo" value="28117" />
+	</item>
+	<item id="28113" article="uma" name="Cama Natalina">
+		<attribute key="type" value="bed" />
+		<attribute key="partnerDirection" value="3" />
+		<attribute key="maleTransformTo" value="28115" />
+		<attribute key="femaleTransformTo" value="28115" />
+	</item>
+	<item id="28114" article="uma" name="Cama Natalina">
+		<attribute key="type" value="bed" />
+		<attribute key="partnerDirection" value="1" />
+		<attribute key="transformTo" value="28112" />
+	</item>
+	<item id="28115" article="uma" name="Cama Natalina">
+		<attribute key="type" value="bed" />
+		<attribute key="partnerDirection" value="3" />
+		<attribute key="transformTo" value="28113" />
+	</item>
+	<item id="28116" article="uma" name="Cama Natalina">
+		<attribute key="type" value="bed" />
+		<attribute key="partnerDirection" value="2" />
+		<attribute key="transformTo" value="27990" />
+	</item>
+	<item id="28117" article="uma" name="Cama Natalina">
+		<attribute key="type" value="bed" />
+		<attribute key="partnerDirection" value="1" />
+		<attribute key="transformTo" value="28112" />
 	</item>
 </items>

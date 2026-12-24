@@ -1,0 +1,58 @@
+[
+  {
+    "operation": "import-cloned-items",
+    "name": "Cama Natalina",
+    "usage": "horizontal vazia (pacote 28101)",
+    "source_sid": 17832,
+    "source_cid": 16947,
+    "server_id": 28112,
+    "client_id": 27159,
+    "png": "01_Cabeceira.png",
+    "original": "01_Cabeceira.png",
+    "sha256": "63d196a6134ebf81b7ca8a833d984d1fc2ba08d6bca654a59c148e24c65b995a",
+    "layout": "64x64 RGBA 8, estatico",
+    "policy": "Clonar DAT/OTB da cama horizontal, preservar aparencia natalina nos dois estados e configurar o par no XML"
+  },
+  {
+    "operation": "import-cloned-items",
+    "name": "Cama Natalina",
+    "usage": "horizontal vazia (pacote 28101)",
+    "source_sid": 17833,
+    "source_cid": 16948,
+    "server_id": 28113,
+    "client_id": 27160,
+    "png": "02_Peseira.png",
+    "original": "02_Peseira.png",
+    "sha256": "73d5cc49842f0ee719126eea881cb25a1a635e019005b0b44ce271400e8cf0f5",
+    "layout": "64x64 RGBA 8, estatico",
+    "policy": "Clonar DAT/OTB da cama horizontal, preservar aparencia natalina nos dois estados e configurar o par no XML"
+  },
+  {
+    "operation": "import-cloned-items",
+    "name": "Cama Natalina",
+    "usage": "horizontal ocupada (pacote 28101)",
+    "source_sid": 17881,
+    "source_cid": 16996,
+    "server_id": 28114,
+    "client_id": 27161,
+    "png": "03_Cabeceira_ocupada.png",
+    "original": "01_Cabeceira.png",
+    "sha256": "63d196a6134ebf81b7ca8a833d984d1fc2ba08d6bca654a59c148e24c65b995a",
+    "layout": "64x64 RGBA 8, estatico",
+    "policy": "Clonar DAT/OTB da cama horizontal, preservar aparencia natalina nos dois estados e configurar o par no XML"
+  },
+  {
+    "operation": "import-cloned-items",
+    "name": "Cama Natalina",
+    "usage": "horizontal ocupada (pacote 28101)",
+    "source_sid": 17882,
+    "source_cid": 16997,
+    "server_id": 28115,
+    "client_id": 27162,
+    "png": "04_Peseira_ocupada.png",
+    "original": "02_Peseira.png",
+    "sha256": "73d5cc49842f0ee719126eea881cb25a1a635e019005b0b44ce271400e8cf0f5",
+    "layout": "64x64 RGBA 8, estatico",
+    "policy": "Clonar DAT/OTB da cama horizontal, preservar aparencia natalina nos dois estados e configurar o par no XML"
+  }
+]

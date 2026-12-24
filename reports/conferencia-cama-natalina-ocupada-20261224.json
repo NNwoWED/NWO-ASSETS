@@ -1,0 +1,30 @@
+{
+  "passou": true,
+  "html": "conferencia.html",
+  "server_ids": {
+    "27990": 27105,
+    "27991": 27106,
+    "27992": 27107,
+    "27993": 27108,
+    "28112": 27159,
+    "28113": 27160,
+    "28114": 27161,
+    "28115": 27162,
+    "28116": 27163,
+    "28117": 27164
+  },
+  "pixels_iguais_a_previa": true,
+  "mapa_oficial_sha256": "6E3373ED220FB5E7AD79DF0F671CA077C9B96EFEE2F2254822C9B637F91BFF23",
+  "casas": 203,
+  "camas": {
+    "vertical": 136,
+    "horizontal": 98
+  },
+  "cliques_simulados_28101": 468,
+  "transformacoes_de_id_simuladas": 936,
+  "clientes": [
+    "PC",
+    "mobile"
+  ],
+  "verificacao": "Lua com API simulada, ciclos por XML e pixels do DAT/SPR. Sem executar o jogo."
+}

@@ -1,0 +1,159 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\cama-natalina-horizontal.csv",
+  "reference": null,
+  "item_count": 4,
+  "detached_existing_server_ids": [],
+  "target_server_id_range": [
+    28112,
+    28115
+  ],
+  "target_client_id_range": [
+    27159,
+    27162
+  ],
+  "new_sprite_count": 12,
+  "sprite_id_range": [
+    358122,
+    358133
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 17832,
+      "source_client_id": 16947,
+      "target_server_id": 28112,
+      "target_client_id": 27159,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\01_Cabeceira.png",
+      "source_sha256": "63D196A6134EBF81B7CA8A833D984D1FC2BA08D6BCA654A59C148E24C65B995A",
+      "image_size": [
+        64,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 4,
+      "sprite_id_range": [
+        358122,
+        358125
+      ],
+      "sprite_hash": "22DAD151E6D4581102DBCEBE99AB5708"
+    },
+    {
+      "sequence": 2,
+      "source_server_id": 17833,
+      "source_client_id": 16948,
+      "target_server_id": 28113,
+      "target_client_id": 27160,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\02_Peseira.png",
+      "source_sha256": "73D5CC49842F0EE719126EEA881CB25A1A635E019005B0B44CE271400E8CF0F5",
+      "image_size": [
+        64,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 2,
+      "sprite_id_range": [
+        358126,
+        358127
+      ],
+      "sprite_hash": "0F9E19881FA28B136FC651B0596C15A6"
+    },
+    {
+      "sequence": 3,
+      "source_server_id": 17881,
+      "source_client_id": 16996,
+      "target_server_id": 28114,
+      "target_client_id": 27161,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\03_Cabeceira_ocupada.png",
+      "source_sha256": "63D196A6134EBF81B7CA8A833D984D1FC2BA08D6BCA654A59C148E24C65B995A",
+      "image_size": [
+        64,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 4,
+      "sprite_id_range": [
+        358128,
+        358131
+      ],
+      "sprite_hash": "22DAD151E6D4581102DBCEBE99AB5708"
+    },
+    {
+      "sequence": 4,
+      "source_server_id": 17882,
+      "source_client_id": 16997,
+      "target_server_id": 28115,
+      "target_client_id": 27162,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\04_Peseira_ocupada.png",
+      "source_sha256": "73D5CC49842F0EE719126EEA881CB25A1A635E019005B0B44CE271400E8CF0F5",
+      "image_size": [
+        64,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 2,
+      "sprite_id_range": [
+        358132,
+        358133
+      ],
+      "sprite_hash": "0F9E19881FA28B136FC651B0596C15A6"
+    }
+  ],
+  "xml": {
+    "source_definitions": 4,
+    "target_definitions_written": 4,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      28112,
+      28113,
+      28114,
+      28115
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 9043414,
+    "item_nodes_scanned": 2515092
+  },
+  "dry_run": true,
+  "passed": true
+}

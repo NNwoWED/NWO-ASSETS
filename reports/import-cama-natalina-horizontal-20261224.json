@@ -1,0 +1,246 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\cama-natalina-horizontal.csv",
+  "reference": null,
+  "item_count": 4,
+  "detached_existing_server_ids": [],
+  "target_server_id_range": [
+    28112,
+    28115
+  ],
+  "target_client_id_range": [
+    27159,
+    27162
+  ],
+  "new_sprite_count": 12,
+  "sprite_id_range": [
+    358122,
+    358133
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 17832,
+      "source_client_id": 16947,
+      "target_server_id": 28112,
+      "target_client_id": 27159,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\01_Cabeceira.png",
+      "source_sha256": "63D196A6134EBF81B7CA8A833D984D1FC2BA08D6BCA654A59C148E24C65B995A",
+      "image_size": [
+        64,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 4,
+      "sprite_id_range": [
+        358122,
+        358125
+      ],
+      "sprite_hash": "22DAD151E6D4581102DBCEBE99AB5708"
+    },
+    {
+      "sequence": 2,
+      "source_server_id": 17833,
+      "source_client_id": 16948,
+      "target_server_id": 28113,
+      "target_client_id": 27160,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\02_Peseira.png",
+      "source_sha256": "73D5CC49842F0EE719126EEA881CB25A1A635E019005B0B44CE271400E8CF0F5",
+      "image_size": [
+        64,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 2,
+      "sprite_id_range": [
+        358126,
+        358127
+      ],
+      "sprite_hash": "0F9E19881FA28B136FC651B0596C15A6"
+    },
+    {
+      "sequence": 3,
+      "source_server_id": 17881,
+      "source_client_id": 16996,
+      "target_server_id": 28114,
+      "target_client_id": 27161,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\03_Cabeceira_ocupada.png",
+      "source_sha256": "63D196A6134EBF81B7CA8A833D984D1FC2BA08D6BCA654A59C148E24C65B995A",
+      "image_size": [
+        64,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 4,
+      "sprite_id_range": [
+        358128,
+        358131
+      ],
+      "sprite_hash": "22DAD151E6D4581102DBCEBE99AB5708"
+    },
+    {
+      "sequence": 4,
+      "source_server_id": 17882,
+      "source_client_id": 16997,
+      "target_server_id": 28115,
+      "target_client_id": 27162,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\04_Peseira_ocupada.png",
+      "source_sha256": "73D5CC49842F0EE719126EEA881CB25A1A635E019005B0B44CE271400E8CF0F5",
+      "image_size": [
+        64,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 2,
+      "sprite_id_range": [
+        358132,
+        358133
+      ],
+      "sprite_hash": "0F9E19881FA28B136FC651B0596C15A6"
+    }
+  ],
+  "xml": {
+    "source_definitions": 4,
+    "target_definitions_written": 4,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      28112,
+      28113,
+      28114,
+      28115
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 9043414,
+    "item_nodes_scanned": 2515092
+  },
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261224-024719-477187",
+    "created_at": "2026-12-24T02:47:35.969102-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261224-024719-477187",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 5064555,
+        "sha256": "EECC513C2931C3C5EF0D89CCFF5F5AE6F4A3C5377326E4CDC99853F2E4336F66"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 586487617,
+        "sha256": "54ED8B0ADA03D6868A874EE1D7BB9FF0C32AF45F2E8ECBB6F29382EDE2B629AE"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1117083,
+        "sha256": "D727C16A49C7ED555A5D0042A7425834B3979AA63329237F6BAEE837DEC5BAE0"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 94375813,
+        "sha256": "FB811FC61E02B0B013189BBB3A5CEBA265EA99F3225E6A7E7D4E0F9193BB1D83"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261224-024719-477187\\860.rar",
+        "size": 98605039,
+        "sha256": "EB36E15ED53B9A12F9157E8326BB42FA6146F47C6F82260D12540618EFEA4F08"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261224-024719-477187\\items.rar",
+        "size": 536808,
+        "sha256": "00D340D7760172E4C3148F9667215301278D773918C047F5179B3536907C19F7"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261224-024719-477187\\world.zip",
+        "size": 22498003,
+        "sha256": "FAB5F8B41BF245E90A0CD77C52E77386F418DDB63B2E639AAE63A2539CA0B69F"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "output_hashes": {
+    "dat": "7070AEB254119659971B9EBA3520E74D5CE5B604811DFF7E0E5EAE91A075D276",
+    "spr": "7E0BE9388252567822A49D903436F5B5075BA96E1F986ED9C6F465692BC258F1",
+    "otb": "BB0F1A900B2F73775477D83523F4E607EDDB23882577D33E603AE47762B9CB5F",
+    "xml": "F1E623160DFEABE9DC8DE3E07189AD21EA534C7BB3F327D26562A0BD758BF7BC"
+  },
+  "transaction_committed": true,
+  "old_dat_records_preserved": true,
+  "old_otb_nodes_preserved": true,
+  "non_target_otb_nodes_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "final_validation_passed": true,
+  "warnings": [
+    "OTB possui 50 lacunas entre Server IDs"
+  ],
+  "errors": [],
+  "passed": true
+}

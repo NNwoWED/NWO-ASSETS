@@ -1,0 +1,171 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\cama-natalina-peseira-20261224\\itens.csv",
+  "profile": "tibia-860-v2-custom-extended",
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261224-031503-590528",
+    "created_at": "2026-12-24T03:15:18.346235-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261224-031503-590528",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 5064671,
+        "sha256": "7070AEB254119659971B9EBA3520E74D5CE5B604811DFF7E0E5EAE91A075D276"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 586512885,
+        "sha256": "7E0BE9388252567822A49D903436F5B5075BA96E1F986ED9C6F465692BC258F1"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1117227,
+        "sha256": "BB0F1A900B2F73775477D83523F4E607EDDB23882577D33E603AE47762B9CB5F"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 94375813,
+        "sha256": "FB811FC61E02B0B013189BBB3A5CEBA265EA99F3225E6A7E7D4E0F9193BB1D83"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261224-031503-590528\\860.rar",
+        "size": 98677278,
+        "sha256": "67A24AA4E4E924E00FCDCC4F41CB2C1366FB26CE0B32E10EE833FD4969418C05"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261224-031503-590528\\items.rar",
+        "size": 536878,
+        "sha256": "4675FE25507A27B9C1BC73417FE41E96F4D5A96105B7426CAD70B4D3F06A5962"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261224-031503-590528\\world.zip",
+        "size": 22498003,
+        "sha256": "FAB5F8B41BF245E90A0CD77C52E77386F418DDB63B2E639AAE63A2539CA0B69F"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "sprite_hash_gate": {
+    "sample_count": 64,
+    "mismatch_count": 0,
+    "mismatches": [],
+    "passed": true
+  },
+  "item_count": 2,
+  "new_sprite_count": 8,
+  "sprite_id_range": [
+    358134,
+    358141
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "client_id": 27106,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\cama-natalina-peseira-20261224\\preparados\\peseira-vazia.png",
+      "file_sha256": "5F2E8600918A31909432CACE9AA2BDCAA3AB0BDD74C6E485258F44F279DD5785",
+      "pixels_sha256": "12BA0C486C987F889C9FD350D7915AC2E91BED1A9480A522C26EC05102AE1633",
+      "image_width": 64,
+      "image_height": 64,
+      "width_tiles": 2,
+      "height_tiles": 2,
+      "frames": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_ids": [
+        358134,
+        358135,
+        358136,
+        358137
+      ],
+      "sprite_hash": "BFF04DFACE323A4D47961865745320B5",
+      "layout_preserved": true,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_sequence": [],
+      "frame_durations_ms": []
+    },
+    {
+      "sequence": 2,
+      "client_id": 27108,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\cama-natalina-peseira-20261224\\preparados\\peseira-ocupada.png",
+      "file_sha256": "5F2E8600918A31909432CACE9AA2BDCAA3AB0BDD74C6E485258F44F279DD5785",
+      "pixels_sha256": "12BA0C486C987F889C9FD350D7915AC2E91BED1A9480A522C26EC05102AE1633",
+      "image_width": 64,
+      "image_height": 64,
+      "width_tiles": 2,
+      "height_tiles": 2,
+      "frames": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_ids": [
+        358138,
+        358139,
+        358140,
+        358141
+      ],
+      "sprite_hash": "BFF04DFACE323A4D47961865745320B5",
+      "layout_preserved": true,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_sequence": [],
+      "frame_durations_ms": []
+    }
+  ],
+  "otb_nodes_updated": {
+    "27106": 1,
+    "27108": 1
+  },
+  "transaction_committed": true,
+  "output_hashes": {
+    "dat": "5720D93337F46D11903E43F3EDBD25777B1250D2D46552F303160DDEED35567C",
+    "spr": "4CA6A7144B0E800AEA61962A0AA4F179A84238D3CF8901E90FF9EF697A47DADF",
+    "otb": "1271F71A1674CC71429D42B9FE9649B41822EB793E4FDA326446EA0714E5D6E6"
+  },
+  "dat_non_targets_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "layout_preserved_client_ids": [
+    27106,
+    27108
+  ],
+  "untouched_files_preserved": true,
+  "map_byte_equal": true,
+  "final_validation_passed": true,
+  "warnings": [
+    "OTB possui 50 lacunas entre Server IDs"
+  ],
+  "errors": [],
+  "passed": true
+}
