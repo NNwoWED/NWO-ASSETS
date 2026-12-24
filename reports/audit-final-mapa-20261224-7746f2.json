@@ -1,0 +1,2546 @@
+{
+  "passed": true,
+  "old": "FB811FC61E02B0B013189BBB3A5CEBA265EA99F3225E6A7E7D4E0F9193BB1D83",
+  "new": "7746F29465D075D5C5CDAEDDE42A61003EF857B40C1D4E628EEF1BE7E703833F",
+  "before": {
+    "version": 2,
+    "width": 3000,
+    "height": 3000,
+    "itemsMajorVersion": 3,
+    "itemsMinorVersion": 20,
+    "tiles": 9043414,
+    "nodes": 11975709,
+    "tileAreas": 416424,
+    "bytes": 94375813,
+    "areas": [],
+    "mapDataEnd": 94375811,
+    "metadataHash": "d658539f006d7a1c591b64a2beacf701d599f87e5e64126ba818f5867a7ead90"
+  },
+  "after": {
+    "version": 2,
+    "width": 3000,
+    "height": 3000,
+    "itemsMajorVersion": 3,
+    "itemsMinorVersion": 20,
+    "tiles": 9043534,
+    "nodes": 11975834,
+    "tileAreas": 416425,
+    "bytes": 94376784,
+    "areas": [],
+    "mapDataEnd": 94376782,
+    "metadataHash": "d658539f006d7a1c591b64a2beacf701d599f87e5e64126ba818f5867a7ead90"
+  },
+  "changed_tiles": 146,
+  "counts": {
+    "modified": 26,
+    "added": 120
+  },
+  "floors": {
+    "4": {
+      "tiles": 10,
+      "bounds": [
+        [
+          894,
+          918
+        ],
+        [
+          2598,
+          2611
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    "6": {
+      "tiles": 3,
+      "bounds": [
+        [
+          933,
+          1235
+        ],
+        [
+          721,
+          2605
+        ],
+        [
+          6,
+          6
+        ]
+      ]
+    },
+    "7": {
+      "tiles": 133,
+      "bounds": [
+        [
+          924,
+          937
+        ],
+        [
+          2054,
+          2632
+        ],
+        [
+          7,
+          7
+        ]
+      ]
+    }
+  },
+  "positions": [
+    {
+      "pos": [
+        1235,
+        721,
+        6
+      ],
+      "before": {
+        "items": [
+          18235,
+          17360,
+          14947,
+          27802,
+          27802,
+          27802,
+          27802,
+          27802,
+          6758,
+          6611,
+          27892
+        ],
+        "house": null,
+        "flags": 0
+      },
+      "after": {
+        "items": [
+          101,
+          17360,
+          14947,
+          27802,
+          27802,
+          27802,
+          27802,
+          27802,
+          6758,
+          6611,
+          27892
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        937,
+        2054,
+        7
+      ],
+      "before": {
+        "items": [
+          3171,
+          14526
+        ],
+        "house": null,
+        "flags": 8
+      },
+      "after": {
+        "items": [
+          3171,
+          14526
+        ],
+        "house": null,
+        "flags": 8
+      }
+    },
+    {
+      "pos": [
+        894,
+        2600,
+        4
+      ],
+      "before": {
+        "items": [
+          6583
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          6583,
+          7003
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        895,
+        2600,
+        4
+      ],
+      "before": {
+        "items": [
+          670,
+          6611,
+          7003
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          670,
+          6611,
+          27904
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        896,
+        2599,
+        4
+      ],
+      "before": {
+        "items": [
+          670,
+          4995
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          670,
+          27896
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        897,
+        2599,
+        4
+      ],
+      "before": {
+        "items": [
+          670,
+          27895
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        896,
+        2600,
+        4
+      ],
+      "before": {
+        "items": [
+          6580,
+          27904
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          6580
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        917,
+        2599,
+        4
+      ],
+      "before": {
+        "items": [
+          670,
+          27898
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        918,
+        2598,
+        4
+      ],
+      "before": {
+        "items": [
+          6588,
+          27897
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          6588,
+          27899
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        917,
+        2600,
+        4
+      ],
+      "before": {
+        "items": [
+          6967,
+          4745
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          6967,
+          4745,
+          27898
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        930,
+        2605,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2606,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2607,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2605,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2606,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2607,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6583
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        933,
+        2605,
+        6
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          4737
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        934,
+        2605,
+        6
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          4737
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2604,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          14892
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2605,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2606,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2607,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        933,
+        2604,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          14892
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        934,
+        2604,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          14892
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        913,
+        2611,
+        4
+      ],
+      "before": {
+        "items": [
+          6582,
+          27898
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          6582
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        914,
+        2611,
+        4
+      ],
+      "before": {
+        "items": [
+          6592
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          6592,
+          27898
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        925,
+        2621,
+        7
+      ],
+      "before": {
+        "items": [
+          6587
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        930,
+        2608,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2609,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2610,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2611,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2608,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2609,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2610,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2611,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6583
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2608,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2609,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2610,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2611,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2612,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2613,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2614,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2615,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2612,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2613,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2614,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2615,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2612,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6583
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2613,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2614,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2615,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2616,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2617,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2618,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2619,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2616,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2617,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2618,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2619,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2616,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2617,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2618,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2619,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        928,
+        2623,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        929,
+        2623,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2620,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6583
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2621,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2622,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2623,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2620,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2621,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2622,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2623,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2620,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2621,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2622,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2623,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        933,
+        2620,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        933,
+        2623,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        924,
+        2626,
+        7
+      ],
+      "before": {
+        "items": [
+          6581
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        925,
+        2624,
+        7
+      ],
+      "before": {
+        "items": [
+          6587
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        925,
+        2625,
+        7
+      ],
+      "before": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        926,
+        2624,
+        7
+      ],
+      "before": {
+        "items": [
+          6589
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        926,
+        2625,
+        7
+      ],
+      "before": {
+        "items": [
+          6588
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        926,
+        2626,
+        7
+      ],
+      "before": {
+        "items": [
+          6582
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        927,
+        2625,
+        7
+      ],
+      "before": {
+        "items": [
+          6587
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        927,
+        2626,
+        7
+      ],
+      "before": {
+        "items": [
+          6593
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        924,
+        2629,
+        7
+      ],
+      "before": {
+        "items": [
+          6589
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        925,
+        2628,
+        7
+      ],
+      "before": {
+        "items": [
+          6583
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        925,
+        2630,
+        7
+      ],
+      "before": {
+        "items": [
+          6593
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        926,
+        2631,
+        7
+      ],
+      "before": {
+        "items": [
+          6583
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        927,
+        2632,
+        7
+      ],
+      "before": {
+        "items": [
+          6588
+        ],
+        "house": null,
+        "flags": 16
+      },
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 16
+      }
+    },
+    {
+      "pos": [
+        928,
+        2624,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        928,
+        2625,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        928,
+        2626,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        928,
+        2627,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        929,
+        2624,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        929,
+        2625,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        929,
+        2626,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6583
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        929,
+        2627,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6583
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2624,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2625,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2626,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2627,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2624,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2625,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2626,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2627,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2624,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2625,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2626,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2627,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        933,
+        2624,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        933,
+        2625,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        933,
+        2626,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        933,
+        2627,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        928,
+        2628,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6583
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        928,
+        2629,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        928,
+        2630,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        928,
+        2631,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        929,
+        2628,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6583
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        929,
+        2629,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        929,
+        2630,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        929,
+        2631,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2628,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2629,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2630,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2631,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2628,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2629,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2630,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2631,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2628,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2629,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2630,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2631,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        933,
+        2628,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        933,
+        2629,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        933,
+        2630,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        933,
+        2631,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          6590
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        928,
+        2632,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        929,
+        2632,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        930,
+        2632,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        931,
+        2632,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        932,
+        2632,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    },
+    {
+      "pos": [
+        933,
+        2632,
+        7
+      ],
+      "before": null,
+      "after": {
+        "items": [
+          670
+        ],
+        "house": null,
+        "flags": 0
+      }
+    }
+  ],
+  "item_mapping": {
+    "101": 101,
+    "670": 799,
+    "3171": 518,
+    "4737": 4726,
+    "4745": 4734,
+    "4995": 4994,
+    "6580": 6580,
+    "6581": 6581,
+    "6582": 6582,
+    "6583": 6583,
+    "6587": 6587,
+    "6588": 6588,
+    "6589": 6589,
+    "6590": 6590,
+    "6592": 6592,
+    "6593": 6593,
+    "6611": 6611,
+    "6758": 6758,
+    "6967": 6967,
+    "7003": 7003,
+    "14526": 13649,
+    "14892": 14009,
+    "14947": 14062,
+    "17360": 16475,
+    "18235": 17350,
+    "27802": 26917,
+    "27892": 27007,
+    "27895": 27010,
+    "27896": 27011,
+    "27897": 27012,
+    "27898": 27013,
+    "27899": 27014,
+    "27904": 27019
+  },
+  "gained": {
+    "101": 1,
+    "7003": 1,
+    "27904": 1,
+    "27896": 1,
+    "27899": 1,
+    "27898": 2,
+    "670": 99,
+    "6590": 22,
+    "6583": 8,
+    "4737": 2,
+    "14892": 3
+  },
+  "lost": {
+    "18235": 1,
+    "7003": 1,
+    "4995": 1,
+    "27895": 1,
+    "27904": 1,
+    "27898": 2,
+    "27897": 1,
+    "6587": 3,
+    "6581": 1,
+    "670": 1,
+    "6589": 2,
+    "6588": 2,
+    "6582": 1,
+    "6593": 2,
+    "6583": 2
+  },
+  "missing": [],
+  "metadata_equal": true,
+  "shader_sha256": "276193C8061D36960E632593F9624564039B34D71999C3E259E579A7C1D57D88"
+}

@@ -1,5 +1,13 @@
 # Atualizacoes
 
+## 24/12/2026 — Mapa da região de neve e sombras em Sunagakure
+
+- A região da dungeon do Boneco de Neve ganhou 120 posições nos andares 6 e 7. Em relação ao ZIP anterior, outras 26 posições mudaram nos andares 4, 6 e 7. A distribuição de spawns, as zonas de proteção e os vínculos das casas foram preservados.
+- O servidor passou a usar sombras de nuvens em duas regiões de Sunagakure e neve no andar 4 da dungeon. Os clientes de PC e mobile já possuem esses efeitos. A publicação do Studio abrange os pacotes do mapa e preserva seu XML de shaders local.
+- Cinco posições novas contêm somente sobreposições sem piso-base. O mapa oficial foi mantido com o item 4737 em x 933–934, y 2605, z 6 e o item 14892 em x 932–934, y 2604, z 7. As 120 posições novas estão sem a marcação de PvP.
+- O servidor, o NWO-ASSETS e o Studio compartilham o ZIP de SHA-256 `D48C21001CA5E89160C3BFD91B4DB228F23490501DAEB6F6AA164098F1FE2C1F`. O ZIP e o RAR do Studio contêm apenas `mapanovo.otbm`, de SHA-256 `7746F29465D075D5C5CDAEDDE42A61003EF857B40C1D4E628EEF1BE7E703833F`.
+- Versão de recuperação `20261224-051505-375533` testada e 37 destinos conferidos. Verificação do SPR no RME aprovada. Validação profunda sem erros, com o aviso anterior de 50 lacunas entre IDs no OTB. Relatórios em `reports/*-mapa-20261224-7746f2.json`.
+
 ## 24/12/2026 — Cama Natalina ocupada
 
 - O pacote 28101 mantém as camas vazias 27990/27991 na vertical e 28112/28113 na horizontal. Ao dormir, o servidor escolhe a cabeceira pelo sexo do personagem. Ao acordar, as duas partes voltam ao par vazio da mesma orientação.
