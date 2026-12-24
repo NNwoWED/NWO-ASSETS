@@ -1,0 +1,77 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "profile": {
+    "key": "tibia-860-v2-custom-extended",
+    "client_version": 860,
+    "label": "Tibia 8.60 v2 customizado com features OTFI",
+    "dat_signature": "0x4C2C7993",
+    "spr_signature": "0x4C220594",
+    "metadata_reader": 5,
+    "otb_version_hint": "8.60"
+  },
+  "category": "items",
+  "id_kind": "server",
+  "requested_ids": [
+    28110,
+    28111
+  ],
+  "output_dir": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\guizos-dezembro-final-20261223",
+  "exported_count": 2,
+  "exported": [
+    {
+      "requested_id": 28110,
+      "client_id": 27157,
+      "server_ids": [
+        28110
+      ],
+      "name": "Kakashi's Guizos",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        357969
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\guizos-dezembro-final-20261223\\server-28110_client-27157_kakashi-s-guizos.png",
+      "size": 378,
+      "sha256": "4DD840F823AF2254B1113A6983D713A1B6C7BB495BF553B697756D93BFA16604"
+    },
+    {
+      "requested_id": 28111,
+      "client_id": 27158,
+      "server_ids": [
+        28111
+      ],
+      "name": "Kakashi's Guizos",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        357970
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\guizos-dezembro-final-20261223\\server-28111_client-27158_kakashi-s-guizos.png",
+      "size": 392,
+      "sha256": "1A0E8C9CC47FB1A425C7ACE6C58E548F99DF13D0DCBE8D087811E8C0D4598DAC"
+    }
+  ],
+  "sources": {
+    "dat": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat",
+      "sha256": "6011C068D89154105FA4AA7F57EBDB539E45F90ED557881D58AC2BA8B9655089"
+    },
+    "spr": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr",
+      "sha256": "800568433A427A9E2B0F5487DBC22973319E39F4DA96C8C1B8DE290B4A7A5AB2"
+    }
+  },
+  "passed": true
+}

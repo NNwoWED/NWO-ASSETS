@@ -1,0 +1,97 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\guizos-dezembro-20261223\\import-cloned-guizos-dezembro.csv",
+  "reference": null,
+  "item_count": 2,
+  "detached_existing_server_ids": [],
+  "target_server_id_range": [
+    28110,
+    28111
+  ],
+  "target_client_id_range": [
+    27157,
+    27158
+  ],
+  "new_sprite_count": 2,
+  "sprite_id_range": [
+    357969,
+    357970
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 27501,
+      "source_client_id": 26616,
+      "target_server_id": 28110,
+      "target_client_id": 27157,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\guizos-dezembro-20261223\\server-27501_client-26616_kakashi-s-guizos.png",
+      "source_sha256": "4DD840F823AF2254B1113A6983D713A1B6C7BB495BF553B697756D93BFA16604",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        357969,
+        357969
+      ],
+      "sprite_hash": "788CD320EABE6342E4875CD71375B350"
+    },
+    {
+      "sequence": 2,
+      "source_server_id": 27502,
+      "source_client_id": 26617,
+      "target_server_id": 28111,
+      "target_client_id": 27158,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\guizos-dezembro-20261223\\server-27502_client-26617_kakashi-s-guizos.png",
+      "source_sha256": "1A0E8C9CC47FB1A425C7ACE6C58E548F99DF13D0DCBE8D087811E8C0D4598DAC",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        357970,
+        357970
+      ],
+      "sprite_hash": "9936009B9CFAC8D36769567DAA1CA3E5"
+    }
+  ],
+  "xml": {
+    "source_definitions": 2,
+    "target_definitions_written": 2,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      28110,
+      28111
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 9043414,
+    "item_nodes_scanned": 2515092
+  },
+  "dry_run": true,
+  "passed": true
+}

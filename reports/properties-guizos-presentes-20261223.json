@@ -1,0 +1,233 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\importados\\guizos-dezembro-20261223\\integracao-presentes.csv",
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261223-234243-195412",
+    "created_at": "2026-12-23T23:42:57.696247-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261223-234243-195412",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 5063792,
+        "sha256": "6011C068D89154105FA4AA7F57EBDB539E45F90ED557881D58AC2BA8B9655089"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 586353010,
+        "sha256": "800568433A427A9E2B0F5487DBC22973319E39F4DA96C8C1B8DE290B4A7A5AB2"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1117083,
+        "sha256": "FC7CE2FAA83986C29C7090E7FA260AA9F90B92EF12D8C7B5C50AB7EE0F195E37"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 94375813,
+        "sha256": "FB811FC61E02B0B013189BBB3A5CEBA265EA99F3225E6A7E7D4E0F9193BB1D83"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261223-234243-195412\\860.rar",
+        "size": 98714069,
+        "sha256": "8F5C3804FAD4B767401487755203013C0285FC0071118AF91D8F74D75F7821C8"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261223-234243-195412\\items.rar",
+        "size": 536804,
+        "sha256": "9607A72D0495D4A6ABC0265F8547067FE2B0211C4A9070CCC192B5456C5FCFC4"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261223-234243-195412\\world.zip",
+        "size": 22498003,
+        "sha256": "FAB5F8B41BF245E90A0CD77C52E77386F418DDB63B2E639AAE63A2539CA0B69F"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "item_count": 6,
+  "items": [
+    {
+      "sequence": 1,
+      "server_id": 27998,
+      "client_id": 27113,
+      "dat": {
+        "before": [
+          "pickupable"
+        ],
+        "after": [
+          "pickupable",
+          "stackable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x00000060",
+        "after_mask": "0x000000E0",
+        "before": [
+          "pickupable",
+          "movable"
+        ],
+        "after": [
+          "pickupable",
+          "movable",
+          "stackable"
+        ]
+      }
+    },
+    {
+      "sequence": 2,
+      "server_id": 27999,
+      "client_id": 27114,
+      "dat": {
+        "before": [
+          "pickupable"
+        ],
+        "after": [
+          "pickupable",
+          "stackable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x00000060",
+        "after_mask": "0x000000E0",
+        "before": [
+          "pickupable",
+          "movable"
+        ],
+        "after": [
+          "pickupable",
+          "movable",
+          "stackable"
+        ]
+      }
+    },
+    {
+      "sequence": 3,
+      "server_id": 28000,
+      "client_id": 27115,
+      "dat": {
+        "before": [
+          "pickupable"
+        ],
+        "after": [
+          "pickupable",
+          "stackable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x00000060",
+        "after_mask": "0x000000E0",
+        "before": [
+          "pickupable",
+          "movable"
+        ],
+        "after": [
+          "pickupable",
+          "movable",
+          "stackable"
+        ]
+      }
+    },
+    {
+      "sequence": 4,
+      "server_id": 28105,
+      "client_id": 27113,
+      "dat": {
+        "before": [
+          "pickupable"
+        ],
+        "after": [
+          "pickupable",
+          "stackable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x00000000",
+        "after_mask": "0x00000080",
+        "before": [],
+        "after": [
+          "stackable"
+        ]
+      }
+    },
+    {
+      "sequence": 5,
+      "server_id": 28106,
+      "client_id": 27114,
+      "dat": {
+        "before": [
+          "pickupable"
+        ],
+        "after": [
+          "pickupable",
+          "stackable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x00000000",
+        "after_mask": "0x00000080",
+        "before": [],
+        "after": [
+          "stackable"
+        ]
+      }
+    },
+    {
+      "sequence": 6,
+      "server_id": 28107,
+      "client_id": 27115,
+      "dat": {
+        "before": [
+          "pickupable"
+        ],
+        "after": [
+          "pickupable",
+          "stackable"
+        ]
+      },
+      "otb": {
+        "before_mask": "0x00000000",
+        "after_mask": "0x00000080",
+        "before": [],
+        "after": [
+          "stackable"
+        ]
+      }
+    }
+  ],
+  "transaction_committed": true,
+  "untouched_assets_preserved": true,
+  "final_validation_passed": true,
+  "warnings": [
+    "OTB possui 50 lacunas entre Server IDs"
+  ],
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,169 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "profile": {
+    "key": "tibia-860-v2-custom-extended",
+    "client_version": 860,
+    "label": "Tibia 8.60 v2 customizado com features OTFI",
+    "dat_signature": "0x4C2C7993",
+    "spr_signature": "0x4C220594",
+    "metadata_reader": 5,
+    "otb_version_hint": "8.60"
+  },
+  "category": "items",
+  "id_kind": "server",
+  "requested_ids": [
+    27998,
+    27999,
+    28000,
+    28105,
+    28106,
+    28107
+  ],
+  "output_dir": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\guizos-presentes-20261223",
+  "exported_count": 6,
+  "exported": [
+    {
+      "requested_id": 27998,
+      "client_id": 27113,
+      "server_ids": [
+        27998
+      ],
+      "name": "Presente Natalino Roxo",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        345289
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\guizos-presentes-20261223\\server-27998_client-27113_presente-natalino-roxo.png",
+      "size": 422,
+      "sha256": "6FCD32BF06EBDF0387B4C9BF9AC4A64FF668960D491E5AABAB9CE25E2909891F"
+    },
+    {
+      "requested_id": 27999,
+      "client_id": 27114,
+      "server_ids": [
+        27999
+      ],
+      "name": "Presente Natalino Verde",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        345290
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\guizos-presentes-20261223\\server-27999_client-27114_presente-natalino-verde.png",
+      "size": 424,
+      "sha256": "4EEB4DD100A6E1DF1E76C4084A9FAAF79236AFF09E1DA86B76169ECB4E1D9458"
+    },
+    {
+      "requested_id": 28000,
+      "client_id": 27115,
+      "server_ids": [
+        28000
+      ],
+      "name": "Presente Natalino Vermelho",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        345291
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\guizos-presentes-20261223\\server-28000_client-27115_presente-natalino-vermelho.png",
+      "size": 421,
+      "sha256": "00CD7682B84D649FC1B2364F9668806C1438DDD6A145F40CF87815633924DDFE"
+    },
+    {
+      "requested_id": 28105,
+      "client_id": 27113,
+      "server_ids": [
+        28105
+      ],
+      "name": "Presente Natalino Roxo",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        345289
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\guizos-presentes-20261223\\server-28105_client-27113_presente-natalino-roxo.png",
+      "size": 422,
+      "sha256": "6FCD32BF06EBDF0387B4C9BF9AC4A64FF668960D491E5AABAB9CE25E2909891F"
+    },
+    {
+      "requested_id": 28106,
+      "client_id": 27114,
+      "server_ids": [
+        28106
+      ],
+      "name": "Presente Natalino Verde",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        345290
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\guizos-presentes-20261223\\server-28106_client-27114_presente-natalino-verde.png",
+      "size": 424,
+      "sha256": "4EEB4DD100A6E1DF1E76C4084A9FAAF79236AFF09E1DA86B76169ECB4E1D9458"
+    },
+    {
+      "requested_id": 28107,
+      "client_id": 27115,
+      "server_ids": [
+        28107
+      ],
+      "name": "Presente Natalino Vermelho",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        345291
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\guizos-presentes-20261223\\server-28107_client-27115_presente-natalino-vermelho.png",
+      "size": 421,
+      "sha256": "00CD7682B84D649FC1B2364F9668806C1438DDD6A145F40CF87815633924DDFE"
+    }
+  ],
+  "sources": {
+    "dat": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat",
+      "sha256": "6011C068D89154105FA4AA7F57EBDB539E45F90ED557881D58AC2BA8B9655089"
+    },
+    "spr": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr",
+      "sha256": "800568433A427A9E2B0F5487DBC22973319E39F4DA96C8C1B8DE290B4A7A5AB2"
+    }
+  },
+  "passed": true
+}

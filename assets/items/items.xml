@@ -21752,13 +21752,13 @@
 		<attribute key="containerSize" value="15" />
 		<attribute key="forceSerialize" value="1" />
 	</item>
-	<item id="27998" article="um" name="Presente Natalino Roxo">
+	<item id="27998" article="um" name="Presente Natalino Roxo" plural="Presentes Natalinos Roxos">
 		<attribute key="weight" value="600" />
 	</item>
-	<item id="27999" article="um" name="Presente Natalino Verde">
+	<item id="27999" article="um" name="Presente Natalino Verde" plural="Presentes Natalinos Verdes">
 		<attribute key="weight" value="600" />
 	</item>
-	<item id="28000" article="um" name="Presente Natalino Vermelho">
+	<item id="28000" article="um" name="Presente Natalino Vermelho" plural="Presentes Natalinos Vermelhos">
 		<attribute key="weight" value="600" />
 	</item>
 	<item id="28001" article="a" name="Golden Stinger Amulet">
@@ -21915,5 +21915,11 @@
 	</item>
 	<item id="28109" article="um" name="Ferrão da Rainha" plural="Ferrões da Rainha">
 		<attribute key="market" value="1" />
+	</item>
+	<item id="28110" article="a" name="Kakashi's Guizos">
+		<attribute key="description" value="Ative de 25/12/2026 às 10h até 27/12/2026 às 23h59, no horário do servidor. Cada Guizo concede 1 hora de Double XP. O bônus ativado permanece até completar sua duração, mesmo após o prazo." />
+	</item>
+	<item id="28111" article="a" name="Kakashi's Guizos">
+		<attribute key="description" value="Uma oportunidade perdida." />
 	</item>
 </items>

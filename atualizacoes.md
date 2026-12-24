@@ -1,5 +1,12 @@
 # Atualizacoes
 
+## 23/12/2026 — Guizos de dezembro
+
+- Adicionados Kakashi's Guizos ativo (SID 28110, CID 27157) e vencido (SID 28111, CID 27158). Os PNGs 32×32 e as propriedades foram preservados a partir dos itens 27501 e 27502. O prazo do novo Guizo vai de 25/12/2026 às 10h até 27/12/2026 às 23h59.
+- Versão `20261223-233049-828500`. Conferidos os PNGs exportados, os vínculos individuais do OTB, o mapa oficial e as cópias do servidor, PC, mobile, RME e NWO-STUDIO. O SPR do RME foi enviado e conferido. Validação profunda sem erros, com as mesmas 50 lacunas de SID anteriores à inclusão.
+- Manifesto e PNGs em `importados/guizos-dezembro-20261223/`. Relatórios em `reports/import-guizos-dezembro-20261223.json`, `reports/sync-guizos-dezembro-20261223.json` e `reports/validation-guizos-dezembro-final-20261223.json`.
+- A integração com a main preserva os Presentes Natalinos empilháveis na mochila e os três vínculos de piso. A nova versão 20261223-234243-195412 reúne os ajustes nos seis SIDs e os dois Guizos. A comparação entre DAT e OTB não encontrou diferenças de empilhamento. Conferidos os 37 destinos da sincronização. Relatórios em `reports/properties-guizos-presentes-20261223.json`, `reports/validation-final-guizos-presentes-20261223.json` e `reports/sync-guizos-presentes-20261223.json`.
+
 ## 23/12/2026 — Ajustes de PvP e itens do mapa
 
 - O mapa do servidor recebeu a marcação PvP em 4.490 posições dos andares 2 a 7 na região da dungeon do Boneco de Neve, entre x 873 e 933, y 2580 e 2632. As zonas de proteção e os vínculos das casas foram preservados.
