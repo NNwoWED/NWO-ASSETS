@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "check": "static OTBM and OTB, floorchange from local and remote items.xml, Src-Nwo/tile.cpp Tile::__queryDestination",
+  "sid": 459,
+  "cid": 469,
+  "ramp": 26417,
+  "points": [
+    {
+      "stairs": [
+        771,
+        309,
+        5
+      ],
+      "ramp": [
+        771,
+        309,
+        6
+      ],
+      "down_to": [
+        771,
+        308,
+        6
+      ],
+      "up_to": [
+        771,
+        310,
+        5
+      ]
+    },
+    {
+      "stairs": [
+        772,
+        309,
+        5
+      ],
+      "ramp": [
+        772,
+        309,
+        6
+      ],
+      "down_to": [
+        772,
+        308,
+        6
+      ],
+      "up_to": [
+        772,
+        310,
+        5
+      ]
+    },
+    {
+      "stairs": [
+        773,
+        309,
+        5
+      ],
+      "ramp": [
+        773,
+        309,
+        6
+      ],
+      "down_to": [
+        773,
+        308,
+        6
+      ],
+      "up_to": [
+        773,
+        310,
+        5
+      ]
+    }
+  ],
+  "only_three_insertions": true
+}

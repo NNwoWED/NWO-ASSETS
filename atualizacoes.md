@@ -1,5 +1,12 @@
 # Atualizacoes
 
+## 25/12/2026 — Três pisos de escada no andar 5
+
+- O mapa recebeu três pisos de escada entre x 771 e 773, em y 309, z 5. O item 459 do servidor corresponde ao item 469 do cliente. As rampas 26417 do andar 6 já existiam.
+- A leitura do mapa, do OTB, do XML e da rotina de troca de andar confirmou pisos livres nos destinos da descida em y 308, z 6 e da subida em y 310, z 5. A verificação foi estática. Não houve outras mudanças no OTBM, nem alterações de spawns ou zonas de proteção.
+- O servidor, o NWO-ASSETS e o Studio compartilham o ZIP de SHA-256 `C36709F2C11B79CD8EEA6C86AC868CE7DF231736DB6E20B0115C9783CC4FFD09`. O ZIP e o RAR do Studio contêm apenas `mapanovo.otbm`, de SHA-256 `395AB6F72CA24789C3911C6B3F192A47B3E86F918ED9CFD9E323701085B1A17A`.
+- Versão de recuperação `20261225-021258-910031` testada e 37 destinos conferidos. Verificação do SPR no RME aprovada. Validação profunda sem erros, com o aviso anterior de 50 lacunas entre IDs no OTB. Relatórios em `reports/*-mapa-20261225-395ab6.json`.
+
 ## 24/12/2026 — Mapa da região de neve e sombras em Sunagakure
 
 - A região da dungeon do Boneco de Neve ganhou 120 posições nos andares 6 e 7. Em relação ao ZIP anterior, outras 26 posições mudaram nos andares 4, 6 e 7. A distribuição de spawns, as zonas de proteção e os vínculos das casas foram preservados.
