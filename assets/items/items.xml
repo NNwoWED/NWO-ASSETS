@@ -20372,51 +20372,51 @@
 	  <attribute key="description" value="Uma referência de paisagem de Emiko. Clique com o botão direito para observá-la. Abra a referência no local retratado para completá-la."/>
 </item>
 	<item id="26962" article="a" name="Baú Amaldiçoado">
-	  <attribute key="description" value="Velho Pescador — recipiente da missão. Apar?ncia provis?ria para valida??o da miss?o."/>
+	  <attribute key="description" value="Um baú antigo. Marcas de desgaste cobrem a tampa e a fechadura."/>
 </item>
 	<item id="26963" article="a" name="Chave Amaldiçoada">
 		<attribute key="weight" value="30" />
-	  <attribute key="description" value="Velho Pescador — chave pescada. Apar?ncia provis?ria para valida??o da miss?o."/>
+	  <attribute key="description" value="Uma chave antiga encontrada no rio. Para abrir o Baú Amaldiçoado, carregue os dois itens e use a chave."/>
 </item>
 	<item id="26964" article="a" name="Martelo Perdido de Hiroto">
 		<attribute key="weight" value="800" />
-	  <attribute key="description" value="Hiroto — objeto recuperado. Apar?ncia provis?ria para valida??o da miss?o."/>
+	  <attribute key="description" value="Um martelo antigo, passado de geração em geração na família de Hiroto. Apesar das marcas de uso, continua bem conservado."/>
 </item>
 	<item id="26965" article="a" name="Fragmento do Mapa I">
 		<attribute key="weight" value="40" />
-	  <attribute key="description" value="Kino Isan — fragmento 1/3. Apar?ncia provis?ria para valida??o da miss?o."/>
+	  <attribute key="description" value="Primeiro dos três fragmentos que faltam para completar o mapa de Kino Isan. Leve-o até ele."/>
 </item>
 	<item id="26966" article="a" name="Fragmento do Mapa II">
 		<attribute key="weight" value="40" />
-	  <attribute key="description" value="Kino Isan — fragmento 2/3. Apar?ncia provis?ria para valida??o da miss?o."/>
+	  <attribute key="description" value="Segundo dos três fragmentos que faltam para completar o mapa de Kino Isan. Leve-o até ele."/>
 </item>
 	<item id="26967" article="a" name="Fragmento do Mapa III">
 		<attribute key="weight" value="40" />
-	  <attribute key="description" value="Kino Isan — fragmento 3/3. Apar?ncia provis?ria para valida??o da miss?o."/>
+	  <attribute key="description" value="Terceiro dos três fragmentos que faltam para completar o mapa de Kino Isan. Leve-o até ele."/>
 </item>
 	<item id="26968" article="a" name="Mapa Completo">
-		<attribute key="description" value="Kino Isan — mapa com o destino da relíquia. Apar?ncia provis?ria para valida??o da miss?o."/>
+		<attribute key="description" value="Mapa reunido por Kino Isan. Abra-o para encontrar o local marcado com um X."/>
 		<attribute key="weight" value="30" />
 	</item>
 	<item id="26969" article="a" name="Relíquia Antiga">
 		<attribute key="type" value="key" />
 		<attribute key="weight" value="100" />
-	  <attribute key="description" value="Kino Isan — relíquia protegida por bandidos. Apar?ncia provis?ria para valida??o da miss?o."/>
+	  <attribute key="description" value="Uma relíquia encontrada nas ruínas do deserto. Suas inscrições podem revelar informações sobre o passado da região. Deve ser entregue a Kino Isan."/>
 </item>
 	<item id="26970" article="a" name="Frasco de Coleta">
 		<attribute key="weight" value="40" />
-	  <attribute key="description" value="Fuudo — frascos vazios para duas amostras. Apar?ncia provis?ria para valida??o da miss?o."/>
+	  <attribute key="description" value="Frasco entregue pelo Médico Fuudo para coletar uma amostra de água em um dos pontos indicados no mapa."/>
 </item>
 	<item id="26971" article="an" name="Amostra Contaminada">
 		<attribute key="weight" value="100" />
-	  <attribute key="description" value="Fuudo — amostras de água. Apar?ncia provis?ria para valida??o da miss?o."/>
+	  <attribute key="description" value="Uma amostra de água contaminada. Entregue as duas amostras ao Médico Fuudo para análise."/>
 </item>
 	<item id="26972" article="a" name="Barril de Veneno">
 		<attribute key="containerSize" value="25" />
-	  <attribute key="description" value="Fuudo — objeto de sabotagem no mundo. Apar?ncia provis?ria para valida??o da miss?o."/>
+	  <attribute key="description" value="Um barril de veneno. Examine-o em busca de pistas sobre quem contaminou a água."/>
 </item>
 	<item id="26973" article="a" name="Selo dos Sabotadores">
-		<attribute key="description" value="Fuudo — prova obtida dos barris. Apar?ncia provis?ria para valida??o da miss?o."/>
+		<attribute key="description" value="Um selo encontrado entre os barris de veneno. Pode ajudar o Médico Fuudo a identificar os responsáveis pela contaminação."/>
 		<attribute key="weight" value="30" />
 	</item>
 	<item id="26974" article="a" name="Relatório Lacrado">
@@ -20438,10 +20438,10 @@
 	</item>
 	<item id="26979" article="an" name="Elixir da Névoa">
 		<attribute key="weight" value="100" />
-	  <attribute key="description" value="Mayu — consumível de esquiva PvE por 30 minutos. Apar?ncia provis?ria para valida??o da miss?o."/>
+	  <attribute key="description" value="Concede 5% de chance de esquiva contra monstros por 30 minutos."/>
 </item>
 	<item id="26980" article="a" name="Pergaminho de Selamento Antigo">
-		<attribute key="description" value="Mayu — item-chave permanente do Codex. Apar?ncia provis?ria para valida??o da miss?o."/>
+		<attribute key="description" value="Um pergaminho antigo com inscrições de selamento estudadas por Mayu."/>
 		<attribute key="weight" value="30" />
 	</item>
 	<item id="26981" article="a" name="Scrap Cloth" plural="Scrap Cloths">
@@ -20549,11 +20549,11 @@
 	<item id="27043" name="Chakra Pouch" />
 	<item id="27044" article="a" name="Frasco de Coleta">
 		<attribute key="weight" value="40" />
-	  <attribute key="description" value="Fuudo — frascos vazios para duas amostras. Apar?ncia provis?ria para valida??o da miss?o."/>
+	  <attribute key="description" value="Frasco entregue pelo Médico Fuudo para coletar uma amostra de água em um dos pontos indicados no mapa."/>
 </item>
 	<item id="27045" article="an" name="Amostra Contaminada">
 		<attribute key="weight" value="100" />
-	  <attribute key="description" value="Fuudo — amostras de água. Apar?ncia provis?ria para valida??o da miss?o."/>
+	  <attribute key="description" value="Uma amostra de água contaminada. Entregue as duas amostras ao Médico Fuudo para análise."/>
 </item>
 <item id="27046" name="Roof" />
 	<item id="27047" article="a" name="19-10 Bandana" >

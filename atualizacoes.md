@@ -1061,3 +1061,8 @@ Versão anterior à edição `20261204-013952-092559`. Resultado em [relatório 
 - O pacote do servidor acompanha o cadastro de 69 casas de Iwagakure e duas posições de decoração natalina. Os três ZIPs do servidor, NWO-ASSETS e NWO-STUDIO contêm somente o mapa oficial, com SHA-256 do OTBM `B85C245ADA128868CBD15B5C1994200EA3AFD8BB5CCD787E7AF8EC96038E700B` e do ZIP `205C9DB0C06686D7E25F469644B3C9D23127A901717628A88BD86F11B1BC36EE`.
 - Os 231 cadastros de casas conferem com as respectivas áreas caminháveis. O mapa usa 10.634 IDs distintos de itens, todos presentes no OTB. Nenhum pertence à faixa de 50 IDs livres apontada na validação.
 - Backup `20261222-055517-253796`. A validação profunda, o RAR do mapa do Studio e a referência SPR do RME passaram na conferência. Os relatórios estão em `reports/archives-mapa-zip-20261222-b85c24.json` e `reports/validation-final-mapa-zip-20261222-b85c24.json`.
+
+## 26/12/2026 — Descrições de itens de missão
+
+- Corrigidas 16 descrições em items.xml de itens do Velho Pescador, de Hiroto, de Kino Isan, do Médico Fuudo e de Mayu. Removidas notas de teste e corrigida a acentuação. SIDs 26962 a 26973, 26979, 26980, 27044 e 27045. CIDs 26077 a 26088, 26094, 26095, 26159 e 26160. Sem alteração de PNG, DAT, SPR, OTB, mapa ou regras de missão.
+- Textos compatíveis com ISO-8859-1. XML em UTF-8 sincronizado com o servidor, o RME e o NWO-STUDIO. Conferidos os 37 destinos e a referência do SPR do RME. Validação profunda sem erros, com o mesmo aviso anterior de 50 lacunas de SID. Relatórios em reports/textos-missoes-1798307191435-final.json e reports/textos-missoes-1798307191435-sync.json.
