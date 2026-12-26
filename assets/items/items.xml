@@ -16809,7 +16809,6 @@
 		<attribute key="market" value="1" />
 	</item>
 	<item id="14528" article="a" name="Monk Ring">
-		<attribute key="clientid" value="10595" />
 		<attribute key="description" value="Chakra 50 a cada 3 segundos." />
 		<attribute key="weight" value="20" />
 		<attribute key="armor" value="100" />
@@ -21655,6 +21654,7 @@
 	<item id="27920" article="um" name="Pilar de Madeira" />
 	<item id="27921" article="um" name="Totem com Fogo" />
 	<item id="27922" article="um" name="Token Natalino" plural="Tokens Natalinos">
+		<attribute key="description" value="Moeda do evento de Natal. Vinculado ao personagem: não pode ser trocado." />
 	</item>
 	<item id="27923" article="uma" name="Mochila Natalina" plural="Mochilas Natalinas">
 		<attribute key="containerSize" value="30" />
@@ -21762,6 +21762,7 @@
 		<attribute key="description" value="Requisito: nível 1 | Cura: 40 HP/s | Duração: 10 minutos." />
 	</item>
 	<item id="27997" article="um" name="Baú de Presente Natalino">
+		<attribute key="description" value="Fixo na house. Para recolher, esvazie o baú e use um Construction Kit nele." />
 		<attribute key="weight" value="8000" />
 		<attribute key="containerSize" value="15" />
 		<attribute key="forceSerialize" value="1" />
@@ -21915,7 +21916,7 @@
 		<attribute key="weight" value="3500" />
 	</item>
 	<item id="28104" article="um" name="Pacote do Baú de Presente Natalino">
-		<attribute key="description" value="Coloque no piso da sua house e use para montar o Baú de Presente Natalino." />
+		<attribute key="description" value="Coloque no piso da sua house e use para montar o Baú de Presente Natalino. Para recolher depois, esvazie o baú e use um Construction Kit nele." />
 		<attribute key="weight" value="3500" />
 	</item>
 	<item id="28105" article="um" name="Presente Natalino Roxo">

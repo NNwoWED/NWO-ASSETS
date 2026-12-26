@@ -1,5 +1,11 @@
 # Atualizacoes
 
+## 26/12/2026 — Monk Ring e Vitality Pill
+
+- O Monk Ring (SID 14528) voltou a usar o CID 13651 do OTB. Removemos do XML o valor 10595, reservado à Vitality Pill (SID 11479). Atualizamos os três índices do catálogo do servidor sem alterar as propriedades dos itens nem os arquivos DAT, SPR e OTB.
+- Incorporamos à base as descrições dos itens 27922, 27997 e 28104 do commit `4e25a403` do servidor. A sincronização conferiu 37 destinos. Apenas as cópias de `items.xml` do servidor, RME e Studio precisaram de atualização.
+- O teste offline no PC e no mobile conferiu os textos dos itens com duas ordens de carregamento. A validação profunda passou antes e depois da alteração, com o aviso preexistente de 50 lacunas entre IDs no OTB. Verificação do SPR no RME aprovada. Relatórios em `reports/*-monk-ring-20261226-042949.json`.
+
 ## 25/12/2026 — Alçapões no andar 6 e vegetação no andar 8
 
 - Em x 866 e 868, y 441, z 6, os alçapões 3137 substituíram as escadas 432. Ambos os itens permitem descer. A conferência estática das escadas 15159 e da rotina de troca de andar indicou pisos livres na descida em y 442, z 7 e na volta em y 440, z 6.
