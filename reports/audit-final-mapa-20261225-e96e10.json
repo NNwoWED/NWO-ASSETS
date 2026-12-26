@@ -1,0 +1,181 @@
+{
+  "passed": true,
+  "old": "395AB6F72CA24789C3911C6B3F192A47B3E86F918ED9CFD9E323701085B1A17A",
+  "new": "E96E10EC902358AA88F530286BC9C19C4D1D701C5A3FB5F87605453DFEFF2CD5",
+  "before": {
+    "version": 2,
+    "width": 3000,
+    "height": 3000,
+    "itemsMajorVersion": 3,
+    "itemsMinorVersion": 20,
+    "tiles": 9043537,
+    "nodes": 11975837,
+    "tileAreas": 416425,
+    "bytes": 94376808,
+    "areas": [],
+    "mapDataEnd": 94376806,
+    "metadataHash": "d658539f006d7a1c591b64a2beacf701d599f87e5e64126ba818f5867a7ead90"
+  },
+  "after": {
+    "version": 2,
+    "width": 3000,
+    "height": 3000,
+    "itemsMajorVersion": 3,
+    "itemsMinorVersion": 20,
+    "tiles": 9043537,
+    "nodes": 11975836,
+    "tileAreas": 416425,
+    "bytes": 94376803,
+    "areas": [],
+    "mapDataEnd": 94376801,
+    "metadataHash": "d658539f006d7a1c591b64a2beacf701d599f87e5e64126ba818f5867a7ead90"
+  },
+  "changed_tiles": 5,
+  "counts": {
+    "modified": 5
+  },
+  "positions": [
+    {
+      "pos": [
+        866,
+        441,
+        6
+      ],
+      "before": {
+        "items": [
+          432
+        ],
+        "flags": 1,
+        "house": null,
+        "raw": "fe0562b9030100000009b001ff"
+      },
+      "after": {
+        "items": [
+          3137
+        ],
+        "flags": 1,
+        "house": null,
+        "raw": "fe0562b9030100000009410cff"
+      }
+    },
+    {
+      "pos": [
+        868,
+        441,
+        6
+      ],
+      "before": {
+        "items": [
+          432
+        ],
+        "flags": 1,
+        "house": null,
+        "raw": "fe0564b9030100000009b001ff"
+      },
+      "after": {
+        "items": [
+          3137
+        ],
+        "flags": 1,
+        "house": null,
+        "raw": "fe0564b9030100000009410cff"
+      }
+    },
+    {
+      "pos": [
+        532,
+        1309,
+        8
+      ],
+      "before": {
+        "items": [
+          9059
+        ],
+        "flags": 0,
+        "house": null,
+        "raw": "fe05141d096323ff"
+      },
+      "after": {
+        "items": [
+          9059,
+          10735
+        ],
+        "flags": 0,
+        "house": null,
+        "raw": "fe05141d096323fe06ef29ffff"
+      }
+    },
+    {
+      "pos": [
+        533,
+        1308,
+        8
+      ],
+      "before": {
+        "items": [
+          9059,
+          10735
+        ],
+        "flags": 0,
+        "house": null,
+        "raw": "fe05151c096323fe06ef29ffff"
+      },
+      "after": {
+        "items": [
+          9059
+        ],
+        "flags": 0,
+        "house": null,
+        "raw": "fe05151c096323ff"
+      }
+    },
+    {
+      "pos": [
+        533,
+        1309,
+        8
+      ],
+      "before": {
+        "items": [
+          9059,
+          10735
+        ],
+        "flags": 0,
+        "house": null,
+        "raw": "fe05151d096323fe06ef29ffff"
+      },
+      "after": {
+        "items": [
+          9059
+        ],
+        "flags": 0,
+        "house": null,
+        "raw": "fe05151d096323ff"
+      }
+    }
+  ],
+  "item_mapping": {
+    "432": {
+      "group": 1,
+      "flags": 4,
+      "client_id": 437
+    },
+    "3137": {
+      "group": 1,
+      "flags": 4,
+      "client_id": 484
+    },
+    "9059": {
+      "group": 1,
+      "flags": 33554432,
+      "client_id": 231
+    },
+    "10735": {
+      "group": 0,
+      "flags": 8193,
+      "client_id": 9819
+    }
+  },
+  "missing": [],
+  "metadata_equal": true
+}

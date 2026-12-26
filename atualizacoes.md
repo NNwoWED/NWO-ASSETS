@@ -1,5 +1,12 @@
 # Atualizacoes
 
+## 25/12/2026 — Alçapões no andar 6 e vegetação no andar 8
+
+- Em x 866 e 868, y 441, z 6, os alçapões 3137 substituíram as escadas 432. Ambos os itens permitem descer. A conferência estática das escadas 15159 e da rotina de troca de andar indicou pisos livres na descida em y 442, z 7 e na volta em y 440, z 6.
+- No andar 8, a vegetação 10735 saiu de (533, 1308) e (533, 1309) e entrou em (532, 1309). O piso de areia ficou intacto. A comparação de 9.043.537 posições encontrou somente essas cinco mudanças, sem alteração de PZ, casas ou spawns.
+- O servidor, o NWO-ASSETS e o Studio compartilham o ZIP de SHA-256 `F7E5B96E119FAA92776B8FE72F6DAF008B7A101FDFBF12EBF4FEC3C1F40AB325`. Os ZIPs e o RAR do Studio contêm apenas `mapanovo.otbm`, de SHA-256 `E96E10EC902358AA88F530286BC9C19C4D1D701C5A3FB5F87605453DFEFF2CD5`.
+- Versão de recuperação `20261225-233024-976244` testada. A sincronização conferiu 36 destinos e preservou o `items.xml` do servidor à parte por conter três descrições natalinas mais recentes do commit `4e25a403`. Verificação do SPR no RME aprovada. Validação profunda sem erros, com o aviso anterior de 50 lacunas entre IDs no OTB. Relatórios em `reports/*-mapa-20261225-e96e10.json`.
+
 ## 25/12/2026 — Três pisos de escada no andar 5
 
 - O mapa recebeu três pisos de escada entre x 771 e 773, em y 309, z 5. O item 459 do servidor corresponde ao item 469 do cliente. As rampas 26417 do andar 6 já existiam.
