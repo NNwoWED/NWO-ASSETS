@@ -1,5 +1,10 @@
 # Atualizacoes
 
+## 27/12/2026 — Descrições da Bala Doce e da Bengala Doce de Natal
+
+- A Bala Doce (28100) informa +20% de experiência por 30 minutos. A Bengala Doce de Natal (27996) informa 100 HP/s, nível 1 e duração de 10 minutos, conforme a nova cura do servidor. A Candy (6569), que compartilha a aparência da Bala Doce, permanece intacta.
+- O NWO-ASSETS validou a base antes e depois da alteração. A sincronização atualizou apenas o items.xml do servidor, do RME e do NWO-STUDIO. Os 37 destinos conferem e a referência do RME passou na verificação. Relatórios em reports/validation-natal-bala-bengala-20261227.json e reports/sync-runtime-natal-bala-bengala-20261227.json.
+
 ## 26/12/2026 — Monk Ring e Vitality Pill
 
 - O Monk Ring (SID 14528) voltou a usar o CID 13651 do OTB. Removemos do XML o valor 10595, reservado à Vitality Pill (SID 11479). Atualizamos os três índices do catálogo do servidor sem alterar as propriedades dos itens nem os arquivos DAT, SPR e OTB.

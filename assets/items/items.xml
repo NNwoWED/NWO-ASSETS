@@ -21759,7 +21759,7 @@
 		<attribute key="forceSerialize" value="1" />
 	</item>
 	<item id="27996" article="uma" name="Bengala Doce de Natal">
-		<attribute key="description" value="Requisito: nível 1 | Cura: 40 HP/s | Duração: 10 minutos." />
+		<attribute key="description" value="Requisito: nível 1 | Cura: 100 HP/s | Duração: 10 minutos." />
 	</item>
 	<item id="27997" article="um" name="Baú de Presente Natalino">
 		<attribute key="description" value="Fixo na house. Para recolher, esvazie o baú e use um Construction Kit nele." />
@@ -21900,7 +21900,7 @@
 		<attribute key="dropRarity" value="rare" />
 	</item>
 	<item id="28100" article="uma" name="Bala Doce" plural="Balas Doces">
-		<attribute key="description" value="Doce do evento de Natal. Use para ganhar mais experiência por um tempo." />
+		<attribute key="description" value="Doce do evento de Natal. Ao consumir, concede +20% de experiência durante 30 minutos." />
 		<attribute key="weight" value="10" />
 	</item>
 	<item id="28101" article="um" name="Pacote da Cama Natalina">
