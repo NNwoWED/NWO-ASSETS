@@ -1,5 +1,13 @@
 # Atualizacoes
 
+## 27/12/2026 — Equipamentos de caça
+
+- A Stonewalker Shoes agora exige nível 350, dá 140 de armadura e 10 de velocidade base e recupera 30 de vida e 30 de chakra por segundo. Os bônus de velocidade e regeneração passam a funcionar ao equipar as botas.
+- A Prospector Pants agora pode ser equipada nas pernas no nível 350. Ela dá 180 de armadura e recupera 50 de vida por segundo.
+- O Iwa Vest obtido em caça exige nível 350 e recupera 60 de vida por segundo, mantendo 335 de armadura. O colete de nível 450 da Forja continua igual.
+- O Shadow Hood agora exige nível 250 e dá 140 de armadura base. O Suna Vest e a Anbu Mask exigem nível 100. A Dread Mask exige nível 200.
+- As peças que você já possui mantêm a raridade e o tier. Se o seu personagem estiver usando uma peça acima do nível dele, procure-a na Store Inbox ao entrar no jogo.
+
 ## 27/12/2026 — Descrições da Bala Doce e da Bengala Doce de Natal
 
 - A Bala Doce (28100) informa +20% de experiência por 30 minutos. A Bengala Doce de Natal (27996) informa 100 HP/s, nível 1 e duração de 10 minutos, conforme a nova cura do servidor. A Candy (6569), que compartilha a aparência da Bala Doce, permanece intacta.

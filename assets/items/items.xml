@@ -8205,14 +8205,13 @@
 		<attribute key="attack" value="46" />
 	</item>
 	<item id="7429" article="a" name="Stonewalker Shoes">
-		<attribute key="description" value="Chakra/Health 1000/s." />
         <attribute key="weight" value="3100" />
-        <attribute key="armor" value="100" />
-        <attribute key="manaGain" value="1000" />
+        <attribute key="armor" value="140" />
+        <attribute key="manaGain" value="30" />
         <attribute key="manaTicks" value="1000" />
-        <attribute key="healthGain" value="1000" />
+        <attribute key="healthGain" value="30" />
         <attribute key="healthTicks" value="1000" />
-        <attribute key="speed" value="50" />
+        <attribute key="speed" value="10" />
         <attribute key="showattributes" value="1" />
         <attribute key="slotType" value="feet" />
 	</item>
@@ -15642,7 +15641,7 @@
 	</item>
 --------------------------------------------------------------------------
 	<item id="24270" article="a" name="Shadow Hood">
-		<attribute key="armor" value="100" />
+		<attribute key="armor" value="140" />
 		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="head" />
 	</item>
@@ -21152,10 +21151,18 @@
 	</item>
 	<item id="14526" article="a" name="Iwa Vest">
 		<attribute key="armor" value="335" />
+		<attribute key="healthGain" value="60" />
+		<attribute key="healthTicks" value="1000" />
 		<attribute key="showattributes" value="1" />
 		<attribute key="slotType" value="body" />
 	</item>
-	<item id="7453" article="a" name="Prospector Pants" />
+	<item id="7453" article="a" name="Prospector Pants">
+		<attribute key="armor" value="180" />
+		<attribute key="healthGain" value="50" />
+		<attribute key="healthTicks" value="1000" />
+		<attribute key="showattributes" value="1" />
+		<attribute key="slotType" value="legs" />
+	</item>
 	<item id="27714" article="a" name="Calça Roxa">
 		<attribute key="description" value="They offer little protection but will at least provide some comfort and warmth." />
 		<attribute key="weight" value="150" />
