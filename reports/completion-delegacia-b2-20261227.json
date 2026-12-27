@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "version": "20261227-190706-759803",
+  "new_server_id": 28118,
+  "new_client_id": 27165,
+  "source_server_id": 23586,
+  "source_client_id": 22701,
+  "source_map_unchanged": "5F990845C735E01AE987855FB6C910657D0599E3B1618830F5BE8008D2260EAD",
+  "runtime_verified": 37,
+  "changed": [
+    "items.otb",
+    "items.xml",
+    "rme/items.otb",
+    "rme/items.xml",
+    "rme/Tibia.dat",
+    "rme/Tibia.spr",
+    "Tibia.dat",
+    "Tibia.spr",
+    "mobile/Tibia.dat",
+    "mobile/Tibia.spr",
+    "studio/items.otb",
+    "studio/items.xml",
+    "studio/Tibia.dat",
+    "studio/Tibia.spr"
+  ],
+  "rme_check": {
+    "schema": 1,
+    "path": "data/860-crypto/Tibia.spr",
+    "size": 587323506,
+    "sha256": "1be23e916725f78cd9f91b72e0ad2a695342da5c23f06c1293b2aea40bb4fcb6",
+    "companions": [
+      {
+        "path": "data/860-crypto/Tibia.dat",
+        "size": 5066785,
+        "sha256": "a1977b21c96542731fbbab43e71e7087aa6be07690d9661a1865afc5e0cf8bbf"
+      },
+      {
+        "path": "data/860/items.otb",
+        "size": 1117334,
+        "sha256": "8927ac3950889de932292b491dede9a6ad03a9f0fd1f98471c05249b7962566f"
+      },
+      {
+        "path": "data/860-crypto/Tibia.otfi",
+        "size": 243,
+        "sha256": "aa218411341029f2ec1c8fff5a4f767ef8e7eccc9088f8a0c968774547ccce70"
+      }
+    ]
+  },
+  "archive": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\importados\\delegacia-b2-20261227",
+  "tests_passed": [
+    "test_station_shift_f.py",
+    "test_live_cast.py",
+    "test_live_cast_html.py",
+    "test_mobile_bed_use.py"
+  ],
+  "preview": "export/delegacia-b2-20261227/live-cast-28118.gif",
+  "preview_max_channel_difference": 1
+}

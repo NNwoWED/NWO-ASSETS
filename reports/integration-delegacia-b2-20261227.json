@@ -1,0 +1,44 @@
+{
+  "changes": [
+    {
+      "path": "Server-Data-Nwo\\data\\actions\\actions.xml",
+      "old": "43a81820453b0c644546f998e81c5ed07fb528a6668ac426d7131323e7a688c1",
+      "new": "a09175c883c7cc1f47d47b75cd03e57d2dee7656d84eebb89efadd057128ca35"
+    },
+    {
+      "path": "nwo-otclient-mehah-4.0\\modules\\game_interface\\gameinterface.lua",
+      "old": "c2d2e35b61d180cfd4f57add74364454a1081f6b8bbe699c6eae2530cd53c628",
+      "new": "1e85ddf0b6fdbba07db90a8b62c4509ae33b74b5cc5cf77a8446f533551bf026"
+    },
+    {
+      "path": "nwo-otclient-mehah-4.0\\mods\\game_live_cast\\cast.lua",
+      "old": "864b42a04a58e3de42dd18e8e61774f3534b67f92f91149fe801584abcdb7596",
+      "new": "df2619803bf3d790f4f914216f60a483c15b980a7fab0dadd457dd40d6d58506"
+    },
+    {
+      "path": "nwo-mobile\\client\\modules\\game_interface\\gameinterface.lua",
+      "old": "f118714449b9508db0d09de4f3b3aa337c5f0ed59d907ecff653240dbea33aaf",
+      "new": "e089c9f16802a94c4eb80474ad6bb2b2b6831f0f95c884475573f53df64fd808"
+    },
+    {
+      "path": "nwo-mobile\\client\\mods\\game_live_cast\\cast.lua",
+      "old": "da6acb34fa758af1a699ac1011a9e4f93b6002c28406d381e3417a7389c4963b",
+      "new": "b60faa0a8a1a347fe5d969a4aec4f6118af28d82a83f3f7851fa7f1da1279a7d"
+    },
+    {
+      "path": "nwo-otclient-mehah-4.0\\tests\\test_station_shift_f.py",
+      "old": "33c07ebff109cdf1569ab946775db522af375ac1ed6de44f932ddc34b5bddf61",
+      "new": "9144b4bb0f279bdbdd53783f7f905b16d665b517f0898e99aae32b56c0770b00"
+    },
+    {
+      "path": "nwo-otclient-mehah-4.0\\tests\\test_live_cast.py",
+      "old": "0bbb47e53fd18b7783293074a8caa715593228a32e446fc346ad30b029e29979",
+      "new": "ea1a5515c53a1b8bf05e4f1fce37efe3710de1bea4f11b909336786b3577ebb6"
+    },
+    {
+      "path": "Server-Data-Nwo\\data\\generated\\items.lua",
+      "old": "434ee9b64645b70fb1a471e0e27823c6541a9f78289a188d3503f39e1ecc026f",
+      "new": "3444a2e7a8d844f643fbc54f9003f75cb75f4c3020d62b9159eeb048ac753147"
+    }
+  ]
+}

@@ -1,5 +1,11 @@
 # Atualizacoes
 
+## 27/12/2026 — Bola de Cristal da Delegacia
+
+- O item 28118 do servidor (27165 no cliente) reúne o aro de 64 × 64 e a bolha original sobre o canto superior esquerdo. A opção B2 usa nove quadros de 96 × 96 a 100 ms. A área transparente acomoda a bolha. O item usa uma única posição no mapa.
+- A ação do item 23586 também abre o Live Cast com o novo ID no PC e no mobile. A montagem existente e o mapa continuam intactos. Os bloqueios das quatro posições da montagem antiga pertencem a outros itens e não fazem parte da sprite.
+- O NWO-ASSETS conferiu os pixels e o vínculo DAT/OTB. A validação profunda passou com o aviso anterior de 50 lacunas no OTB. Os 37 destinos foram conferidos e a referência SPR do RME passou na verificação. Versão de recuperação `20261227-190706-759803`, manifesto em `importados/delegacia-b2-20261227/manifest.csv` e relatórios em `reports/*-delegacia-b2-20261227.json`.
+
 ## 27/12/2026 — Iwa Headband na forja
 
 - A Iwa Headband agora é um material empilhável de raridade Very Rare. A chance-base de obter uma unidade é de 0,5% ao derrotar Iwagane Samurai, Kamizuru Shinobi, Kamizuru Kunoichi, Dirt Pugilist, Dirt Swordsman, Doton Soldier, Doton Warrior, Iwa Shinobi ou Ancient Shinobi.

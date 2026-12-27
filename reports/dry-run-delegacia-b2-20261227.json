@@ -1,0 +1,64 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\delegacia-b2-20261227\\manifest.csv",
+  "reference": null,
+  "item_count": 1,
+  "detached_existing_server_ids": [],
+  "target_server_id_range": [
+    28118,
+    28118
+  ],
+  "target_client_id_range": [
+    27165,
+    27165
+  ],
+  "new_sprite_count": 81,
+  "sprite_id_range": [
+    358470,
+    358550
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 23586,
+      "source_client_id": 22701,
+      "target_server_id": 28118,
+      "target_client_id": 27165,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\delegacia-b2-20261227\\B2-live-cast-96x96-9-frames.png",
+      "source_sha256": "E53688CF0395E1910F7656373703B618E974B39FD8930D8ABBDFDF2BFEB66B45",
+      "image_size": [
+        96,
+        864
+      ],
+      "frame_size": [
+        96,
+        96
+      ],
+      "frames": 9,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": 100,
+      "animation_async": false,
+      "sprite_id_count": 81,
+      "sprite_id_range": [
+        358470,
+        358550
+      ],
+      "sprite_hash": "B216F252770310F14339AE0E6A5A8A97"
+    }
+  ],
+  "xml": {
+    "source_definitions": 0,
+    "target_definitions_written": 0,
+    "target_definitions_already_exact": 0,
+    "target_ids": []
+  },
+  "map_scan": {
+    "tiles_scanned": 9043537,
+    "item_nodes_scanned": 2515095
+  },
+  "dry_run": true,
+  "passed": true
+}
