@@ -1,5 +1,10 @@
 # Atualizacoes
 
+## 27/12/2026 — Mist Ring da Forja
+
+- O Mist Ring de nível 250 passou de 220 para 320 de ataque base e de 150 para 300 de penetração base. Com 100% de raridade e tier +8, o anel chega a 1.120 de ataque e 460 de penetração.
+- A receita permanece igual. Os anéis existentes mantêm a raridade e o tier. O Fire Ring e o Mist Ring de nível 300 continuam com os mesmos atributos.
+
 ## 27/12/2026 — Equipamentos de caça
 
 - A Stonewalker Shoes agora exige nível 350, dá 140 de armadura e 10 de velocidade base e recupera 30 de vida e 30 de chakra por segundo. Os bônus de velocidade e regeneração passam a funcionar ao equipar as botas.
