@@ -1,5 +1,11 @@
 # Atualizacoes
 
+## 27/12/2026 — Zona de proteção no andar 6
+
+- O mapa oficial passou a ter PZ nos 56 SQMs de X 1062 a 1069 e Y 535 a 541, em Z 6. A única alteração em cada posição foi a flag de proteção de 0 para 1. Os itens e os metadados do mapa foram preservados.
+- A cópia operacional e a do Studio já estavam sincronizadas com o servidor. Os ZIPs dos três repositórios e o RAR do Studio contêm somente mapanovo.otbm, com SHA-256 `5f990845c735e01ae987855fb6c910657d0599e3b1618830f5be8008d2260ead`.
+- A validação profunda passou sem erros, com o aviso preexistente de 50 lacunas no OTB. A árvore OTBM está balanceada e a referência SPR do RME confere. Versão de recuperação `20261227-175822-240704` e relatórios em `reports/*-mapa-20261227-5f9908.json`.
+
 ## 27/12/2026 — Bola de Cristal da Delegacia
 
 - O item 28118 do servidor (27165 no cliente) reúne o aro de 64 × 64 e a bolha original sobre o canto superior esquerdo. A opção B2 usa nove quadros de 96 × 96 a 100 ms. A área transparente acomoda a bolha. O item usa uma única posição no mapa.
