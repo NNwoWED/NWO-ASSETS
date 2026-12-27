@@ -1,0 +1,63 @@
+{
+  "operation": "rename two items and edit flags only on 11472, no image change",
+  "items": [
+    {
+      "sid": 11472,
+      "cid": 10588,
+      "old": "Biju Nanabi",
+      "new": "Iwa Headband",
+      "sprite": 336136,
+      "layout": "32x32 static",
+      "png": null,
+      "usage": "Iwa Hood x20, Iwa Gloves x15",
+      "dat": "replace multi_use with stackable",
+      "otb": "replace usable with stackable",
+      "dropRarity": "very_rare",
+      "chance": 500,
+      "countmax": 1
+    },
+    {
+      "sid": 27503,
+      "cid": 26618,
+      "old": "Iwa Headband",
+      "new": "Decart Headband",
+      "sprite": 313776,
+      "layout": "32x32 static",
+      "png": null,
+      "usage": "previous material retained, no craft or drops",
+      "dat": "preserve",
+      "otb": "preserve"
+    }
+  ],
+  "mobs": {
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Ancient Monk.xml": "Iwagane Samurai",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Bee Hunter.xml": "Kamizuru Shinobi",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Bee Huntress.xml": "Kamizuru Kunoichi",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Dirt Pugilist II.xml": "Dirt Swordsman",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Dirt Pugilist.xml": "Dirt Pugilist",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Doton Soldier.xml": "Doton Soldier",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Doton Warrior.xml": "Doton Warrior",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Iwa Shinobi II.xml": "Iwa Shinobi",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Iwa Shinobi III.xml": "Ancient Shinobi"
+  },
+  "base": {
+    "assets\\items\\items.xml": "9852C3DA1F917A119C43C9936C7CE133B9EF3234C10DADDFF1367593FE3ABE87",
+    "assets\\items\\items.otb": "66E83E96CD8C3F733EEE8F2D161B488F9C8318357D77D57DBD849A758E25272F",
+    "assets\\860\\Tibia.dat": "E7DD86A7F9C8995E0695C1D04551061D01E7F3881D614577C7E68A573F44E8B7",
+    "assets\\860\\Tibia.spr": "3D22F0F28C34F7C9A7186354D62674F97E950241FB16F83974BE9495E91A31D4",
+    "..\\Server-Data-Nwo\\data\\lib\\765-skills_system.lua": "8243ABAF0B4EB303D2326A2358C2D3F0300AE8F78D03B198C8A8C805BA75D8B4",
+    "..\\Server-Data-Nwo\\data\\generated\\items.lua": "DFB210EEA71F2245F7744F99D16B68904AF8E0FCC4A750A005CD4E77BCE95AF3",
+    "..\\Server-Data-Nwo\\data\\tests\\test_iwa_forge_recipes.py": "D8A26677A72D2D6CD4CE5DA68A817DA4EAD64410737B1281A4BF6D9A3B72AB48",
+    "manifests\\iwa-headband-20261227-1757.csv": "18E01DAAEF9C473021E1D87BF20C643F3CAAD74FAF4F0C3EB80E5C07FBA77403",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Ancient Monk.xml": "C8C0403D0DA580B4AA0067A4E13AF1B73B36E661DBE47E8FA93F481253672255",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Bee Hunter.xml": "A1BD6E95B7B57365B370C184F2E6DDD8D6CEFA036812ACAC2CE3836D0102AAF1",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Bee Huntress.xml": "65E21E2E9BDD2B2F976F33D36341C2213F09F8102CDD59679434D08217A38F36",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Dirt Pugilist II.xml": "A0A25449E4026A9BF9CB4DC89F82472129A806A632E685ADA15CF4F89B98CD68",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Dirt Pugilist.xml": "359D355FDCFAB6335D0E1AABA248DF7958F67956EFD49B7D45E4559F1A5491F5",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Doton Soldier.xml": "B6219F5C68E0387AF7D5CAAE43F985A392711ED63F381F6E8011F00B2AFC11E0",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Doton Warrior.xml": "245AA75F8540C7F5BD1F19A4DAB543B4F8BCE79A43E868EB7EEC2DC6302FE6B6",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Iwa Shinobi II.xml": "22CBAC32D727FEE5890E3A3A8D53CF15DFA027C257FBAA100E3E3A4163344D59",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Iwa Shinobi III.xml": "DDA9AF1385FB1A05EE8E108C795E35A05A5F721BEDFE779AB6E0B418D6A25696"
+  },
+  "official": "5F990845C735E01AE987855FB6C910657D0599E3B1618830F5BE8008D2260EAD"
+}

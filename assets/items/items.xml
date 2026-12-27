@@ -13584,8 +13584,8 @@
 		<attribute key="description" value="Essa pergaminho possui poder de uma Biju!" />
 		<attribute key="weight" value="30" />
 	</item>
-	<item id="11472" article="a" name="Biju Nanabi">
-		<attribute key="description" value="Essa pergaminho possui poder de uma Biju!" />
+	<item id="11472" article="an" name="Iwa Headband" plural="Iwa Headbands">
+		<attribute key="dropRarity" value="very_rare" />
 		<attribute key="weight" value="30" />
 	</item>
 	<item id="11473" article="a" name="Biju Hachibi">
@@ -20936,7 +20936,7 @@
 	<item id="27502" article="a" name="Kakashi's Guizos">
 		<attribute key="description" value="Uma oportunidade perdida." />
 	</item>
-	<item id="27503" name="Iwa Headband">
+	<item id="27503" name="Decart Headband">
 		<attribute key="weight" value="80" />
 	</item>
 	<item id="27504" name="Earthbound Staff">

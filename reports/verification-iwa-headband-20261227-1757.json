@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "drop_mobs": {
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Ancient Monk.xml": "Iwagane Samurai",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Bee Hunter.xml": "Kamizuru Shinobi",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Bee Huntress.xml": "Kamizuru Kunoichi",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Dirt Pugilist II.xml": "Dirt Swordsman",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Dirt Pugilist.xml": "Dirt Pugilist",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Doton Soldier.xml": "Doton Soldier",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Doton Warrior.xml": "Doton Warrior",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Iwa Shinobi II.xml": "Iwa Shinobi",
+    "..\\Server-Data-Nwo\\data\\monster\\Iwagakure\\Iwa Shinobi III.xml": "Ancient Shinobi"
+  },
+  "server_id": 11472,
+  "client_id": 10588,
+  "drop_chance": 500,
+  "drop_rarity": 4,
+  "desktop": true,
+  "mobile": true,
+  "unchanged_spr": "3D22F0F28C34F7C9A7186354D62674F97E950241FB16F83974BE9495E91A31D4",
+  "map_sha256": "5F990845C735E01AE987855FB6C910657D0599E3B1618830F5BE8008D2260EAD",
+  "tests_passed": 9,
+  "destinations": 37,
+  "changed": [
+    "Server-Data-Nwo\\data\\items\\items.otb",
+    "Server-Data-Nwo\\data\\items\\items.xml",
+    "RME-NARUTO\\data\\860\\items.otb",
+    "RME-NARUTO\\data\\860\\items.xml",
+    "RME-NARUTO\\data\\860-crypto\\Tibia.dat",
+    "nwo-otclient-mehah-4.0\\data\\things\\860\\Tibia.dat",
+    "nwo-mobile\\client\\data\\things\\860\\Tibia.dat",
+    "NWO-STUDIO\\assets\\items\\items.otb",
+    "NWO-STUDIO\\assets\\items\\items.xml",
+    "NWO-STUDIO\\assets\\things\\1098\\Tibia.dat",
+    "NWO-STUDIO\\assets\\world\\mapanovo.otbm"
+  ],
+  "archives_passed": true,
+  "rme": "check passed",
+  "server_map": "5F990845C735E01AE987855FB6C910657D0599E3B1618830F5BE8008D2260EAD"
+}

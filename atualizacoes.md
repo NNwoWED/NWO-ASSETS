@@ -1,5 +1,12 @@
 # Atualizacoes
 
+## 27/12/2026 — Iwa Headband na forja
+
+- A Iwa Headband agora é um material empilhável de raridade Very Rare. A chance-base de obter uma unidade é de 0,5% ao derrotar Iwagane Samurai, Kamizuru Shinobi, Kamizuru Kunoichi, Dirt Pugilist, Dirt Swordsman, Doton Soldier, Doton Warrior, Iwa Shinobi ou Ancient Shinobi.
+- A forja usa 20 Iwa Headbands no Iwa Hood e 15 nas Iwa Gloves. A bandana vermelha passou a se chamar Decart Headband e deixou de ser ingrediente dessas receitas. O item antes chamado Biju Nanabi passou a ser a Iwa Headband e perdeu a função de pergaminho.
+
+- O SID 11472 continua no CID 10588 e o SID 27503 no CID 26618. O SPR foi preservado. Versão `20261227-180235-699443`, manifesto `manifests/iwa-headband-20261227-1757.csv` e relatórios `reports/*iwa-headband-20261227-1757.json`.
+
 ## 27/12/2026 — Mist Ring da Forja
 
 - O Mist Ring de nível 250 passou de 220 para 320 de ataque base e de 150 para 300 de penetração base. Com 100% de raridade e tier +8, o anel chega a 1.120 de ataque e 460 de penetração.
