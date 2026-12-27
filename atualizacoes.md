@@ -1072,3 +1072,8 @@ Versão anterior à edição `20261204-013952-092559`. Resultado em [relatório 
 - Efeitos 3531 (Clássica), 3532 (Easter), 3533 (Rabbit) e 3534 (Noel). O recorte de cada outfit acompanha o desaparecimento da Shippuden nos cinco primeiros quadros. Nove quadros 96×96 a 100 ms, deslocamento 24 24. Mantidos os efeitos 1375, 1376, 1377, 2100 e 3240.
 - Sprites 358166–358469. Versão 20261226-184822-298080. Originais exportados em export/kurenai-592, folhas e manifesto em importados/kurenai-e4-592. Relatórios em reports/import-kurenai-e4-592.json, reports/validation-final-kurenai-e4-592.json e reports/sync-runtime-kurenai-e4-592.json.
 - Validação profunda sem erros, aviso anterior de 50 lacunas de SID. Sincronização dos 37 destinos concluída e SPR do RME enviado e conferido. Reteste visual em jogo pendente.
+
+## 26/12/2026 — Prorrogação dos Guizos de dezembro
+
+- Atualizado o prazo na descrição do Kakashi's Guizos (SID 28110, CID 27157). Distribuição e ativação até 01/01/2027 às 23h59, inclusive, no horário do servidor. O treino duplo termina também em 02/01/2027 às 00h. Sem alterações em PNG, DAT, SPR, OTB ou mapa.
+- XML sincronizado com servidor, RME e NWO-STUDIO. Validados os 37 destinos e a referência do SPR do RME. Validação profunda sem erros, com o aviso anterior de 50 lacunas de SID. Relatórios em reports/guizos-prazo-1798330093121-final.json e reports/guizos-prazo-1798330093121-sync.json.
