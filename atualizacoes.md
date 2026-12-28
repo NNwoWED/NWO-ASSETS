@@ -1,5 +1,13 @@
 # Atualizacoes
 
+## 27/12/2026 — Novas Bolas de Cristal e ajustes na área de depósito
+
+- O mapa oficial salvo às 23h49 alterou 77 posições, sendo 4 no andar 4, 18 no andar 6 e 55 no andar 14. As flags de proteção e os metadados do mapa foram preservados.
+- O item 28118 (CID 27165) foi colocado em (1805, 1009, 4), (874, 448, 6), (615, 968, 6) e (2443, 829, 14). A estação em (1267, 767, 6) recebeu o quarto bloqueio 1515 (CID 2153). O andar 14 também teve ajustes de piso e bordas na região dos totens de depósito.
+- Em teste isolado com a lógica de uso e visibilidade do servidor, a presença do item 1515 nos quatro quadrados de cada base reduziu o uso direto de 12 para 5 posições do perímetro. O servidor pode iniciar caminhada automática nas outras 7. A publicação preserva os bloqueios do mapa oficial.
+- Os ZIPs do servidor, NWO-ASSETS e Studio e o RAR do Studio contêm apenas `mapanovo.otbm`, com SHA-256 `fc37f8ce3011d34928a4f8562a4a785b63cf7a26c3cf9bac970e7358c7c0ae8d`. Validação profunda sem erros, com o aviso anterior de 50 lacunas no OTB. Os 37 destinos e a referência do RME foram conferidos.
+- Versão de recuperação `20261227-235440-218903`. Auditoria por posição em `reports/audit-final-mapa-20261227-fc37f8.json`.
+
 ## 27/12/2026 — Bola de Cristal e mudança de PZ no andar 6
 
 - A versão do servidor salva às 20h54 alterou 71 posições no andar 6. Em 15 delas houve ajustes na área da Bola de Cristal da Delegacia (SID 28118, CID 27165), colocada em X 1267, Y 767. A estação antiga no andar 7 foi preservada.
