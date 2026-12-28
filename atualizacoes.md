@@ -1,5 +1,12 @@
 # Atualizacoes
 
+## 27/12/2026 — Bola de Cristal e mudança de PZ no andar 6
+
+- A versão do servidor salva às 20h54 alterou 71 posições no andar 6. Em 15 delas houve ajustes na área da Bola de Cristal da Delegacia (SID 28118, CID 27165), colocada em X 1267, Y 767. A estação antiga no andar 7 foi preservada.
+- Os 56 SQMs de X 1062 a 1069 e Y 535 a 541 perderam a proteção que constava no ZIP anterior. O mapa foi publicado como estava no servidor, sem reaplicar a PZ.
+- Os três ZIPs e o RAR do Studio contêm somente `mapanovo.otbm`, com SHA-256 `b2fc610026e9b7f7123d5d98f12260636758027d94122c514259c5ee5345dcef`. A validação profunda passou sem erros, com o aviso anterior de 50 lacunas no OTB. Os 37 destinos e a referência SPR do RME foram conferidos.
+- Versão de recuperação `20261227-205729-504282`. A comparação por posição está em `reports/audit-final-mapa-20261227-b2fc61.json`.
+
 ## 27/12/2026 — Zona de proteção no andar 6
 
 - O mapa oficial passou a ter PZ nos 56 SQMs de X 1062 a 1069 e Y 535 a 541, em Z 6. A única alteração em cada posição foi a flag de proteção de 0 para 1. Os itens e os metadados do mapa foram preservados.
