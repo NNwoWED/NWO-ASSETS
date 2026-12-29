@@ -1,5 +1,11 @@
 # Atualizacoes
 
+## 28/12/2026 — Shuriken de alvo na base de 12 outfits
+
+- Ajustados os deslocamentos nas quatro direções do Electric Hawk (2138), Sand Disaster (2093 e 1018), Duna (2121 e 1014), Tiger (2013 e 1045), Lava Golem (1049), Iwagane Monk (1050), Sai Fighter (2034) e das duas invocações da Tayuya (1358 e 1359). A Bee Boss (1540) manteve a configuração anterior.
+- O marcador continua na posição original. Os nomes e as barras acompanham os ajustes onde necessário. Conferidos 736 quadros de repouso e caminhada com as posições aprovadas. Nenhuma mudança de pixels, DAT, SPR, OTB ou colisão.
+- A cópia operacional, seu ZIP e o mapa derivado do Studio foram alinhados ao mapa oficial 8c5999f4924f sem editar o servidor. Versão 20261228-213110-268382. Validação profunda, 37 destinos e referência do RME conferidos. Relatórios em `reports/plan-apoio-12-mobs-20261228-2130.json` e `reports/verification-apoio-12-mobs-20261228-2130.json`.
+
 ## 27/12/2026 — Novas Bolas de Cristal e ajustes na área de depósito
 
 - O mapa oficial salvo às 23h49 alterou 77 posições, sendo 4 no andar 4, 18 no andar 6 e 55 no andar 14. As flags de proteção e os metadados do mapa foram preservados.

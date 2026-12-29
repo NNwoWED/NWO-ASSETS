@@ -722,7 +722,12 @@ creatures: // outfits
   1013 // assassin boss
     name-displacement: -12 -25
   1014 // duna boss
-    name-displacement: -9 -27
+    name-displacement: -5 -23
+    directional-offset:
+      - 0 5 4
+      - 1 5 4
+      - 2 7 4
+      - 3 5 4
   1015 // marionete boss
     name-displacement: -12 -29
   1016 // nomade perdido boss
@@ -730,8 +735,12 @@ creatures: // outfits
   1017 // predador da nevoa profunda boss
     name-displacement: -12 -25
   1018 // sand disaster boss
-    name-displacement: -9 -40
-    outfit-displacement: 14 14
+    name-displacement: -22 -50
+    directional-offset:
+      - 0 2 -5
+      - 1 -3 4
+      - 2 2 -5
+      - 3 -3 4
   1019 // scorpion boss
     name-displacement: -11 -38
   1020 // shukaku fragment boss
@@ -1078,9 +1087,19 @@ creatures: // outfits
     async-outfit
     linked-outfit: 407
   1358: // tayuya summon
-    name-displacement: -32 -59
+    name-displacement: -22 -59
+    directional-offset:
+      - 0 13 1
+      - 1 2 16
+      - 2 14 1
+      - 3 2 16
   1359: // tayuya summon
-    name-displacement: -36 -70
+    name-displacement: -26 -70
+    directional-offset:
+      - 0 13 1
+      - 1 2 16
+      - 2 14 1
+      - 3 2 16
   1361
     async-outfit
     name-displacement: -36 -19
@@ -1780,12 +1799,12 @@ creatures: // outfits
     name-displacement: 0 0
     outfit-displacement: 144 144
   2013
-    name-displacement: 0 -20
+    name-displacement: 0 -21
     directional-offset:
-      - 0 32 32
-      - 1 32 32
-      - 2 32 32
-      - 3 32 32
+      - 0 28 31
+      - 1 31 25
+      - 2 28 31
+      - 3 31 25
   2014 // snake
     name-displacement: -3 -15
     // name-displacement: 8 10
@@ -1878,12 +1897,12 @@ creatures: // outfits
   
   // mobs //
   2121
-    name-displacement: -9 -26
+    name-displacement: -2 -23
     directional-offset:
-      - 0 32 32
-      - 1 16 32
-      - 2 32 16
-      - 3 32 32
+      - 0 35 32
+      - 1 33 33
+      - 2 35 31
+      - 3 34 33
   2129
     name-displacement: -44 -26
   2130
@@ -2180,7 +2199,12 @@ creatures: // outfits
   1044 // Iwa Ascendant
     name-displacement: -12 -23
   1045 // Tiger Ascendant
-    name-displacement: -32 -49
+    name-displacement: 0 -20
+    directional-offset:
+      - 0 28 31
+      - 1 31 25
+      - 2 28 31
+      - 3 31 25
   1046 // Uchiha Ascendant
     name-displacement: -12 -20
   1047 // Bear Ascendant
@@ -2188,9 +2212,19 @@ creatures: // outfits
   1048 // Stone Fighter
     name-displacement: -11 -23
   1049 // Lava Golem
-    name-displacement: -20 -44
+    name-displacement: -17 -41
+    directional-offset:
+      - 0 7 2
+      - 1 0 6
+      - 2 7 2
+      - 3 0 6
   1050 // Iwagane Monk
-    name-displacement: -12 -31
+    name-displacement: -12 -32
+    directional-offset:
+      - 0 3 2
+      - 1 -3 1
+      - 2 1 -1
+      - 3 -3 3
   1051 // Mine Stalker
     name-displacement: -10 -22
   1052 // Iwagane Samurai
@@ -2235,8 +2269,18 @@ creatures: // outfits
     name-displacement: -3 -24
   2034 // Sai Fighter
     name-displacement: -13 -32
+    directional-offset:
+      - 0 3 2
+      - 1 -3 1
+      - 2 1 -1
+      - 3 -3 3
   2093 // Sand Disaster
     name-displacement: -23 -55
+    directional-offset:
+      - 0 2 -5
+      - 1 -3 4
+      - 2 2 -5
+      - 3 -3 4
   2102 // deidarasummon
     name-displacement: 0 -7
   2117 // Water Assassin
@@ -2260,7 +2304,12 @@ creatures: // outfits
   2136 // Lizard
     name-displacement: -5 -26
   2138 // Electric Hawk
-    name-displacement: -26 -63
+    name-displacement: -12 -48
+    directional-offset:
+      - 0 16 11
+      - 1 8 20
+      - 2 24 7
+      - 3 14 12
   2139 // Bandit Boss
     name-displacement: -5 -22
   2140 // Raikage Boss

@@ -1,0 +1,493 @@
+{
+  "operation": "OTML only",
+  "preview": "export/alinhamento-mobs-20261228-1334/apoio-interativo.html",
+  "preview_sha256": "63B50CF7A76C50023E9D2C358AFB4A9824D16E0044284D0A54E93012B0EE4A5D",
+  "initial": "70747813357804ad558e52d65521dd46840346e3f0b00f201a3b2523da22b809",
+  "after": "d2fb563e8a663a25e2855156064bdb7d68441b6cc7fae0e83318793d591aa479",
+  "operations": [
+    {
+      "id": 1014,
+      "name": "Duna Boss, Duna Ascendant",
+      "before": "  1014 // duna boss\n    name-displacement: -9 -27\n",
+      "after": "  1014 // duna boss\n    name-displacement: -5 -23\n    directional-offset:\n      - 0 5 4\n      - 1 5 4\n      - 2 7 4\n      - 3 5 4\n",
+      "offsets": [
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "previous_name": [
+        -9,
+        -27
+      ],
+      "name_offset": [
+        -5,
+        -23
+      ],
+      "measurements": {
+        "frames": 64,
+        "lowest_gap": 4,
+        "min_y": -16,
+        "ideal_y": -22,
+        "ideal_x": -6,
+        "center_x": -5
+      }
+    },
+    {
+      "id": 1018,
+      "name": "Sand Disaster Boss, Disaster Ascendant",
+      "before": "  1018 // sand disaster boss\n    name-displacement: -9 -40\n    outfit-displacement: 14 14\n",
+      "after": "  1018 // sand disaster boss\n    name-displacement: -22 -50\n    directional-offset:\n      - 0 2 -5\n      - 1 -3 4\n      - 2 2 -5\n      - 3 -3 4\n",
+      "offsets": [
+        [
+          2,
+          -5
+        ],
+        [
+          -3,
+          4
+        ],
+        [
+          2,
+          -5
+        ],
+        [
+          -3,
+          4
+        ]
+      ],
+      "previous_name": [
+        -9,
+        -40
+      ],
+      "name_offset": [
+        -22,
+        -50
+      ],
+      "measurements": {
+        "frames": 64,
+        "lowest_gap": 5,
+        "min_y": -44,
+        "ideal_y": -50,
+        "ideal_x": -22,
+        "center_x": -21
+      }
+    },
+    {
+      "id": 1045,
+      "name": "Tiger Ascendant",
+      "before": "  1045 // Tiger Ascendant\n    name-displacement: 0 -20\n    outfit-displacement: 32 32\n",
+      "after": "  1045 // Tiger Ascendant\n    name-displacement: 0 -20\n    directional-offset:\n      - 0 28 31\n      - 1 31 25\n      - 2 28 31\n      - 3 31 25\n",
+      "offsets": [
+        [
+          28,
+          31
+        ],
+        [
+          31,
+          25
+        ],
+        [
+          28,
+          31
+        ],
+        [
+          31,
+          25
+        ]
+      ],
+      "previous_name": [
+        0,
+        -20
+      ],
+      "name_offset": [
+        0,
+        -20
+      ],
+      "measurements": {
+        "frames": 64,
+        "lowest_gap": 6,
+        "min_y": -11,
+        "ideal_y": -17,
+        "ideal_x": 1,
+        "center_x": -1
+      }
+    },
+    {
+      "id": 1049,
+      "name": "Lava Golem",
+      "before": "  1049 // Lava Golem\n    name-displacement: -20 -44\n",
+      "after": "  1049 // Lava Golem\n    name-displacement: -17 -41\n    directional-offset:\n      - 0 7 2\n      - 1 0 6\n      - 2 7 2\n      - 3 0 6\n",
+      "offsets": [
+        [
+          7,
+          2
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "previous_name": [
+        -20,
+        -44
+      ],
+      "name_offset": [
+        -17,
+        -41
+      ],
+      "measurements": {
+        "frames": 64,
+        "lowest_gap": 3,
+        "min_y": -35,
+        "ideal_y": -41,
+        "ideal_x": -15,
+        "center_x": -17
+      }
+    },
+    {
+      "id": 1050,
+      "name": "Iwagane Monk",
+      "before": "  1050 // Iwagane Monk\n    name-displacement: -12 -31\n",
+      "after": "  1050 // Iwagane Monk\n    name-displacement: -12 -32\n    directional-offset:\n      - 0 3 2\n      - 1 -3 1\n      - 2 1 -1\n      - 3 -3 3\n",
+      "offsets": [
+        [
+          3,
+          2
+        ],
+        [
+          -3,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          -3,
+          3
+        ]
+      ],
+      "previous_name": [
+        -12,
+        -31
+      ],
+      "name_offset": [
+        -12,
+        -32
+      ],
+      "measurements": {
+        "frames": 64,
+        "lowest_gap": 3,
+        "min_y": -26,
+        "ideal_y": -32,
+        "ideal_x": -15,
+        "center_x": -12
+      }
+    },
+    {
+      "id": 1358,
+      "name": "Summon",
+      "before": "  1358: // tayuya summon\n    name-displacement: -32 -59\n",
+      "after": "  1358: // tayuya summon\n    name-displacement: -22 -59\n    directional-offset:\n      - 0 13 1\n      - 1 2 16\n      - 2 14 1\n      - 3 2 16\n",
+      "offsets": [
+        [
+          13,
+          1
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          2,
+          16
+        ]
+      ],
+      "previous_name": [
+        -32,
+        -59
+      ],
+      "name_offset": [
+        -22,
+        -59
+      ],
+      "measurements": {
+        "frames": 48,
+        "lowest_gap": 4,
+        "min_y": -52,
+        "ideal_y": -58,
+        "ideal_x": -22,
+        "center_x": -22
+      }
+    },
+    {
+      "id": 1359,
+      "name": "Summon",
+      "before": "  1359: // tayuya summon\n    name-displacement: -36 -70\n",
+      "after": "  1359: // tayuya summon\n    name-displacement: -26 -70\n    directional-offset:\n      - 0 13 1\n      - 1 2 16\n      - 2 14 1\n      - 3 2 16\n",
+      "offsets": [
+        [
+          13,
+          1
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          2,
+          16
+        ]
+      ],
+      "previous_name": [
+        -36,
+        -70
+      ],
+      "name_offset": [
+        -26,
+        -70
+      ],
+      "measurements": {
+        "frames": 48,
+        "lowest_gap": 7,
+        "min_y": -60,
+        "ideal_y": -66,
+        "ideal_x": -26,
+        "center_x": -26
+      }
+    },
+    {
+      "id": 2013,
+      "name": "Tiger",
+      "before": "  2013\n    name-displacement: 0 -20\n    directional-offset:\n      - 0 32 32\n      - 1 32 32\n      - 2 32 32\n      - 3 32 32\n",
+      "after": "  2013\n    name-displacement: 0 -21\n    directional-offset:\n      - 0 28 31\n      - 1 31 25\n      - 2 28 31\n      - 3 31 25\n",
+      "offsets": [
+        [
+          28,
+          31
+        ],
+        [
+          31,
+          25
+        ],
+        [
+          28,
+          31
+        ],
+        [
+          31,
+          25
+        ]
+      ],
+      "previous_name": [
+        0,
+        -20
+      ],
+      "name_offset": [
+        0,
+        -21
+      ],
+      "measurements": {
+        "frames": 64,
+        "lowest_gap": 3,
+        "min_y": -15,
+        "ideal_y": -21,
+        "ideal_x": 0,
+        "center_x": -1
+      }
+    },
+    {
+      "id": 2034,
+      "name": "Sai Fighter",
+      "before": "  2034 // Sai Fighter\n    name-displacement: -13 -32\n",
+      "after": "  2034 // Sai Fighter\n    name-displacement: -13 -32\n    directional-offset:\n      - 0 3 2\n      - 1 -3 1\n      - 2 1 -1\n      - 3 -3 3\n",
+      "offsets": [
+        [
+          3,
+          2
+        ],
+        [
+          -3,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          -3,
+          3
+        ]
+      ],
+      "previous_name": [
+        -13,
+        -32
+      ],
+      "name_offset": [
+        -13,
+        -32
+      ],
+      "measurements": {
+        "frames": 64,
+        "lowest_gap": 3,
+        "min_y": -26,
+        "ideal_y": -32,
+        "ideal_x": -15,
+        "center_x": -12
+      }
+    },
+    {
+      "id": 2093,
+      "name": "Sand Disaster",
+      "before": "  2093 // Sand Disaster\n    name-displacement: -23 -55\n",
+      "after": "  2093 // Sand Disaster\n    name-displacement: -23 -55\n    directional-offset:\n      - 0 2 -5\n      - 1 -3 4\n      - 2 2 -5\n      - 3 -3 4\n",
+      "offsets": [
+        [
+          2,
+          -5
+        ],
+        [
+          -3,
+          4
+        ],
+        [
+          2,
+          -5
+        ],
+        [
+          -3,
+          4
+        ]
+      ],
+      "previous_name": [
+        -23,
+        -55
+      ],
+      "name_offset": [
+        -23,
+        -55
+      ],
+      "measurements": {
+        "frames": 64,
+        "lowest_gap": 7,
+        "min_y": -45,
+        "ideal_y": -51,
+        "ideal_x": -22,
+        "center_x": -21
+      }
+    },
+    {
+      "id": 2121,
+      "name": "Duna",
+      "before": "  2121\n    name-displacement: -9 -26\n    directional-offset:\n      - 0 32 32\n      - 1 16 32\n      - 2 32 16\n      - 3 32 32\n",
+      "after": "  2121\n    name-displacement: -2 -23\n    directional-offset:\n      - 0 35 32\n      - 1 33 33\n      - 2 35 31\n      - 3 34 33\n",
+      "offsets": [
+        [
+          35,
+          32
+        ],
+        [
+          33,
+          33
+        ],
+        [
+          35,
+          31
+        ],
+        [
+          34,
+          33
+        ]
+      ],
+      "previous_name": [
+        -9,
+        -26
+      ],
+      "name_offset": [
+        -2,
+        -23
+      ],
+      "measurements": {
+        "frames": 64,
+        "lowest_gap": 3,
+        "min_y": -17,
+        "ideal_y": -23,
+        "ideal_x": -4,
+        "center_x": 0
+      }
+    },
+    {
+      "id": 2138,
+      "name": "Electric Hawk",
+      "before": "  2138 // Electric Hawk\n    name-displacement: -26 -63\n",
+      "after": "  2138 // Electric Hawk\n    name-displacement: -12 -48\n    directional-offset:\n      - 0 16 11\n      - 1 8 20\n      - 2 24 7\n      - 3 14 12\n",
+      "offsets": [
+        [
+          16,
+          11
+        ],
+        [
+          8,
+          20
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          14,
+          12
+        ]
+      ],
+      "previous_name": [
+        -26,
+        -63
+      ],
+      "name_offset": [
+        -12,
+        -48
+      ],
+      "measurements": {
+        "frames": 64,
+        "lowest_gap": 3,
+        "min_y": -42,
+        "ideal_y": -48,
+        "ideal_x": -10,
+        "center_x": -13
+      }
+    }
+  ],
+  "exclude": {
+    "1540": "  1540 // Bee Boss\n    name-displacement: -18 -49\n"
+  },
+  "frames": 736
+}
