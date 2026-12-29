@@ -1154,3 +1154,9 @@ Versão anterior à edição `20261204-013952-092559`. Resultado em [relatório 
 - Folha aprovada em importados/kankuro-e3-20261228 junto com outfit.csv. Quatro direções de 96×96, oito quadros de repouso a 100 ms e oito de caminhada a 300 ms, conforme a 1529. Deslocamentos de nome -36 -19 e de outfit 32 32. Sprites 358551–359062. Versão 20261228-204546-912293. Os 64 quadros reexportados coincidem com o PNG original.
 - Adoção da cópia oficial b7ea95c9a8c2 sem edição do mapa do servidor. Versão anterior 20261228-204101-447237. ZIP operacional alinhado. OTB e XML inalterados. Validação profunda sem erros, mantido o aviso anterior de 50 lacunas de SID. Conferidos os 37 destinos, os RARs e a referência do SPR no RME após envio.
 - Relatórios em reports/import-kankuro-e3-20261228.json, reports/validation-final-kankuro-e3-20261228.json e reports/sync-runtime-kankuro-e3-20261228.json. Testes Lua do E3 aprovados. Conferência visual em jogo pendente.
+
+## 28/12/2026 — Descrições das pills de combate
+
+- Atualizadas as descrições das cinco pills vendidas pelo Ryuji. Kai (11477) informa recarga de 30 s. Shunshin (11481) informa +100 de velocidade por 15 s e recarga de 90 s. Vitality (11479), Chakra Guard (11480) e Soldier (11482) duram 60 s com recarga de 120 s desde o uso. Chakra Guard reduz o custo dos jutsus em 20%.
+- Conferidos os cinco pares de IDs no OTB e as 15 entradas do catálogo Lua. O sincronizador atualizou somente o XML do servidor, RME e NWO-STUDIO. Conferidos os 37 destinos e a referência do SPR do RME. DAT, SPR, OTB e mapa preservados.
+- Validação profunda sem erros. Permanece o aviso anterior de 50 lacunas entre Server IDs. Relatórios em reports/combat-pills-20261228-2327-plan.json, reports/combat-pills-20261228-2327-before.json, reports/combat-pills-20261228-2327-final.json e reports/combat-pills-20261228-2327-sync.json.
