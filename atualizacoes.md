@@ -1171,3 +1171,9 @@ Versão anterior à edição `20261204-013952-092559`. Resultado em [relatório 
 - Atualizadas as descrições das cinco pills vendidas pelo Ryuji. Kai (11477) informa recarga de 30 s. Shunshin (11481) informa +100 de velocidade por 15 s e recarga de 90 s. Vitality (11479), Chakra Guard (11480) e Soldier (11482) duram 60 s com recarga de 120 s desde o uso. Chakra Guard reduz o custo dos jutsus em 20%.
 - Conferidos os cinco pares de IDs no OTB e as 15 entradas do catálogo Lua. O sincronizador atualizou somente o XML do servidor, RME e NWO-STUDIO. Conferidos os 37 destinos e a referência do SPR do RME. DAT, SPR, OTB e mapa preservados.
 - Validação profunda sem erros. Permanece o aviso anterior de 50 lacunas entre Server IDs. Relatórios em reports/combat-pills-20261228-2327-plan.json, reports/combat-pills-20261228-2327-before.json, reports/combat-pills-20261228-2327-final.json e reports/combat-pills-20261228-2327-sync.json.
+
+## 29/12/2026 — Imunidade da Kai Pill
+
+- O tooltip do item 11477 (CID 10593) informa que o uso remove atordoamento, lentidão e embriaguez e protege contra os três efeitos por 1,5 segundo. Recarga mantida em 30 segundos.
+- Validado o vínculo no OTB e conferidas as três entradas no catálogo Lua. O sincronizador atualizou somente o XML no servidor, RME e NWO-STUDIO. Os 37 destinos e a referência do SPR no RME foram verificados. DAT, SPR, OTB e mapa permaneceram intactos.
+- Validação profunda sem erros. Permanece o aviso anterior de 50 lacunas entre Server IDs. Relatórios em reports/kai-imunidade-20261229-1341-plan.json, reports/kai-imunidade-20261229-1341-before.json, reports/kai-imunidade-20261229-1341-final.json e reports/kai-imunidade-20261229-1341-sync.json.
