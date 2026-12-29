@@ -20545,7 +20545,10 @@
 	<item id="27040" name="Bola de Cristal do Kage" />
 	<item id="27041" name="Leite Estragado"/>
 <item id="27042" article="a" name="Tent" />
-	<item id="27043" name="Chakra Pouch" />
+	<item id="27043" name="Chakra Pouch">
+		<attribute key="movable" value="0" />
+		<attribute key="forceSerialize" value="1" />
+	</item>
 	<item id="27044" article="a" name="Frasco de Coleta">
 		<attribute key="weight" value="40" />
 	  <attribute key="description" value="Frasco entregue pelo Médico Fuudo para coletar uma amostra de água em um dos pontos indicados no mapa."/>

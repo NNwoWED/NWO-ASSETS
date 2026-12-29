@@ -1,5 +1,10 @@
 # Atualizacoes
 
+## 28/12/2026 — Chakra Pouch da Loja Ninja
+
+- O item 27043 (Client ID 26158) recebeu movable=0 e forceSerialize=1 para bloquear a movimentação e preservar as unidades no piso de houses. Sem realocação de itens existentes.
+- A validação profunda e a sincronização confirmaram os 37 destinos e a referência do RME. Apenas o XML mudou. Relatório em reports/sync-runtime-chakra-pouch-27043-20261228-2356.json.
+
 ## 28/12/2026 — Mapa oficial das 23h11 e spawn do Dirt Pugilist
 
 - Em relação ao pacote anterior, 3.774 posições foram modificadas e 3 foram adicionadas. O andar 7 concentra 3.750 mudanças, o andar 6 tem 21, o andar 4 tem 5 e o andar 12 tem 1. Nenhum tile foi removido. As flags dos tiles existentes e os metadados do mapa foram preservados.
