@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "source": "Server-Data-Nwo/data/world/mapanovo-spawn.xml",
+  "before": "9799107DA41C2AF0E65EA149AF6A580DCE940B97FA8CB99975F3D50B96E5F397",
+  "after": "66C8DA148AA8ACF1BC435689DC1350B8E4BC138020385FA53595750C3EED0481",
+  "spawns": 14459,
+  "changed": 1,
+  "monster": "Dirt Pugilist",
+  "old": [
+    833,
+    308,
+    7
+  ],
+  "new": [
+    831,
+    307,
+    7
+  ],
+  "radius": 1,
+  "spawntime": 60,
+  "direction": 2,
+  "destination": {
+    "items": [
+      25364,
+      8354
+    ],
+    "flags": 0,
+    "house": null,
+    "protectionReasons": []
+  },
+  "walkable": true,
+  "occupied_by_other_spawn": false
+}

@@ -1,5 +1,12 @@
 # Atualizacoes
 
+## 28/12/2026 — Mapa oficial das 23h11 e spawn do Dirt Pugilist
+
+- Em relação ao pacote anterior, 3.774 posições foram modificadas e 3 foram adicionadas. O andar 7 concentra 3.750 mudanças, o andar 6 tem 21, o andar 4 tem 5 e o andar 12 tem 1. Nenhum tile foi removido. As flags dos tiles existentes e os metadados do mapa foram preservados.
+- Em 3.762 posições, a troca do item 1514 pelo 1515 acrescenta bloqueio de projéteis à propriedade de bloqueio de passagem. A auditoria completa está em `reports/audit-mapa-20261228-c1cf7e03.json`.
+- O único spawn alterado entre 14.459 registros foi o Dirt Pugilist de (833, 308, 7) para (831, 307, 7). O novo piso é livre, sem outro spawn no ponto. Mantidos o raio 1, a direção 2 e o intervalo de 60 segundos.
+- Os três ZIPs e o RAR do Studio contêm somente `mapanovo.otbm` com SHA-256 `c1cf7e03de2646686af8d54d7f0e9222d8209b6be40d498e37564dd893d0fd69`. Versão de recuperação `20261228-232304-182830`. Validação profunda sem erros, 37 destinos conferidos e verificação do RME aprovada.
+
 ## 28/12/2026 — Shuriken de alvo na base de 12 outfits
 
 - Ajustados os deslocamentos nas quatro direções do Electric Hawk (2138), Sand Disaster (2093 e 1018), Duna (2121 e 1014), Tiger (2013 e 1045), Lava Golem (1049), Iwagane Monk (1050), Sai Fighter (2034) e das duas invocações da Tayuya (1358 e 1359). A Bee Boss (1540) manteve a configuração anterior.

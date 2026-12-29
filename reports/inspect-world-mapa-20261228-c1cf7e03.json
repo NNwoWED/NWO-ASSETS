@@ -1,0 +1,148 @@
+{
+  "maps": [
+    {
+      "source": "NWO-ASSETS\\assets\\world\\mapanovo.otbm",
+      "file_identifier": 0,
+      "root_node_type": 0,
+      "map_version": 2,
+      "width": 3000,
+      "height": 3000,
+      "items_major_version": 3,
+      "items_minor_version": 20,
+      "description": "No map description available.",
+      "tree": {
+        "total_bytes_read": 94376963,
+        "total_nodes": 11975867,
+        "node_starts": 11975867,
+        "node_ends": 11975867,
+        "balanced": true
+      },
+      "size": 94376963,
+      "sha256": "C1CF7E03DE2646686AF8D54D7F0E9222D8209B6BE40D498E37564DD893D0FD69"
+    }
+  ],
+  "archives": [
+    {
+      "path": "NWO-ASSETS\\assets\\world\\mapanovo.zip",
+      "size": 22497620,
+      "sha256": "2C581AFC66D962EDD87F6425662F1F63226B5E93EDDA916C1A74C786C3E57D07",
+      "entries": [
+        {
+          "name": "mapanovo.otbm",
+          "size": 94376963,
+          "compressed_size": 22497496,
+          "sha256": "C1CF7E03DE2646686AF8D54D7F0E9222D8209B6BE40D498E37564DD893D0FD69",
+          "otbm": {
+            "source": "NWO-ASSETS\\assets\\world\\mapanovo.zip!/mapanovo.otbm",
+            "file_identifier": 0,
+            "root_node_type": 0,
+            "map_version": 2,
+            "width": 3000,
+            "height": 3000,
+            "items_major_version": 3,
+            "items_minor_version": 20,
+            "description": "No map description available.",
+            "tree": {
+              "total_bytes_read": 94376963,
+              "total_nodes": 11975867,
+              "node_starts": 11975867,
+              "node_ends": 11975867,
+              "balanced": true
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "xml": [
+    {
+      "path": "NWO-ASSETS\\assets\\world\\mapanovo-areas.xml",
+      "size": 492,
+      "encoding": "utf-8-sig",
+      "fragment": false,
+      "root": "areapalette",
+      "element_count": 6,
+      "tag_counts": {
+        "area": 1,
+        "areapalette": 1,
+        "region": 3,
+        "sub": 1
+      },
+      "numeric_id_min": 1,
+      "numeric_id_max": 1
+    },
+    {
+      "path": "NWO-ASSETS\\assets\\world\\mapanovo-house.xml",
+      "size": 19226,
+      "encoding": "utf-8-sig",
+      "fragment": false,
+      "root": "houses",
+      "element_count": 163,
+      "tag_counts": {
+        "house": 162,
+        "houses": 1
+      },
+      "numeric_id_min": 4,
+      "numeric_id_max": 165
+    },
+    {
+      "path": "NWO-ASSETS\\assets\\world\\mapanovo-spawn.xml",
+      "size": 2189352,
+      "encoding": "utf-8-sig",
+      "fragment": false,
+      "root": "spawns",
+      "element_count": 29086,
+      "tag_counts": {
+        "monster": 14567,
+        "npc": 59,
+        "spawn": 14459,
+        "spawns": 1
+      },
+      "numeric_id_min": null,
+      "numeric_id_max": null
+    },
+    {
+      "path": "NWO-ASSETS\\assets\\world\\mapanovo-things.xml",
+      "size": 58344,
+      "encoding": "utf-8-sig",
+      "fragment": false,
+      "root": "areapalette",
+      "element_count": 734,
+      "tag_counts": {
+        "apng": 10,
+        "area": 1,
+        "areapalette": 1,
+        "region": 720,
+        "sound": 1,
+        "sub": 1
+      },
+      "numeric_id_min": 0,
+      "numeric_id_max": 1
+    },
+    {
+      "path": "NWO-ASSETS\\assets\\world\\routes.xml",
+      "size": 24562,
+      "encoding": "utf-8-sig",
+      "fragment": false,
+      "root": "routes",
+      "element_count": 456,
+      "tag_counts": {
+        "route": 72,
+        "routes": 1,
+        "waypoint": 383
+      },
+      "numeric_id_min": 1,
+      "numeric_id_max": 9816
+    }
+  ],
+  "map_variants": 2,
+  "identical_map_groups": [
+    {
+      "sha256": "C1CF7E03DE2646686AF8D54D7F0E9222D8209B6BE40D498E37564DD893D0FD69",
+      "sources": [
+        "NWO-ASSETS\\assets\\world\\mapanovo.otbm",
+        "NWO-ASSETS\\assets\\world\\mapanovo.zip!/mapanovo.otbm"
+      ]
+    }
+  ]
+}
