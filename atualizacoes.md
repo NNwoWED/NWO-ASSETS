@@ -1134,3 +1134,10 @@ Versão anterior à edição `20261204-013952-092559`. Resultado em [relatório 
 
 - Atualizado o prazo na descrição do Kakashi's Guizos (SID 28110, CID 27157). Distribuição e ativação até 01/01/2027 às 23h59, inclusive, no horário do servidor. O treino duplo termina também em 02/01/2027 às 00h. Sem alterações em PNG, DAT, SPR, OTB ou mapa.
 - XML sincronizado com servidor, RME e NWO-STUDIO. Validados os 37 destinos e a referência do SPR do RME. Validação profunda sem erros, com o aviso anterior de 50 lacunas de SID. Relatórios em reports/guizos-prazo-1798330093121-final.json e reports/guizos-prazo-1798330093121-sync.json.
+
+## 28/12/2026 — Kankuro Natalino no Sanshou (E3)
+
+- Nova outfit 1593 para a reativação do E3 com a skin 437. A primeira ativação continua invocando o Sanshou. O Kid 37 mantém a 1530 e as demais skins, inclusive a Noel 469, mantêm a 1529. O fim dos sete segundos e o E4 restauram a aparência anterior.
+- Folha aprovada em importados/kankuro-e3-20261228 junto com outfit.csv. Quatro direções de 96×96, oito quadros de repouso a 100 ms e oito de caminhada a 300 ms, conforme a 1529. Deslocamentos de nome -36 -19 e de outfit 32 32. Sprites 358551–359062. Versão 20261228-204546-912293. Os 64 quadros reexportados coincidem com o PNG original.
+- Adoção da cópia oficial b7ea95c9a8c2 sem edição do mapa do servidor. Versão anterior 20261228-204101-447237. ZIP operacional alinhado. OTB e XML inalterados. Validação profunda sem erros, mantido o aviso anterior de 50 lacunas de SID. Conferidos os 37 destinos, os RARs e a referência do SPR no RME após envio.
+- Relatórios em reports/import-kankuro-e3-20261228.json, reports/validation-final-kankuro-e3-20261228.json e reports/sync-runtime-kankuro-e3-20261228.json. Testes Lua do E3 aprovados. Conferência visual em jogo pendente.
