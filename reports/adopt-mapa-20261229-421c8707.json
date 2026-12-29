@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "committed": true,
+  "source": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\Server-Data-Nwo\\data\\world\\mapanovo.otbm",
+  "source_sha256": "421c870792d2ac4afe86c46f65426421b7835ddd8dd12a92b43ca91e0a9c8707",
+  "previous_operational_sha256": "c1cf7e03de2646686af8d54d7f0e9222d8209b6be40d498e37564dd893d0fd69",
+  "source_preserved": true,
+  "source_zip_verified": true,
+  "source_inspection": {
+    "version": 2,
+    "width": 3000,
+    "height": 3000,
+    "itemsMajorVersion": 3,
+    "itemsMinorVersion": 20,
+    "tiles": 9043540,
+    "nodes": 11975865,
+    "tileAreas": 416425,
+    "bytes": 94376926,
+    "metadataHash": "d658539f006d7a1c591b64a2beacf701d599f87e5e64126ba818f5867a7ead90",
+    "sha256": "421c870792d2ac4afe86c46f65426421b7835ddd8dd12a92b43ca91e0a9c8707",
+    "signature": "00000000"
+  },
+  "publication": {
+    "passed": true,
+    "committed": true,
+    "sha256": "421c870792d2ac4afe86c46f65426421b7835ddd8dd12a92b43ca91e0a9c8707",
+    "baselineFile": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\drafts\\history\\421c870792d2ac4afe86c46f65426421b7835ddd8dd12a92b43ca91e0a9c8707.baseline",
+    "versionId": "20261229-023346-032769",
+    "positionReport": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\reports\\map-positions-20261229-023249-613150-3e8445a5.jsonl.gz",
+    "journalPath": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\reports\\journal-adopt-mapa-20261229-421c8707.json"
+  }
+}

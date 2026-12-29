@@ -8666,6 +8666,9 @@
 	<spawn centerx="670" centery="476" centerz="6" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="882" centery="476" centerz="6" radius="1">
+		<npc name="Takeshi" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="985" centery="476" centerz="6" radius="1">
 		<monster name="Ancient Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -17795,6 +17798,9 @@
 	</spawn>
 	<spawn centerx="710" centery="477" centerz="7" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="883" centery="477" centerz="7" radius="1">
+		<npc name="Ryuji" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="536" centery="478" centerz="7" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="7" spawntime="60" direction="2" />

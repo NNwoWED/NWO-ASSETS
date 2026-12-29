@@ -1,5 +1,11 @@
 # Atualizacoes
 
+## 29/12/2026 — Mapa oficial das 02h28 e spawns de Takeshi e Ryuji
+
+- O mapa do servidor perdeu o item 5361 em (882, 474, 6) e (883, 477, 7). Os 9.043.540 pisos, as flags de proteção e os metadados foram preservados.
+- O XML ganhou dois spawns de NPCs. Takeshi fica em (882, 476, 6) e Ryuji em (883, 477, 7). Os dois pontos têm o piso 11721 livre, sem sobreposição com outro spawn.
+- Os três ZIPs e o RAR do Studio contêm somente o OTBM oficial de SHA-256 421c870792d2ac4afe86c46f65426421b7835ddd8dd12a92b43ca91e0a9c8707. Backup 20261229-023346-032769. A validação profunda, a conferência dos 37 destinos e o teste da referência do RME passaram. Os hashes dos pacotes estão em reports/archives-mapa-20261229-421c8707.json.
+
 ## 28/12/2026 — Chakra Pouch da Loja Ninja
 
 - O item 27043 (Client ID 26158) recebeu movable=0 e forceSerialize=1 para bloquear a movimentação e preservar as unidades no piso de houses. Sem realocação de itens existentes.

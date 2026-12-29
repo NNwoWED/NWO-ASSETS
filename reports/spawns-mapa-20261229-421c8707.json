@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "source": "Server-Data-Nwo/data/world/mapanovo-spawn.xml",
+  "before": "66c8da148aa8acf1bc435689dc1350b8e4bc138020385fa53595750c3eed0481",
+  "after": "ea6ffacd2e2b028be627c4c352051b8e7fb35a7d4afa3f167638576c92dda645",
+  "spawns": 14461,
+  "changed": 2,
+  "additions": [
+    {
+      "position": [
+        882,
+        476,
+        6
+      ],
+      "npc": {
+        "name": "Takeshi",
+        "x": "0",
+        "y": "0",
+        "z": "6",
+        "spawntime": "60",
+        "direction": "2"
+      },
+      "radius": "1",
+      "tile": {
+        "items": [
+          11721
+        ],
+        "flags": 1,
+        "house": null,
+        "protectionReasons": [
+          "flags"
+        ]
+      },
+      "ground": [
+        11721
+      ],
+      "block_solid": [],
+      "occupied_by_other_spawn": false
+    },
+    {
+      "position": [
+        883,
+        477,
+        7
+      ],
+      "npc": {
+        "name": "Ryuji",
+        "x": "0",
+        "y": "0",
+        "z": "7",
+        "spawntime": "60",
+        "direction": "2"
+      },
+      "radius": "1",
+      "tile": {
+        "items": [
+          11721
+        ],
+        "flags": 1,
+        "house": null,
+        "protectionReasons": [
+          "flags"
+        ]
+      },
+      "ground": [
+        11721
+      ],
+      "block_solid": [],
+      "occupied_by_other_spawn": false
+    }
+  ],
+  "removed": 0
+}
