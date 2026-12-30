@@ -1177,3 +1177,9 @@ Versão anterior à edição `20261204-013952-092559`. Resultado em [relatório 
 - O tooltip do item 11477 (CID 10593) informa que o uso remove atordoamento, lentidão e embriaguez e protege contra os três efeitos por 1,5 segundo. Recarga mantida em 30 segundos.
 - Validado o vínculo no OTB e conferidas as três entradas no catálogo Lua. O sincronizador atualizou somente o XML no servidor, RME e NWO-STUDIO. Os 37 destinos e a referência do SPR no RME foram verificados. DAT, SPR, OTB e mapa permaneceram intactos.
 - Validação profunda sem erros. Permanece o aviso anterior de 50 lacunas entre Server IDs. Relatórios em reports/kai-imunidade-20261229-1341-plan.json, reports/kai-imunidade-20261229-1341-before.json, reports/kai-imunidade-20261229-1341-final.json e reports/kai-imunidade-20261229-1341-sync.json.
+
+## 30/12/2026 — Kai Pill sem imunidade após o uso
+
+- Restaurada no XML a descrição do item 11477 (CID 10593), que remove atordoamento, lentidão e embriaguez e tem recarga de 30 segundos. Conferidos o vínculo exclusivo no OTB, as três entradas do catálogo Lua e o XML do servidor, RME e NWO-STUDIO.
+- Validação profunda e sincronização aprovadas. DAT, SPR, OTB e mapa preservados. Mantida a configuração local do Tibia.otfi do mobile, igual à do PC. A conferência do SPR no RME passou. Permanece o aviso anterior de 50 lacunas entre Server IDs.
+- Relatórios em reports/kai-no-immunity-20261230-plan.json, reports/validation-kai-no-immunity-20261230-before.json, reports/sync-runtime-kai-no-immunity-20261230-before.json, reports/kai-no-immunity-20261230-final.json e reports/kai-no-immunity-20261230-sync.json.
