@@ -21772,7 +21772,7 @@
 		<attribute key="description" value="Requisito: nível 1 | Cura: 100 HP/s | Duração: 10 minutos." />
 	</item>
 	<item id="27997" article="um" name="Baú de Presente Natalino">
-		<attribute key="description" value="Fixo na house. Para recolher, esvazie o baú e use um Construction Kit nele." />
+		<attribute key="description" value="Baú fixo com 15 espaços. Se quiser convertê-lo em Depot Natalino, esvazie o baú, use um Construction Kit nele e monte o pacote novamente." />
 		<attribute key="weight" value="8000" />
 		<attribute key="containerSize" value="15" />
 		<attribute key="forceSerialize" value="1" />
@@ -21925,8 +21925,8 @@
 		<attribute key="description" value="Coloque no piso da sua house e use para montar o Dummy Natalino." />
 		<attribute key="weight" value="3500" />
 	</item>
-	<item id="28104" article="um" name="Pacote do Baú de Presente Natalino">
-		<attribute key="description" value="Coloque no piso da sua house e use para montar o Baú de Presente Natalino. Para recolher depois, esvazie o baú e use um Construction Kit nele." />
+	<item id="28104" article="um" name="Pacote do Depot Natalino">
+		<attribute key="description" value="Coloque o pacote no piso da sua house e use-o para montar o Depot Natalino. Para recolher o depot, use um Construction Kit nele." />
 		<attribute key="weight" value="3500" />
 	</item>
 	<item id="28105" article="um" name="Presente Natalino Roxo">
@@ -21985,4 +21985,9 @@
 		<attribute key="transformTo" value="28112" />
 	</item>
 	<item id="28118" article="uma" name="Bola de rastreamento" />
+	<item id="28119" article="um" name="Depot Natalino">
+		<attribute key="description" value="Use na sua house para acessar seu depot pessoal. Para recolher o Depot Natalino, use um Construction Kit nele." />
+		<attribute key="weight" value="8000" />
+		<attribute key="forceSerialize" value="1" />
+	</item>
 </items>

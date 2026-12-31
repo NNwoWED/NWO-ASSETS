@@ -1,0 +1,34 @@
+{
+  "upload": {
+    "ok": true,
+    "sha256": "675b93dfa0443c901735ad3d5db0b4382dd1067050ac0015d101c9dd5d6ff05b",
+    "size": 588130283,
+    "already_present": false,
+    "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\RME-NARUTO\\tools\\rme-spr.json",
+    "snapshot": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\RME-NARUTO\\build-recovery\\spr-transfer-1657d073c96b48a3a93b5ad97090950e"
+  },
+  "check": {
+    "schema": 1,
+    "path": "data/860-crypto/Tibia.spr",
+    "size": 588130283,
+    "sha256": "675b93dfa0443c901735ad3d5db0b4382dd1067050ac0015d101c9dd5d6ff05b",
+    "companions": [
+      {
+        "path": "data/860-crypto/Tibia.dat",
+        "size": 5069217,
+        "sha256": "fc8760478b074d7ae2730c33abfb49464fe444521d17d6da5a561ac14d013166"
+      },
+      {
+        "path": "data/860/items.otb",
+        "size": 1117370,
+        "sha256": "523c5db69c325893056847bcf32023659c093e91bd77db901c9fa0436ed08232"
+      },
+      {
+        "path": "data/860-crypto/Tibia.otfi",
+        "size": 243,
+        "sha256": "aa218411341029f2ec1c8fff5a4f767ef8e7eccc9088f8a0c968774547ccce70"
+      }
+    ]
+  },
+  "passed": true
+}

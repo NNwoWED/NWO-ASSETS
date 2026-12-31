@@ -1,0 +1,153 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "manifest": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\depot-natalino-950-20261231\\manifest.csv",
+  "reference": null,
+  "item_count": 1,
+  "detached_existing_server_ids": [],
+  "target_server_id_range": [
+    28119,
+    28119
+  ],
+  "target_client_id_range": [
+    27166,
+    27166
+  ],
+  "new_sprite_count": 1,
+  "sprite_id_range": [
+    359063,
+    359063
+  ],
+  "items": [
+    {
+      "sequence": 1,
+      "source_server_id": 14175,
+      "source_client_id": 13298,
+      "target_server_id": 28119,
+      "target_client_id": 27166,
+      "source_path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\sprites\\depot-natalino-950-20261231\\Depot Natalino.png",
+      "source_sha256": "9C0C6B39091F10C4347F84C8A54F09321757F169B9B2F17D043856F6C35AC9D7",
+      "image_size": [
+        32,
+        32
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "frames": 1,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frame_duration_ms": null,
+      "animation_async": false,
+      "sprite_id_count": 1,
+      "sprite_id_range": [
+        359063,
+        359063
+      ],
+      "sprite_hash": "1BEB7BB48918B9C41F7402E05B006602"
+    }
+  ],
+  "xml": {
+    "source_definitions": 1,
+    "target_definitions_written": 1,
+    "target_definitions_already_exact": 0,
+    "target_ids": [
+      28119
+    ]
+  },
+  "map_scan": {
+    "tiles_scanned": 9043572,
+    "item_nodes_scanned": 2515169
+  },
+  "version_backup": {
+    "tool_version": "0.8.2",
+    "version_id": "20261231-044203-126657",
+    "created_at": "2026-12-31T04:42:21.523940-03:00",
+    "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261231-044203-126657",
+    "rar_executable": "C:\\Program Files\\WinRAR\\Rar.exe",
+    "sources": [
+      {
+        "path": "assets/860/.gitattributes",
+        "size": 43,
+        "sha256": "D5636A3257287440945C5E017581545E5B0A3E2FDDDAE7C5EF8D90FF4DF3D32A"
+      },
+      {
+        "path": "assets/860/Tibia.dat",
+        "size": 5069199,
+        "sha256": "D11F1D01A9BE4658A1F536BDDF2E00B6F226F092C9B36762F7C3162790188B41"
+      },
+      {
+        "path": "assets/860/Tibia.glb",
+        "size": 2315332,
+        "sha256": "F295ECEFBF702042FA22B8C59699255C7ED4EA6EFF0A0573CD8CBB0EBE3E26CC"
+      },
+      {
+        "path": "assets/860/Tibia.otfi",
+        "size": 185,
+        "sha256": "7743548835944BC799CB871A4E5DEF84F7AF76815031871B9CE74B5EC0E8ADD3"
+      },
+      {
+        "path": "assets/860/Tibia.spr",
+        "size": 588128114,
+        "sha256": "275FBA5123F7D4B538F88F394F450792EFB1ECC4567C70FB7C1C639013A708B4"
+      },
+      {
+        "path": "assets/items/force use.txt",
+        "size": 419,
+        "sha256": "BCB478FDF3F45ECA8D172AFD7A17D3F8CD520924EE0894752452B8FDC8F71959"
+      },
+      {
+        "path": "assets/items/items.otb",
+        "size": 1117334,
+        "sha256": "8927AC3950889DE932292B491DEDE9A6AD03A9F0FD1F98471C05249B7962566F"
+      },
+      {
+        "path": "assets/world/mapanovo.otbm",
+        "size": 94377549,
+        "sha256": "A0CD9318BD010B38D748563327C18A90FC8AD5E4EA37D81B324C5C8A245F8DED"
+      }
+    ],
+    "archives": {
+      "860": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261231-044203-126657\\860.rar",
+        "size": 99013328,
+        "sha256": "23EFC3242C458763691F1C7651A334979DF67777B76089F02757C8632E3111D3"
+      },
+      "items": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261231-044203-126657\\items.rar",
+        "size": 537000,
+        "sha256": "D6C3167658CA83DC81FDED0ACDA8BF9235C1EDE1AB33C82845C559707180895D"
+      },
+      "world": {
+        "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\versions\\20261231-044203-126657\\world.zip",
+        "size": 22498048,
+        "sha256": "448526DBD54AE18CC116F5E87CFBAD3BACAA5EBD14ABD17A975E6BC0FBFF9D3E"
+      }
+    },
+    "items_xml_excluded": true,
+    "world_entries": [
+      "mapanovo.otbm"
+    ],
+    "passed": true
+  },
+  "output_hashes": {
+    "dat": "FC8760478B074D7AE2730C33ABFB49464FE444521D17D6DA5A561AC14D013166",
+    "spr": "675B93DFA0443C901735AD3D5DB0B4382DD1067050AC0015D101C9DD5D6FF05B",
+    "otb": "523C5DB69C325893056847BCF32023659C093E91BD77DB901C9FA0436ED08232",
+    "xml": "BEAC0D8168AA5072F2AEFD847D695633628E9ED4578A5BEB43FC5352CD5ACE66"
+  },
+  "transaction_committed": true,
+  "old_dat_records_preserved": true,
+  "old_otb_nodes_preserved": true,
+  "non_target_otb_nodes_preserved": true,
+  "old_sprite_payload_preserved": true,
+  "new_sprite_pixels_verified": true,
+  "final_validation_passed": true,
+  "warnings": [
+    "OTB possui 50 lacunas entre Server IDs"
+  ],
+  "errors": [],
+  "passed": true
+}

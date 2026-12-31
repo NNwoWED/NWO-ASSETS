@@ -1,5 +1,11 @@
 # Atualizacoes
 
+## 31/12/2026 — Depot Natalino para houses (#950)
+
+- O novo Depot Natalino (SID 28119, CID 27166, sprite 359063) usa a arte de 32 × 32 px do baú 27997, conferida pixel a pixel. A referência 14175 forneceu bloqueio, elevação de 8 px e grupo comum. O depot é fixo, sem container, rotação ou alwaysOnTop, com forceSerialize 1.
+- O Baú de Presente Natalino (27997/27112) mantém os 15 espaços. A descrição explica como convertê-lo após esvaziar. O pacote 28104/10211 recebeu o nome Pacote do Depot Natalino e novas instruções. O catálogo o identifica pelo nome e SID e mantém o CID compartilhado 10211 associado a BathTub Package (11122). Os objetos fixos ficam fora do catálogo de itens coletáveis.
+- Backup 20261231-044203-126657. Simulação, importação e validação profunda aprovadas. Permanecem as 50 lacunas de SID anteriores. Mapa oficial preservado, 37 destinos verificados, RARs testados e referência SPR confirmada no RME. PNGs e manifesto em importados/depot-natalino-950-20261231/. Relatórios em reports/*depot-natalino-950-20261231.json e reports/validation-before-wiki950-depot-20261231.json.
+
 ## 31/12/2026 — Mapa oficial das 03h12, spawns e música do Homem Misterioso
 
 - O mapa recebeu ajustes em 203 posições de Z5 a Z9, com 32 posições novas e nenhuma removida. O total passou para 9.043.572 posições. As flags de proteção, vínculos de casas e metadados permaneceram iguais. Conferir em Z6 os bloqueadores sem piso em (987, 491) e X 1533 de Y 585 a 596.

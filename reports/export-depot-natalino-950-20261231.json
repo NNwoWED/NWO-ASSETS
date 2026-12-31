@@ -1,0 +1,54 @@
+{
+  "root": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS",
+  "profile": {
+    "key": "tibia-860-v2-custom-extended",
+    "client_version": 860,
+    "label": "Tibia 8.60 v2 customizado com features OTFI",
+    "dat_signature": "0x4C2C7993",
+    "spr_signature": "0x4C220594",
+    "metadata_reader": 5,
+    "otb_version_hint": "8.60"
+  },
+  "category": "items",
+  "id_kind": "server",
+  "requested_ids": [
+    27997
+  ],
+  "output_dir": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\depot-natalino-950-20261231",
+  "exported_count": 1,
+  "exported": [
+    {
+      "requested_id": 27997,
+      "client_id": 27112,
+      "server_ids": [
+        27997
+      ],
+      "name": "Baú de Presente Natalino",
+      "group_index": 0,
+      "width": 32,
+      "height": 32,
+      "layers": 1,
+      "pattern_x": 1,
+      "pattern_y": 1,
+      "pattern_z": 1,
+      "frames": 1,
+      "sprite_ids": [
+        345288
+      ],
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\export\\depot-natalino-950-20261231\\server-27997_client-27112_bau-de-presente-natalino.png",
+      "size": 656,
+      "sha256": "9C0C6B39091F10C4347F84C8A54F09321757F169B9B2F17D043856F6C35AC9D7"
+    }
+  ],
+  "sources": {
+    "dat": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.dat",
+      "sha256": "D11F1D01A9BE4658A1F536BDDF2E00B6F226F092C9B36762F7C3162790188B41"
+    },
+    "spr": {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\860\\Tibia.spr",
+      "sha256": "275FBA5123F7D4B538F88F394F450792EFB1ECC4567C70FB7C1C639013A708B4"
+    }
+  },
+  "passed": true
+}

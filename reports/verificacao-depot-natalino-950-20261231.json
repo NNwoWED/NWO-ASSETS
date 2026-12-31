@@ -1,0 +1,37 @@
+{
+  "version": "20261231-044203-126657",
+  "sid": 28119,
+  "cid": 27166,
+  "spr": 359063,
+  "legacy_spr": 345288,
+  "rgba_sha256": "8f37ae97cf1ee28f81e3125a55d8a92ce9e33f0d6d17a8c1fca33c0d63f50088",
+  "equal_pixels": true,
+  "old_items_unchanged_except_text": true,
+  "xml_sha256": "0521f811cfea2970a8066d95c568e8c3df6f40b2580b07ca0f86af029a3ffd70",
+  "map_sha256": "a0cd9318bd010b38d748563327c18a90fc8ad5e4ea37d81b324c5c8a245f8ded",
+  "otb": {
+    "27997": {
+      "group": 2,
+      "flags": 13,
+      "client_id": 27112
+    },
+    "28104": {
+      "group": 0,
+      "flags": 97,
+      "client_id": 10211
+    },
+    "28119": {
+      "group": 0,
+      "flags": 13,
+      "client_id": 27166
+    },
+    "11122": {
+      "group": 0,
+      "flags": 97,
+      "client_id": 10211
+    }
+  },
+  "dat": "0c0d0f190800ff",
+  "package": "Coloque o pacote no piso da sua house e use-o para montar o Depot Natalino. Para recolher o depot, use um Construction Kit nele.",
+  "depot": "Use na sua house para acessar seu depot pessoal. Para recolher o Depot Natalino, use um Construction Kit nele."
+}
