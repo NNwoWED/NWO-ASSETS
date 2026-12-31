@@ -50,6 +50,8 @@ class ManifestEntry:
     frame_duration_ms: int | None
     animation_async: bool
     preserve_layout: bool = False
+    frame_sequence: tuple[int, ...] = ()
+    frame_durations_ms: tuple[int, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -73,6 +75,8 @@ class PreparedItem:
     pattern_x: int = 1
     pattern_y: int = 1
     pattern_z: int = 1
+    frame_sequence: tuple[int, ...] = ()
+    frame_durations_ms: tuple[int, ...] = ()
 
 
 def read_manifest(path: Path) -> list[ManifestEntry]:
@@ -99,7 +103,7 @@ def read_manifest(path: Path) -> list[ManifestEntry]:
         preserve_layout = raw_preserve == "1"
         if preserve_layout and any(
             (row.get(field) or "").strip()
-            for field in ("frames", "frame_duration_ms", "animation_async")
+            for field in ("frames", "frame_duration_ms", "animation_async", "frame_sequence", "frame_durations_ms")
         ):
             raise FormatError(
                 f"{path}:{row_number}: preserve_layout exige frames/duracao/async vazios; "
@@ -116,8 +120,12 @@ def read_manifest(path: Path) -> list[ManifestEntry]:
         if not 1 <= frames <= 255:
             raise FormatError(f"{path}:{row_number}: frames deve estar entre 1 e 255")
         raw_duration = (row.get("frame_duration_ms") or "").strip()
+        raw_sequence = (row.get("frame_sequence") or "").strip()
+        raw_durations = (row.get("frame_durations_ms") or "").strip()
         try:
             frame_duration_ms = int(raw_duration) if raw_duration else None
+            frame_sequence = tuple(map(int, raw_sequence.split("|"))) if raw_sequence else ()
+            frame_durations_ms = tuple(map(int, raw_durations.split("|"))) if raw_durations else ()
         except ValueError as exc:
             raise FormatError(
                 f"{path}:{row_number}: frame_duration_ms inválido"
@@ -128,11 +136,20 @@ def read_manifest(path: Path) -> list[ManifestEntry]:
                 f"{path}:{row_number}: animation_async deve ser 0 ou 1"
             )
         animation_async = raw_async == "1"
-        if frames > 1 and frame_duration_ms is None:
+        if frame_sequence or frame_durations_ms:
+            if frame_duration_ms is not None:
+                raise FormatError(f"{path}:{row_number}: duração uniforme e por passo são incompatíveis")
+            if not 2 <= len(frame_sequence) <= 255 or len(frame_sequence) != len(frame_durations_ms):
+                raise FormatError(f"{path}:{row_number}: informe uma duração para cada um dos 2 a 255 passos")
+            if set(frame_sequence) != set(range(1, frames + 1)):
+                raise FormatError(f"{path}:{row_number}: cada quadro da folha deve aparecer na sequência")
+            if any(not 1 <= value <= 0xFFFFFFFF for value in frame_durations_ms):
+                raise FormatError(f"{path}:{row_number}: duração por passo fora da faixa")
+        elif frames > 1 and frame_duration_ms is None:
             raise FormatError(
                 f"{path}:{row_number}: animação exige frame_duration_ms"
             )
-        if frames == 1 and (frame_duration_ms is not None or animation_async):
+        if frames == 1 and not frame_sequence and (frame_duration_ms is not None or animation_async):
             raise FormatError(
                 f"{path}:{row_number}: duração/async exige mais de um frame"
             )
@@ -154,6 +171,8 @@ def read_manifest(path: Path) -> list[ManifestEntry]:
                 frame_duration_ms,
                 animation_async,
                 preserve_layout,
+                frame_sequence,
+                frame_durations_ms,
             )
         )
 
@@ -539,6 +558,7 @@ def _import_items_impl(
         layers = pattern_x = pattern_y = pattern_z = 1
         frames = entry.frames
         animation_async = entry.animation_async
+        first_frame_offset = 0
         if entry.preserve_layout:
             source_span = source_items[entry.client_id]
             appearance = source_span.appearances[0]
@@ -562,13 +582,23 @@ def _import_items_impl(
                 image, entry.frames, otfi.sprite_size
             )
             sprite_ids = tuple(range(next_sprite_id, next_sprite_id + len(tiles)))
+            if entry.frame_sequence:
+                tiles_per_frame = width_tiles * height_tiles
+                frame_offsets = [(frame - 1) * tiles_per_frame for frame in entry.frame_sequence]
+                first_frame_offset = frame_offsets[0]
+                sprite_ids = tuple(
+                    sprite_id for offset in frame_offsets
+                    for sprite_id in sprite_ids[offset:offset + tiles_per_frame]
+                )
+                frames = len(entry.frame_sequence)
             encoded = encode_item_appearance(
                 width_tiles,
                 height_tiles,
-                entry.frames,
+                frames,
                 sprite_ids,
                 otfi,
                 frame_duration_ms=entry.frame_duration_ms,
+                frame_durations_ms=entry.frame_durations_ms or None,
                 animation_async=entry.animation_async,
             )
         if len(tiles) > otfi.sprite_data_size:
@@ -576,12 +606,12 @@ def _import_items_impl(
                 f"Client ID {entry.client_id}: aparência usa {len(tiles)} sprites; "
                 f"limite OTFI {otfi.sprite_data_size}"
             )
-        next_sprite_id += len(tiles)
         blocks.extend(encode_sprite_rgba(tile) for tile in tiles)
-        expected_tiles.update(zip(sprite_ids, tiles))
+        expected_tiles.update(zip(range(next_sprite_id, next_sprite_id + len(tiles)), tiles))
+        next_sprite_id += len(tiles)
         appearances[entry.client_id] = encoded
         first_frame_tile_count = width_tiles * height_tiles * layers
-        item_hash = sprite_hash(tiles[:first_frame_tile_count])
+        item_hash = sprite_hash(tiles[first_frame_offset:first_frame_offset + first_frame_tile_count])
         hashes[entry.client_id] = item_hash
         prepared.append(
             PreparedItem(
@@ -604,6 +634,8 @@ def _import_items_impl(
                 pattern_x=pattern_x,
                 pattern_y=pattern_y,
                 pattern_z=pattern_z,
+                frame_sequence=entry.frame_sequence,
+                frame_durations_ms=entry.frame_durations_ms,
             )
         )
 
@@ -684,11 +716,21 @@ def _import_items_impl(
         if source_span.category != "items" or source_span.thing_id not in appearances:
             if source_data[source_span.start : source_span.end] != staged_data[staged_span.start : staged_span.end]:
                 abort_pending(f"registro DAT não alvo mudou em {identity}")
+    variable_timing_ids = {item.client_id for item in prepared if item.frame_durations_ms}
+    staged_timings = read_dat_animation_timings(
+        staged_data, otfi, "items", variable_timing_ids, str(targets["dat"])
+    ) if variable_timing_ids else {}
     for item in prepared:
         staged_span = staged_items[item.client_id]
         appearance = staged_span.appearances[0]
         if appearance.sprite_ids != item.sprite_ids:
             abort_pending(f"Sprite IDs DAT divergentes no Client ID {item.client_id}")
+        if item.frame_durations_ms:
+            timing = staged_timings[item.client_id]
+            if timing.durations != tuple((duration, duration) for duration in item.frame_durations_ms):
+                abort_pending(f"duração dos passos divergente no Client ID {item.client_id}")
+            if timing.loop_count != 0 or timing.start_frame != 0 or timing.animation_async != item.animation_async:
+                abort_pending(f"configuração da animação divergente no Client ID {item.client_id}")
         if item.layout_preserved:
             original = source_items[item.client_id]
             id_bytes = len(item.sprite_ids) * (4 if otfi.extended else 2)

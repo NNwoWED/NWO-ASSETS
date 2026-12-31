@@ -210,6 +210,7 @@ def encode_item_appearance(
     otfi: OtfiConfig,
     *,
     frame_duration_ms: int | None = None,
+    frame_durations_ms: tuple[int, ...] | None = None,
     animation_async: bool = False,
     exact_size: int | None = None,
     allow_zero_sprite_ids: bool = False,
@@ -239,13 +240,20 @@ def encode_item_appearance(
         raise FormatError("Sprite ID nao pode ser negativo")
     if not allow_zero_sprite_ids and any(sprite_id == 0 for sprite_id in sprite_ids):
         raise FormatError("aparência importada não pode referenciar Sprite ID zero")
+    durations = frame_durations_ms
     if frames > 1:
         if not otfi.frame_durations:
             raise FormatError("perfil OTFI não suporta duração de frames")
-        if frame_duration_ms is None or not 1 <= frame_duration_ms <= 0xFFFFFFFF:
-            raise FormatError("frame_duration_ms deve estar entre 1 e 4294967295")
-    elif frame_duration_ms is not None:
-        raise FormatError("frame_duration_ms somente é válido para animações")
+        if durations is None:
+            if frame_duration_ms is None:
+                raise FormatError("animação exige duração de frames")
+            durations = (frame_duration_ms,) * frames
+        elif frame_duration_ms is not None:
+            raise FormatError("use uma duração uniforme ou durações por frame")
+        if len(durations) != frames or any(not 1 <= value <= 0xFFFFFFFF for value in durations):
+            raise FormatError("informe uma duração válida por frame")
+    elif durations is not None or frame_duration_ms is not None:
+        raise FormatError("duração de frames somente é válida para animações")
     output = bytearray((width, height))
     if width > 1 or height > 1:
         encoded_exact_size = exact_size or max(width, height) * otfi.sprite_size
@@ -261,8 +269,8 @@ def encode_item_appearance(
         if animation_loop_count < -1 or animation_loop_count > 0x7FFFFFFF:
             raise FormatError("animation_loop_count fora da faixa valida")
         output.extend(struct.pack("<BiB", int(animation_async), animation_loop_count, 0))
-        for _ in range(frames):
-            output.extend(struct.pack("<II", frame_duration_ms, frame_duration_ms))
+        for duration in durations:
+            output.extend(struct.pack("<II", duration, duration))
     sprite_format = "<I" if otfi.extended else "<H"
     maximum = 0xFFFFFFFF if otfi.extended else 0xFFFF
     for sprite_id in sprite_ids:

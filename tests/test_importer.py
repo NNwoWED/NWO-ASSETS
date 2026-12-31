@@ -28,6 +28,7 @@ from nwoassets.png import (
 from nwoassets.roundtrip import (
     encode_item_appearance,
     encode_simple_item_appearance,
+    read_dat_animation_timings,
     scan_dat_record_spans,
     write_dat_item_appearances,
     write_otb_document,
@@ -149,6 +150,20 @@ class DatImporterTests(unittest.TestCase):
         self.assertEqual(appearance[13:29], struct.pack("<IIII", 150, 150, 150, 150))
 
 
+    def test_encodes_variable_durations_with_reused_sprite_ids(self) -> None:
+        appearance = encode_item_appearance(
+            1, 1, 3, (41, 42, 41), OTFI, frame_durations_ms=(1150, 85, 100)
+        )
+        item = b"\xFF" + appearance
+        outfit = b"\xFF\x01\x00" + empty_appearance()
+        data = struct.pack("<IHHHH", 1, 100, 1, 1, 1) + item + outfit + item + item
+        spans = scan_dat_record_spans(data, OTFI, "animated.dat")
+        timing = read_dat_animation_timings(data, OTFI, "items", {100}, "animated.dat")[100]
+        self.assertEqual(spans[0].appearances[0].sprite_ids, (41, 42, 41))
+        self.assertEqual(timing.durations, ((1150, 1150), (85, 85), (100, 100)))
+        self.assertEqual(timing.loop_count, 0)
+
+
 class OtbImporterTests(unittest.TestCase):
     def test_updates_hash_and_preserves_mapping(self) -> None:
         attributes = (
@@ -229,6 +244,21 @@ class ManifestTests(unittest.TestCase):
         self.assertEqual(entry.frames, 2)
         self.assertEqual(entry.frame_duration_ms, 150)
         self.assertFalse(entry.animation_async)
+
+    def test_reads_playback_order_separately_from_sheet_size(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "item.png").write_bytes(png_rgba(32, 64, bytes((1, 2, 3, 255)) * 2048))
+            manifest = root / "manifest.csv"
+            header = "sequence,client_id,source_path,frames,frame_sequence,frame_durations_ms\n"
+            manifest.write_text(header + "1,100,item.png,2,1|2|1,1150|85|100\n", encoding="utf-8")
+            entry = read_manifest(manifest)[0]
+            self.assertEqual(entry.frames, 2)
+            self.assertEqual(entry.frame_sequence, (1, 2, 1))
+            self.assertEqual(entry.frame_durations_ms, (1150, 85, 100))
+            manifest.write_text(header + "1,100,item.png,2,1|2|1,1150|85\n", encoding="utf-8")
+            with self.assertRaises(FormatError):
+                read_manifest(manifest)
 
 
 class TransactionTests(unittest.TestCase):
