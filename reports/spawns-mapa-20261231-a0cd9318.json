@@ -1,0 +1,2830 @@
+{
+  "source": "03bb7e3487fbf27fa645ccbaebea46805aff764d94411e8157f9e5a1e3bedf15",
+  "was": 14628,
+  "now": 14831,
+  "added": {
+    "Cursed puppet": 11,
+    "Dirt Pugilist": 30,
+    "Dirt Swordsman": 60,
+    "Fang Shinobi": 104
+  },
+  "removed": [
+    [
+      "monster",
+      "Dirt Pugilist",
+      790,
+      249,
+      6,
+      60,
+      "2",
+      1
+    ],
+    [
+      "monster",
+      "Dirt Pugilist",
+      907,
+      252,
+      6,
+      60,
+      "2",
+      1
+    ]
+  ],
+  "affected": [
+    {
+      "name": "Cursed puppet",
+      "position": [
+        766,
+        740,
+        6
+      ],
+      "items": [
+        9059
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Cursed puppet",
+      "position": [
+        769,
+        738,
+        6
+      ],
+      "items": [
+        9059,
+        8033
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Cursed puppet",
+      "position": [
+        776,
+        762,
+        6
+      ],
+      "items": [
+        9059
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Cursed puppet",
+      "position": [
+        781,
+        760,
+        6
+      ],
+      "items": [
+        9059
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Cursed puppet",
+      "position": [
+        784,
+        735,
+        6
+      ],
+      "items": [
+        9059,
+        23612
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Cursed puppet",
+      "position": [
+        795,
+        737,
+        6
+      ],
+      "items": [
+        9059,
+        8033
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Cursed puppet",
+      "position": [
+        795,
+        761,
+        6
+      ],
+      "items": [
+        9059
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Cursed puppet",
+      "position": [
+        797,
+        764,
+        6
+      ],
+      "items": [
+        103,
+        11642
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Cursed puppet",
+      "position": [
+        799,
+        738,
+        6
+      ],
+      "items": [
+        9059
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Cursed puppet",
+      "position": [
+        800,
+        735,
+        6
+      ],
+      "items": [
+        9059,
+        8038,
+        10738
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Cursed puppet",
+      "position": [
+        800,
+        747,
+        6
+      ],
+      "items": [
+        9059,
+        8041
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        766,
+        333,
+        5
+      ],
+      "items": [
+        25364
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        769,
+        339,
+        5
+      ],
+      "items": [
+        25364
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        772,
+        342,
+        5
+      ],
+      "items": [
+        25364,
+        17582
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        777,
+        334,
+        5
+      ],
+      "items": [
+        25364
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        791,
+        250,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        897,
+        279,
+        6
+      ],
+      "items": [
+        27756,
+        5595
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        897,
+        292,
+        6
+      ],
+      "items": [
+        27756,
+        6298
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        898,
+        251,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        901,
+        281,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        902,
+        270,
+        6
+      ],
+      "items": [
+        27756,
+        5594
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        903,
+        287,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        906,
+        294,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        908,
+        252,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        911,
+        284,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        912,
+        296,
+        6
+      ],
+      "items": [
+        27756,
+        6298
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        913,
+        272,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        916,
+        290,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        921,
+        261,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        921,
+        336,
+        5
+      ],
+      "items": [
+        25364,
+        15549
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        922,
+        311,
+        6
+      ],
+      "items": [
+        280
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        923,
+        273,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        923,
+        345,
+        5
+      ],
+      "items": [
+        25364,
+        10738
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        924,
+        291,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        924,
+        324,
+        5
+      ],
+      "items": [
+        280,
+        25353
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        925,
+        280,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        930,
+        350,
+        5
+      ],
+      "items": [
+        25364,
+        10738
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        932,
+        342,
+        5
+      ],
+      "items": [
+        25364
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        939,
+        259,
+        6
+      ],
+      "items": [
+        27756,
+        17594
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        943,
+        287,
+        6
+      ],
+      "items": [
+        27756,
+        6294
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Pugilist",
+      "position": [
+        950,
+        262,
+        6
+      ],
+      "items": [
+        27756,
+        17594
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        765,
+        338,
+        5
+      ],
+      "items": [
+        25364
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        766,
+        329,
+        5
+      ],
+      "items": [
+        25364,
+        15549
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        766,
+        343,
+        5
+      ],
+      "items": [
+        25364,
+        26482
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        770,
+        333,
+        5
+      ],
+      "items": [
+        25364
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        774,
+        338,
+        5
+      ],
+      "items": [
+        25364
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        775,
+        330,
+        5
+      ],
+      "items": [
+        25364
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        793,
+        236,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        794,
+        273,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        796,
+        251,
+        6
+      ],
+      "items": [
+        27756,
+        17594
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        796,
+        265,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        799,
+        249,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        802,
+        280,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        806,
+        251,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        808,
+        269,
+        6
+      ],
+      "items": [
+        27756,
+        17574
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        809,
+        280,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        815,
+        237,
+        6
+      ],
+      "items": [
+        27756,
+        6296
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        817,
+        265,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        819,
+        260,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        820,
+        250,
+        6
+      ],
+      "items": [
+        27756,
+        17595
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        820,
+        274,
+        6
+      ],
+      "items": [
+        27756,
+        17595
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        823,
+        243,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        826,
+        251,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        826,
+        253,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        830,
+        261,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        849,
+        262,
+        6
+      ],
+      "items": [
+        27756,
+        5491
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        853,
+        256,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        895,
+        287,
+        6
+      ],
+      "items": [
+        27756,
+        17579
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        898,
+        272,
+        6
+      ],
+      "items": [
+        27756,
+        6286
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        899,
+        262,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        904,
+        295,
+        6
+      ],
+      "items": [
+        27756,
+        6297
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        905,
+        279,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        906,
+        256,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        907,
+        260,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        907,
+        302,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        909,
+        280,
+        6
+      ],
+      "items": [
+        27756,
+        17576
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        912,
+        289,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        917,
+        252,
+        6
+      ],
+      "items": [
+        27756,
+        17568
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        922,
+        284,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        922,
+        339,
+        5
+      ],
+      "items": [
+        25364
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        923,
+        254,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        923,
+        349,
+        5
+      ],
+      "items": [
+        25364
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        924,
+        269,
+        6
+      ],
+      "items": [
+        27756,
+        6291
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        926,
+        276,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        928,
+        337,
+        5
+      ],
+      "items": [
+        25364
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        930,
+        260,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        930,
+        282,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        930,
+        290,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        932,
+        273,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        934,
+        282,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        935,
+        339,
+        5
+      ],
+      "items": [
+        25364
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        935,
+        350,
+        5
+      ],
+      "items": [
+        25364,
+        17574
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        936,
+        297,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        938,
+        306,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        942,
+        253,
+        6
+      ],
+      "items": [
+        27756,
+        6299
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        942,
+        263,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        943,
+        274,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        951,
+        293,
+        6
+      ],
+      "items": [
+        27756,
+        17596
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        952,
+        267,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        953,
+        255,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Dirt Swordsman",
+      "position": [
+        954,
+        284,
+        6
+      ],
+      "items": [
+        27756
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1520,
+        561,
+        8
+      ],
+      "items": [
+        424,
+        3611
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1521,
+        551,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1522,
+        592,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1523,
+        565,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1523,
+        584,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1524,
+        550,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1526,
+        545,
+        8
+      ],
+      "items": [
+        424,
+        4517
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1527,
+        535,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1527,
+        598,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1530,
+        564,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1530,
+        580,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1530,
+        598,
+        8
+      ],
+      "items": [
+        424,
+        3614
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1532,
+        529,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1536,
+        576,
+        6
+      ],
+      "items": [
+        12033
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1536,
+        577,
+        6
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1537,
+        555,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1541,
+        564,
+        8
+      ],
+      "items": [
+        424,
+        4520
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1542,
+        560,
+        8
+      ],
+      "items": [
+        424,
+        17585
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1544,
+        532,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1544,
+        588,
+        6
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1547,
+        529,
+        8
+      ],
+      "items": [
+        424,
+        4517,
+        3614
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1547,
+        560,
+        7
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1547,
+        580,
+        7
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1547,
+        581,
+        6
+      ],
+      "items": [
+        12035
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1547,
+        597,
+        7
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1547,
+        598,
+        7
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1548,
+        561,
+        6
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1549,
+        565,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1549,
+        588,
+        7
+      ],
+      "items": [
+        12031
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1549,
+        595,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1549,
+        598,
+        6
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1552,
+        531,
+        8
+      ],
+      "items": [
+        424,
+        3611
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1560,
+        588,
+        7
+      ],
+      "items": [
+        424,
+        17570
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1562,
+        598,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1563,
+        531,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1565,
+        569,
+        6
+      ],
+      "items": [
+        424,
+        17580
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1566,
+        539,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1566,
+        542,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1566,
+        571,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1566,
+        583,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1566,
+        595,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1567,
+        565,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1567,
+        576,
+        6
+      ],
+      "items": [
+        424,
+        17589
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1568,
+        597,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1569,
+        581,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1569,
+        588,
+        7
+      ],
+      "items": [
+        424,
+        6296
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1582,
+        598,
+        8
+      ],
+      "items": [
+        424,
+        6377
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1584,
+        531,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1587,
+        556,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1588,
+        536,
+        8
+      ],
+      "items": [
+        424,
+        17580
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1588,
+        556,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1589,
+        558,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1590,
+        532,
+        8
+      ],
+      "items": [
+        424,
+        6382
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1597,
+        556,
+        6
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1597,
+        568,
+        7
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1597,
+        577,
+        6
+      ],
+      "items": [
+        12032
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1602,
+        562,
+        8
+      ],
+      "items": [
+        4416
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1602,
+        601,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1604,
+        545,
+        7
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1604,
+        551,
+        7
+      ],
+      "items": [
+        424,
+        17570
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1604,
+        556,
+        6
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1604,
+        585,
+        6
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1605,
+        541,
+        8
+      ],
+      "items": [
+        424,
+        17574
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1606,
+        537,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1606,
+        559,
+        7
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1607,
+        561,
+        8
+      ],
+      "items": [
+        4420,
+        6379
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1609,
+        561,
+        8
+      ],
+      "items": [
+        4417
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1615,
+        526,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1618,
+        560,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1618,
+        578,
+        7
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1619,
+        549,
+        6
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1619,
+        597,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1622,
+        577,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1623,
+        553,
+        6
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1623,
+        598,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1625,
+        570,
+        8
+      ],
+      "items": [
+        424,
+        17570
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1625,
+        588,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1626,
+        574,
+        6
+      ],
+      "items": [
+        424,
+        17584
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1628,
+        571,
+        7
+      ],
+      "items": [
+        12030
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1630,
+        552,
+        7
+      ],
+      "items": [
+        12035,
+        17589
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1631,
+        530,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1631,
+        570,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1633,
+        527,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1635,
+        541,
+        6
+      ],
+      "items": [
+        12031
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1635,
+        571,
+        8
+      ],
+      "items": [
+        424,
+        3610
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1636,
+        526,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1638,
+        549,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1639,
+        575,
+        6
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1639,
+        576,
+        7
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1642,
+        572,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1643,
+        549,
+        6
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1647,
+        550,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1652,
+        564,
+        7
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1652,
+        570,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1653,
+        549,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1653,
+        552,
+        7
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1653,
+        567,
+        6
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1654,
+        587,
+        8
+      ],
+      "items": [
+        424,
+        17580
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1655,
+        592,
+        8
+      ],
+      "items": [
+        424,
+        6375
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1656,
+        539,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1656,
+        550,
+        7
+      ],
+      "items": [
+        424,
+        6292
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1656,
+        566,
+        8
+      ],
+      "items": [
+        424,
+        4521
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1657,
+        561,
+        7
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    },
+    {
+      "name": "Fang Shinobi",
+      "position": [
+        1658,
+        552,
+        8
+      ],
+      "items": [
+        424
+      ],
+      "issues": [],
+      "respawn": 60
+    }
+  ],
+  "passed": true,
+  "sid_to_cid": {
+    "103": 103,
+    "280": 280,
+    "424": 429,
+    "3610": 1854,
+    "3611": 1855,
+    "3614": 1858,
+    "4416": 4405,
+    "4417": 4406,
+    "4420": 4409,
+    "4517": 4506,
+    "4520": 4509,
+    "4521": 4510,
+    "5491": 5490,
+    "5594": 5593,
+    "5595": 5594,
+    "6286": 6285,
+    "6291": 6290,
+    "6292": 6291,
+    "6294": 6293,
+    "6296": 6295,
+    "6297": 6296,
+    "6298": 6297,
+    "6299": 6298,
+    "6375": 6374,
+    "6377": 6376,
+    "6379": 6378,
+    "6382": 6381,
+    "8033": 1703,
+    "8038": 1708,
+    "8041": 1711,
+    "9059": 231,
+    "10738": 9822,
+    "11642": 10765,
+    "12030": 11153,
+    "12031": 11154,
+    "12032": 11155,
+    "12033": 11156,
+    "12035": 11158,
+    "15549": 14664,
+    "17568": 16683,
+    "17570": 16685,
+    "17574": 16689,
+    "17576": 16691,
+    "17579": 16694,
+    "17580": 16695,
+    "17582": 16697,
+    "17584": 16699,
+    "17585": 16700,
+    "17589": 16704,
+    "17594": 16709,
+    "17595": 16710,
+    "17596": 16711,
+    "23612": 22727,
+    "25353": 24468,
+    "25364": 24479,
+    "26482": 25597,
+    "27756": 26871
+  },
+  "net_count": 203,
+  "floor_distribution": {
+    "6": 100,
+    "5": 20,
+    "8": 66,
+    "7": 19
+  },
+  "no_solid_block_no_pz_no_house_no_overlap": true
+}

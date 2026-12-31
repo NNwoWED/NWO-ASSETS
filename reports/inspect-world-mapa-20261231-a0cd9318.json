@@ -1,0 +1,148 @@
+{
+  "maps": [
+    {
+      "source": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\world\\mapanovo.otbm",
+      "file_identifier": 0,
+      "root_node_type": 0,
+      "map_version": 2,
+      "width": 3000,
+      "height": 3000,
+      "items_major_version": 3,
+      "items_minor_version": 20,
+      "description": "No map description available.",
+      "tree": {
+        "total_bytes_read": 94377549,
+        "total_nodes": 11975945,
+        "node_starts": 11975945,
+        "node_ends": 11975945,
+        "balanced": true
+      },
+      "size": 94377549,
+      "sha256": "A0CD9318BD010B38D748563327C18A90FC8AD5E4EA37D81B324C5C8A245F8DED"
+    }
+  ],
+  "archives": [
+    {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\world\\mapanovo.zip",
+      "size": 22498048,
+      "sha256": "66E21E4F84D21796861393E314C62C8757DACA1E2F2C2FDCC3FAD59D790E360E",
+      "entries": [
+        {
+          "name": "mapanovo.otbm",
+          "size": 94377549,
+          "compressed_size": 22497924,
+          "sha256": "A0CD9318BD010B38D748563327C18A90FC8AD5E4EA37D81B324C5C8A245F8DED",
+          "otbm": {
+            "source": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\world\\mapanovo.zip!/mapanovo.otbm",
+            "file_identifier": 0,
+            "root_node_type": 0,
+            "map_version": 2,
+            "width": 3000,
+            "height": 3000,
+            "items_major_version": 3,
+            "items_minor_version": 20,
+            "description": "No map description available.",
+            "tree": {
+              "total_bytes_read": 94377549,
+              "total_nodes": 11975945,
+              "node_starts": 11975945,
+              "node_ends": 11975945,
+              "balanced": true
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "xml": [
+    {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\world\\mapanovo-areas.xml",
+      "size": 492,
+      "encoding": "utf-8-sig",
+      "fragment": false,
+      "root": "areapalette",
+      "element_count": 6,
+      "tag_counts": {
+        "area": 1,
+        "areapalette": 1,
+        "region": 3,
+        "sub": 1
+      },
+      "numeric_id_min": 1,
+      "numeric_id_max": 1
+    },
+    {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\world\\mapanovo-house.xml",
+      "size": 19226,
+      "encoding": "utf-8-sig",
+      "fragment": false,
+      "root": "houses",
+      "element_count": 163,
+      "tag_counts": {
+        "house": 162,
+        "houses": 1
+      },
+      "numeric_id_min": 4,
+      "numeric_id_max": 165
+    },
+    {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\world\\mapanovo-spawn.xml",
+      "size": 2220338,
+      "encoding": "utf-8-sig",
+      "fragment": false,
+      "root": "spawns",
+      "element_count": 29493,
+      "tag_counts": {
+        "monster": 14770,
+        "npc": 61,
+        "spawn": 14661,
+        "spawns": 1
+      },
+      "numeric_id_min": null,
+      "numeric_id_max": null
+    },
+    {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\world\\mapanovo-things.xml",
+      "size": 58344,
+      "encoding": "utf-8-sig",
+      "fragment": false,
+      "root": "areapalette",
+      "element_count": 734,
+      "tag_counts": {
+        "apng": 10,
+        "area": 1,
+        "areapalette": 1,
+        "region": 720,
+        "sound": 1,
+        "sub": 1
+      },
+      "numeric_id_min": 0,
+      "numeric_id_max": 1
+    },
+    {
+      "path": "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\world\\routes.xml",
+      "size": 24562,
+      "encoding": "utf-8-sig",
+      "fragment": false,
+      "root": "routes",
+      "element_count": 456,
+      "tag_counts": {
+        "route": 72,
+        "routes": 1,
+        "waypoint": 383
+      },
+      "numeric_id_min": 1,
+      "numeric_id_max": 9816
+    }
+  ],
+  "map_variants": 2,
+  "identical_map_groups": [
+    {
+      "sha256": "A0CD9318BD010B38D748563327C18A90FC8AD5E4EA37D81B324C5C8A245F8DED",
+      "sources": [
+        "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\world\\mapanovo.otbm",
+        "C:\\Users\\Wedson\\Desktop\\NWO NEW\\NWO-ASSETS\\assets\\world\\mapanovo.zip!/mapanovo.otbm"
+      ]
+    }
+  ]
+}

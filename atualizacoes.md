@@ -1,5 +1,12 @@
 # Atualizacoes
 
+## 31/12/2026 — Mapa oficial das 03h12, spawns e música do Homem Misterioso
+
+- O mapa recebeu ajustes em 203 posições de Z5 a Z9, com 32 posições novas e nenhuma removida. O total passou para 9.043.572 posições. As flags de proteção, vínculos de casas e metadados permaneceram iguais. Conferir em Z6 os bloqueadores sem piso em (987, 491) e X 1533 de Y 585 a 596.
+- O servidor ganhou 205 pontos de spawn e perdeu 2 de Dirt Pugilist. O saldo de 203 inclui 104 Fang Shinobi, 60 Dirt Swordsman, 28 Dirt Pugilist e 11 Cursed puppet. Os 205 pontos novos têm piso sem bloqueio sólido, fora de PZ e casas, sem sobreposição.
+- A região misterioso-music no XML do servidor ativa a música do Homem Misterioso em Z8. A máscara cobre os 919 pisos sem bloqueio sólido da instância. O mesmo áudio já existe no PC e no mobile.
+- Os três ZIPs e o RAR do Studio contêm somente o OTBM oficial de SHA-256 a0cd9318bd010b38d748563327c18a90fc8ad5e4ea37d81b324c5c8a245f8ded. Backup 20261231-033013-499861. A validação profunda, os 37 destinos e a referência SPR do RME passaram. Os hashes estão em reports/archives-mapa-20261231-a0cd9318.json.
+
 ## 29/12/2026 — Mapa oficial das 02h28 e spawns de Takeshi e Ryuji
 
 - O mapa do servidor perdeu o item 5361 em (882, 474, 6) e (883, 477, 7). Os 9.043.540 pisos, as flags de proteção e os metadados foram preservados.

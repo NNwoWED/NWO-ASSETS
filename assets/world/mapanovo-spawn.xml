@@ -3859,6 +3859,9 @@
 	<spawn centerx="429" centery="324" centerz="5" radius="1">
 		<monster name="Earth Monk" x="0" y="0" z="5" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="924" centery="324" centerz="5" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="385" centery="325" centerz="5" radius="1">
 		<monster name="Earth Monk" x="0" y="0" z="5" spawntime="60" direction="2" />
 	</spawn>
@@ -3889,8 +3892,14 @@
 	<spawn centerx="502" centery="329" centerz="5" radius="1">
 		<monster name="Enraged Monk" x="0" y="0" z="5" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="766" centery="329" centerz="5" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="365" centery="330" centerz="5" radius="1">
 		<monster name="Earth Monk" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="775" centery="330" centerz="5" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="5" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="922" centery="330" centerz="5" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="5" spawntime="60" direction="2" />
@@ -3904,8 +3913,17 @@
 	<spawn centerx="476" centery="332" centerz="5" radius="1">
 		<monster name="Enraged Monk" x="0" y="0" z="5" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="766" centery="333" centerz="5" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="770" centery="333" centerz="5" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1769" centery="333" centerz="5" radius="1">
 		<monster name="Reaper" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="777" centery="334" centerz="5" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="5" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="332" centery="336" centerz="5" radius="1">
 		<monster name="Earth Monk" x="0" y="0" z="5" spawntime="60" direction="2" />
@@ -3913,8 +3931,14 @@
 	<spawn centerx="520" centery="336" centerz="5" radius="1">
 		<monster name="Earth Monk" x="0" y="0" z="5" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="921" centery="336" centerz="5" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1760" centery="336" centerz="5" radius="1">
 		<monster name="Reaper" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="928" centery="337" centerz="5" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="5" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1752" centery="337" centerz="5" radius="1">
 		<monster name="Reaper" x="0" y="0" z="5" spawntime="60" direction="2" />
@@ -3931,11 +3955,26 @@
 	<spawn centerx="504" centery="338" centerz="5" radius="1">
 		<monster name="Enraged Monk" x="0" y="0" z="5" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="765" centery="338" centerz="5" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="774" centery="338" centerz="5" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="348" centery="339" centerz="5" radius="1">
 		<monster name="Earth Monk" x="0" y="0" z="5" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="389" centery="339" centerz="5" radius="1">
 		<monster name="Earth Monk" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="769" centery="339" centerz="5" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="922" centery="339" centerz="5" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="935" centery="339" centerz="5" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="5" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="370" centery="340" centerz="5" radius="1">
 		<monster name="Enraged Monk" x="0" y="0" z="5" spawntime="60" direction="2" />
@@ -3946,11 +3985,23 @@
 	<spawn centerx="384" centery="342" centerz="5" radius="1">
 		<monster name="Earth Monk" x="0" y="0" z="5" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="772" centery="342" centerz="5" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="932" centery="342" centerz="5" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="467" centery="343" centerz="5" radius="1">
 		<monster name="Earth Monk" x="0" y="0" z="5" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="766" centery="343" centerz="5" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="341" centery="345" centerz="5" radius="1">
 		<monster name="Earth Monk" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="923" centery="345" centerz="5" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="5" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1768" centery="345" centerz="5" radius="1">
 		<monster name="Reaper" x="0" y="0" z="5" spawntime="60" direction="2" />
@@ -3979,6 +4030,9 @@
 	<spawn centerx="550" centery="349" centerz="5" radius="1">
 		<monster name="Earth Monk" x="0" y="0" z="5" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="923" centery="349" centerz="5" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1389" centery="349" centerz="5" radius="1">
 		<monster name="Spider" x="0" y="0" z="5" spawntime="60" direction="2" />
 	</spawn>
@@ -3990,6 +4044,12 @@
 	</spawn>
 	<spawn centerx="534" centery="350" centerz="5" radius="1">
 		<monster name="Earth Monk" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="930" centery="350" centerz="5" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="5" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="935" centery="350" centerz="5" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="5" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="329" centery="351" centerz="5" radius="1">
 		<monster name="Earth Monk" x="0" y="0" z="5" spawntime="60" direction="2" />
@@ -7027,8 +7087,14 @@
 	<spawn centerx="1774" centery="235" centerz="6" radius="1">
 		<monster name="Concentrate Monk" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="793" centery="236" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1796" centery="236" centerz="6" radius="1">
 		<monster name="Concentrate Monk" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="815" centery="237" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1602" centery="237" centerz="6" radius="1">
 		<monster name="Reaper" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -7090,6 +7156,9 @@
 	<spawn centerx="816" centery="243" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="823" centery="243" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="841" centery="243" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -7135,14 +7204,20 @@
 	<spawn centerx="764" centery="248" centerz="6" radius="1">
 		<monster name="Doton Warrior" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
-	<spawn centerx="790" centery="249" centerz="6" radius="1">
-		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	<spawn centerx="791" centery="249" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="1" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="799" centery="249" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1599" centery="249" centerz="6" radius="1">
 		<monster name="Reaper" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1607" centery="249" centerz="6" radius="1">
 		<monster name="Reaper" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="820" centery="250" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1611" centery="250" centerz="6" radius="1">
 		<monster name="Reaper" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -7153,10 +7228,22 @@
 	<spawn centerx="743" centery="251" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="796" centery="251" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="806" centery="251" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="826" centery="251" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="839" centery="251" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="850" centery="251" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="898" centery="251" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="936" centery="251" centerz="6" radius="1">
@@ -7174,8 +7261,11 @@
 	<spawn centerx="720" centery="252" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
-	<spawn centerx="907" centery="252" centerz="6" radius="1">
+	<spawn centerx="908" centery="252" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="917" centery="252" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="926" centery="252" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -7201,6 +7291,12 @@
 	<spawn centerx="810" centery="253" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="826" centery="253" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="942" centery="253" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1683" centery="253" centerz="6" radius="1">
 		<monster name="Lightning Panther" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -7216,6 +7312,9 @@
 	<spawn centerx="740" centery="254" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="923" centery="254" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1601" centery="254" centerz="6" radius="1">
 		<monster name="Reaper" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -7227,6 +7326,15 @@
 	</spawn>
 	<spawn centerx="829" centery="255" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="953" centery="255" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="853" centery="256" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="906" centery="256" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="806" centery="257" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -7264,6 +7372,9 @@
 	<spawn centerx="852" centery="259" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="939" centery="259" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="958" centery="259" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -7277,6 +7388,15 @@
 		<monster name="Lightning Panther" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="694" centery="260" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="819" centery="260" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="907" centery="260" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="930" centery="260" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1773" centery="260" centerz="6" radius="1">
@@ -7294,10 +7414,25 @@
 	<spawn centerx="801" centery="261" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="830" centery="261" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="845" centery="261" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="921" centery="261" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="810" centery="262" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="849" centery="262" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="899" centery="262" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="950" centery="262" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1609" centery="262" centerz="6" radius="1">
@@ -7312,6 +7447,9 @@
 	<spawn centerx="926" centery="263" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="942" centery="263" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1628" centery="263" centerz="6" radius="1">
 		<monster name="Reaper" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -7325,6 +7463,12 @@
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="724" centery="265" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="796" centery="265" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="817" centery="265" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="831" centery="265" centerz="6" radius="1">
@@ -7357,6 +7501,9 @@
 	<spawn centerx="934" centery="267" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="952" centery="267" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="731" centery="268" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -7369,10 +7516,19 @@
 	<spawn centerx="738" centery="269" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="808" centery="269" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="837" centery="269" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="924" centery="269" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="851" centery="270" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="902" centery="270" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1726" centery="270" centerz="6" radius="1">
@@ -7390,14 +7546,35 @@
 	<spawn centerx="699" centery="272" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="898" centery="272" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="913" centery="272" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1674" centery="272" centerz="6" radius="1">
 		<monster name="Lightning Panther" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="749" centery="273" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="794" centery="273" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="923" centery="273" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="932" centery="273" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1679" centery="273" centerz="6" radius="1">
 		<monster name="Lightning Panther" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="820" centery="274" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="943" centery="274" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="720" centery="275" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -7416,6 +7593,9 @@
 	</spawn>
 	<spawn centerx="853" centery="276" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="926" centery="276" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="695" centery="277" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -7453,6 +7633,12 @@
 	<spawn centerx="840" centery="279" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="897" centery="279" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="905" centery="279" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1663" centery="279" centerz="6" radius="1">
 		<monster name="Lightning Panther" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -7465,6 +7651,18 @@
 	<spawn centerx="719" centery="280" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="802" centery="280" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="809" centery="280" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="909" centery="280" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="925" centery="280" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="936" centery="280" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -7474,11 +7672,20 @@
 	<spawn centerx="838" centery="281" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="901" centery="281" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="952" centery="281" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1671" centery="281" centerz="6" radius="1">
 		<monster name="Lightning Panther" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="930" centery="282" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="934" centery="282" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="749" centery="283" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -7494,6 +7701,15 @@
 	</spawn>
 	<spawn centerx="899" centery="284" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="911" centery="284" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="922" centery="284" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="954" centery="284" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1735" centery="284" centerz="6" radius="1">
 		<monster name="Lightning Panther" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -7519,6 +7735,15 @@
 	<spawn centerx="750" centery="287" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="895" centery="287" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="903" centery="287" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="943" centery="287" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="717" centery="288" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -7537,11 +7762,20 @@
 	<spawn centerx="838" centery="289" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="912" centery="289" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="695" centery="290" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="705" centery="290" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="916" centery="290" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="930" centery="290" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="711" centery="291" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -7555,6 +7789,9 @@
 	<spawn centerx="832" centery="291" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="924" centery="291" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="953" centery="291" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -7567,11 +7804,17 @@
 	<spawn centerx="744" centery="292" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="897" centery="292" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="900" centery="292" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1725" centery="292" centerz="6" radius="1">
 		<monster name="Lightning Panther" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="951" centery="293" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="694" centery="294" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -7584,6 +7827,9 @@
 	</spawn>
 	<spawn centerx="749" centery="294" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="906" centery="294" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="941" centery="294" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -7603,14 +7849,23 @@
 	<spawn centerx="812" centery="295" centerz="6" radius="1">
 		<monster name="Doton Warrior" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="904" centery="295" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="727" centery="296" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="757" centery="296" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="912" centery="296" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="932" centery="296" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="936" centery="297" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="867" centery="299" centerz="6" radius="1">
 		<monster name="Doton Warrior" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -7634,6 +7889,9 @@
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="729" centery="302" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="907" centery="302" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="705" centery="303" centerz="6" radius="1">
@@ -7662,6 +7920,9 @@
 	</spawn>
 	<spawn centerx="925" centery="306" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="938" centery="306" centerz="6" radius="1">
+		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="689" centery="307" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -7701,6 +7962,9 @@
 	</spawn>
 	<spawn centerx="755" centery="311" centerz="6" radius="1">
 		<monster name="Dirt Swordsman" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="922" centery="311" centerz="6" radius="1">
+		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="947" centery="311" centerz="6" radius="1">
 		<monster name="Dirt Pugilist" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -9361,6 +9625,9 @@
 	<spawn centerx="1625" centery="541" centerz="6" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1635" centery="541" centerz="6" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="726" centery="542" centerz="6" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -9508,8 +9775,14 @@
 	<spawn centerx="1331" centery="549" centerz="6" radius="1">
 		<monster name="Bandit" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1619" centery="549" centerz="6" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1638" centery="549" centerz="6" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1643" centery="549" centerz="6" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="697" centery="550" centerz="6" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -9583,6 +9856,9 @@
 	<spawn centerx="1303" centery="553" centerz="6" radius="1">
 		<monster name="Bandit Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1623" centery="553" centerz="6" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="640" centery="554" centerz="6" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -9642,6 +9918,12 @@
 	</spawn>
 	<spawn centerx="1549" centery="556" centerz="6" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1597" centery="556" centerz="6" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1604" centery="556" centerz="6" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1620" centery="556" centerz="6" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -9762,6 +10044,9 @@
 	</spawn>
 	<spawn centerx="1541" centery="561" centerz="6" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1548" centery="561" centerz="6" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1615" centery="561" centerz="6" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -9892,6 +10177,9 @@
 	<spawn centerx="1626" centery="567" centerz="6" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1653" centery="567" centerz="6" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="512" centery="568" centerz="6" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -9918,6 +10206,9 @@
 	</spawn>
 	<spawn centerx="663" centery="569" centerz="6" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1565" centery="569" centerz="6" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1630" centery="569" centerz="6" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -9988,6 +10279,9 @@
 	<spawn centerx="1614" centery="574" centerz="6" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1626" centery="574" centerz="6" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1653" centery="574" centerz="6" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -10000,6 +10294,9 @@
 	<spawn centerx="1632" centery="575" centerz="6" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1639" centery="575" centerz="6" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="540" centery="576" centerz="6" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -10009,11 +10306,18 @@
 	<spawn centerx="1034" centery="576" centerz="6" radius="1">
 		<monster name="Ancient Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1536" centery="576" centerz="6" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
+		<monster name="Fang Shinobi" x="0" y="1" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1547" centery="576" centerz="6" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1556" centery="576" centerz="6" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1567" centery="576" centerz="6" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1584" centery="576" centerz="6" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -10034,6 +10338,9 @@
 		<monster name="Ancient Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1588" centery="577" centerz="6" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1597" centery="577" centerz="6" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1550" centery="578" centerz="6" radius="1">
@@ -10096,6 +10403,9 @@
 	<spawn centerx="724" centery="581" centerz="6" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1547" centery="581" centerz="6" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="578" centery="582" centerz="6" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -10131,6 +10441,9 @@
 	</spawn>
 	<spawn centerx="1601" centery="585" centerz="6" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1604" centery="585" centerz="6" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="617" centery="586" centerz="6" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -10173,6 +10486,9 @@
 	</spawn>
 	<spawn centerx="1337" centery="588" centerz="6" radius="1">
 		<monster name="Bandit" x="0" y="1" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1544" centery="588" centerz="6" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1564" centery="588" centerz="6" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -10277,6 +10593,9 @@
 		<monster name="Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1546" centery="598" centerz="6" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1549" centery="598" centerz="6" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1835" centery="598" centerz="6" radius="1">
@@ -11650,6 +11969,12 @@
 	<spawn centerx="1147" centery="734" centerz="6" radius="1">
 		<monster name="Bear" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="784" centery="735" centerz="6" radius="1">
+		<monster name="Cursed puppet" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="800" centery="735" centerz="6" radius="1">
+		<monster name="Cursed puppet" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1939" centery="735" centerz="6" radius="1">
 		<monster name="Spider" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -11665,6 +11990,9 @@
 	<spawn centerx="765" centery="737" centerz="6" radius="1">
 		<monster name="Karasu" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="795" centery="737" centerz="6" radius="1">
+		<monster name="Cursed puppet" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1171" centery="737" centerz="6" radius="1">
 		<monster name="Bear" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -11677,6 +12005,12 @@
 	<spawn centerx="726" centery="738" centerz="6" radius="1">
 		<monster name="Cursed puppet" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="769" centery="738" centerz="6" radius="1">
+		<monster name="Cursed puppet" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="799" centery="738" centerz="6" radius="1">
+		<monster name="Cursed puppet" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="717" centery="739" centerz="6" radius="1">
 		<monster name="Cursed puppet" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
@@ -11685,6 +12019,9 @@
 	</spawn>
 	<spawn centerx="1744" centery="739" centerz="6" radius="1">
 		<monster name="Gennin" x="0" y="0" z="6" spawntime="30" direction="2" />
+	</spawn>
+	<spawn centerx="766" centery="740" centerz="6" radius="1">
+		<monster name="Cursed puppet" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1729" centery="740" centerz="6" radius="1">
 		<monster name="Gennin" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -11747,6 +12084,9 @@
 		<monster name="Mine Stalker" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="771" centery="747" centerz="6" radius="1">
+		<monster name="Cursed puppet" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="800" centery="747" centerz="6" radius="1">
 		<monster name="Cursed puppet" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1362" centery="747" centerz="6" radius="1">
@@ -11877,8 +12217,14 @@
 	<spawn centerx="757" centery="759" centerz="6" radius="1">
 		<monster name="Cursed puppet" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="781" centery="760" centerz="6" radius="1">
+		<monster name="Cursed puppet" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1926" centery="760" centerz="6" radius="1">
 		<monster name="Spider" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="795" centery="761" centerz="6" radius="1">
+		<monster name="Cursed puppet" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1403" centery="761" centerz="6" radius="1">
 		<monster name="Boar" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -11890,11 +12236,17 @@
 	<spawn centerx="708" centery="762" centerz="6" radius="1">
 		<monster name="Cursed puppet" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="776" centery="762" centerz="6" radius="1">
+		<monster name="Cursed puppet" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1867" centery="763" centerz="6" radius="1">
 		<monster name="Spider" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1942" centery="763" centerz="6" radius="1">
 		<monster name="Giant Spider" x="0" y="0" z="6" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="797" centery="764" centerz="6" radius="1">
+		<monster name="Cursed puppet" x="0" y="0" z="6" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1264" centery="764" centerz="6" radius="1">
 		<npc name="Mabui" x="0" y="0" z="6" spawntime="60" direction="2" />
@@ -18681,6 +19033,9 @@
 	<spawn centerx="706" centery="545" centerz="7" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1604" centery="545" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1630" centery="545" centerz="7" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
@@ -18798,6 +19153,9 @@
 	<spawn centerx="1645" centery="550" centerz="7" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1656" centery="550" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="662" centery="551" centerz="7" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
@@ -18813,6 +19171,9 @@
 	<spawn centerx="1279" centery="551" centerz="7" radius="1">
 		<monster name="Gennin" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1604" centery="551" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1617" centery="551" centerz="7" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
@@ -18823,6 +19184,12 @@
 		<monster name="Elite Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1597" centery="552" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1630" centery="552" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1653" centery="552" centerz="7" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="611" centery="553" centerz="7" radius="1">
@@ -18945,6 +19312,9 @@
 	<spawn centerx="1413" centery="559" centerz="7" radius="1">
 		<monster name="White Wolf" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1606" centery="559" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="589" centery="560" centerz="7" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
@@ -18977,6 +19347,9 @@
 	</spawn>
 	<spawn centerx="1541" centery="560" centerz="7" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1547" centery="560" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1602" centery="560" centerz="7" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
@@ -19013,6 +19386,9 @@
 	</spawn>
 	<spawn centerx="1654" centery="561" centerz="7" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1657" centery="561" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1664" centery="561" centerz="7" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
@@ -19067,6 +19443,9 @@
 	</spawn>
 	<spawn centerx="1630" centery="564" centerz="7" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1652" centery="564" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1704" centery="564" centerz="7" radius="1">
 		<monster name="Gorila" x="0" y="0" z="7" spawntime="60" direction="2" />
@@ -19167,6 +19546,9 @@
 	<spawn centerx="1476" centery="568" centerz="7" radius="1">
 		<monster name="White Wolf" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1597" centery="568" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1613" centery="568" centerz="7" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
@@ -19238,6 +19620,9 @@
 	</spawn>
 	<spawn centerx="1538" centery="571" centerz="7" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1628" centery="571" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1670" centery="571" centerz="7" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
@@ -19368,6 +19753,9 @@
 	<spawn centerx="1547" centery="576" centerz="7" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1639" centery="576" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1880" centery="576" centerz="7" radius="1">
 		<monster name="Elite Swordsman" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
@@ -19397,6 +19785,9 @@
 	</spawn>
 	<spawn centerx="1491" centery="578" centerz="7" radius="1">
 		<monster name="White Wolf" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1618" centery="578" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1629" centery="578" centerz="7" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
@@ -19457,6 +19848,9 @@
 	</spawn>
 	<spawn centerx="1381" centery="580" centerz="7" radius="1">
 		<monster name="White Wolf" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1547" centery="580" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1559" centery="580" centerz="7" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
@@ -19660,8 +20054,17 @@
 	<spawn centerx="1414" centery="588" centerz="7" radius="1">
 		<monster name="White Wolf" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1549" centery="588" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1552" centery="588" centerz="7" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1560" centery="588" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1569" centery="588" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1885" centery="588" centerz="7" radius="1">
 		<monster name="Swordsman Boss" x="0" y="0" z="7" spawntime="60" direction="2" />
@@ -19871,6 +20274,10 @@
 		<monster name="White Wolf" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1540" centery="598" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1547" centery="598" centerz="7" radius="1">
+		<monster name="Fang Shinobi" x="0" y="-1" z="7" spawntime="60" direction="2" />
 		<monster name="Fang Shinobi" x="0" y="0" z="7" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1887" centery="598" centerz="7" radius="1">
@@ -30314,11 +30721,17 @@
 	<spawn centerx="1610" centery="526" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1615" centery="526" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1622" centery="526" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1630" centery="526" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1636" centery="526" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1650" centery="526" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
@@ -30337,6 +30750,9 @@
 	</spawn>
 	<spawn centerx="685" centery="527" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1633" centery="527" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="554" centery="528" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
@@ -30389,6 +30805,12 @@
 	<spawn centerx="1529" centery="529" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1532" centery="529" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1547" centery="529" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1552" centery="529" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
@@ -30410,10 +30832,22 @@
 	<spawn centerx="1607" centery="530" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1631" centery="530" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1634" centery="530" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1552" centery="531" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1563" centery="531" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1571" centery="531" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1584" centery="531" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1586" centery="531" centerz="8" radius="1">
@@ -30434,8 +30868,14 @@
 	<spawn centerx="1532" centery="532" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1544" centery="532" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1546" centery="532" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1590" centery="532" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="531" centery="533" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
@@ -30494,6 +30934,9 @@
 	<spawn centerx="1410" centery="535" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1527" centery="535" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1591" centery="535" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
@@ -30518,6 +30961,9 @@
 	<spawn centerx="1428" centery="536" centerz="8" radius="1">
 		<monster name="White Wolf" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1588" centery="536" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="580" centery="537" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
@@ -30533,6 +30979,9 @@
 	<spawn centerx="1565" centery="537" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1606" centery="537" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1420" centery="538" centerz="8" radius="1">
 		<monster name="White Wolf" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
@@ -30541,6 +30990,12 @@
 	</spawn>
 	<spawn centerx="686" centery="539" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1566" centery="539" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1656" centery="539" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="569" centery="540" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
@@ -30572,6 +31027,9 @@
 	<spawn centerx="1526" centery="541" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1605" centery="541" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1654" centery="541" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
@@ -30580,6 +31038,9 @@
 	</spawn>
 	<spawn centerx="1428" centery="542" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1566" centery="542" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="531" centery="543" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
@@ -30601,6 +31062,9 @@
 	</spawn>
 	<spawn centerx="1088" centery="544" centerz="8" radius="1">
 		<monster name="Elite Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1526" centery="545" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1588" centery="545" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
@@ -30638,11 +31102,20 @@
 	<spawn centerx="1631" centery="549" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1638" centery="549" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1653" centery="549" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="533" centery="550" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="726" centery="550" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1524" centery="550" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1527" centery="550" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
@@ -30656,8 +31129,14 @@
 	<spawn centerx="1643" centery="550" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1647" centery="550" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="642" centery="551" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1521" centery="551" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1569" centery="551" centerz="8" radius="1">
 		<monster name="Giant Scorpion" x="0" y="0" z="8" spawntime="60" direction="2" />
@@ -30666,6 +31145,9 @@
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1655" centery="552" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1658" centery="552" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="567" centery="553" centerz="8" radius="1">
@@ -30689,6 +31171,9 @@
 	<spawn centerx="732" centery="555" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1537" centery="555" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1605" centery="555" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
@@ -30697,6 +31182,10 @@
 	</spawn>
 	<spawn centerx="1542" centery="556" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1587" centery="556" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+		<monster name="Fang Shinobi" x="1" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="546" centery="557" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
@@ -30712,6 +31201,9 @@
 	</spawn>
 	<spawn centerx="648" centery="558" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1589" centery="558" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1606" centery="558" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
@@ -30731,20 +31223,38 @@
 	<spawn centerx="1537" centery="560" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1542" centery="560" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1546" centery="560" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1618" centery="560" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="736" centery="561" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1520" centery="561" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1597" centery="561" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1607" centery="561" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1609" centery="561" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1622" centery="561" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="644" centery="562" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1602" centery="562" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1552" centery="563" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
@@ -30758,6 +31268,12 @@
 	<spawn centerx="615" centery="564" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1530" centery="564" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1541" centery="564" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1554" centery="564" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
@@ -30767,14 +31283,26 @@
 	<spawn centerx="707" centery="565" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1523" centery="565" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1526" centery="565" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1535" centery="565" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1549" centery="565" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1567" centery="565" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="548" centery="566" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1656" centery="566" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="737" centery="567" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
@@ -30800,14 +31328,29 @@
 	<spawn centerx="734" centery="570" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1625" centery="570" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1631" centery="570" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1648" centery="570" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1652" centery="570" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="573" centery="571" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="705" centery="571" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1566" centery="571" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1635" centery="571" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1655" centery="571" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
@@ -30826,6 +31369,9 @@
 	</spawn>
 	<spawn centerx="709" centery="572" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1642" centery="572" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="741" centery="573" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
@@ -30869,6 +31415,9 @@
 	<spawn centerx="1617" centery="577" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1622" centery="577" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1656" centery="577" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
@@ -30905,6 +31454,9 @@
 	<spawn centerx="720" centery="580" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1530" centery="580" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1594" centery="580" centerz="8" radius="1">
 		<monster name="Scorpion Tamer" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
@@ -30912,6 +31464,9 @@
 		<monster name="Ninja Assassin" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1533" centery="581" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1569" centery="581" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="601" centery="582" centerz="8" radius="1">
@@ -30932,8 +31487,14 @@
 	<spawn centerx="1526" centery="582" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1566" centery="583" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="603" centery="584" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1523" centery="584" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="551" centery="585" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
@@ -30956,6 +31517,9 @@
 	<spawn centerx="671" centery="586" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1654" centery="587" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="547" centery="588" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
@@ -30964,6 +31528,9 @@
 	</spawn>
 	<spawn centerx="687" centery="588" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1625" centery="588" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1650" centery="588" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
@@ -31007,7 +31574,13 @@
 	<spawn centerx="846" centery="592" centerz="8" radius="1">
 		<monster name="Gorila" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1522" centery="592" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1567" centery="592" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1655" centery="592" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1650" centery="593" centerz="8" radius="1">
@@ -31033,6 +31606,12 @@
 	</spawn>
 	<spawn centerx="1546" centery="595" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1549" centery="595" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1566" centery="595" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1598" centery="595" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
@@ -31067,6 +31646,12 @@
 	<spawn centerx="646" centery="597" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1568" centery="597" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1619" centery="597" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="589" centery="598" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
@@ -31082,6 +31667,12 @@
 	<spawn centerx="725" centery="598" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1527" centery="598" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1530" centery="598" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1533" centery="598" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
@@ -31091,16 +31682,25 @@
 	<spawn centerx="1560" centery="598" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1562" centery="598" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1573" centery="598" centerz="8" radius="1">
 		<monster name="Fang Defender" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1578" centery="598" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
+	<spawn centerx="1582" centery="598" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
 	<spawn centerx="1598" centery="598" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1613" centery="598" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1623" centery="598" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="558" centery="599" centerz="8" radius="1">
@@ -31126,6 +31726,9 @@
 	</spawn>
 	<spawn centerx="604" centery="601" centerz="8" radius="1">
 		<monster name="Chakra Golem" x="0" y="0" z="8" spawntime="60" direction="2" />
+	</spawn>
+	<spawn centerx="1602" centery="601" centerz="8" radius="1">
+		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
 	</spawn>
 	<spawn centerx="1546" centery="602" centerz="8" radius="1">
 		<monster name="Fang Shinobi" x="0" y="0" z="8" spawntime="60" direction="2" />
