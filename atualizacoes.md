@@ -31,6 +31,11 @@
 - O marcador continua na posição original. Os nomes e as barras acompanham os ajustes onde necessário. Conferidos 736 quadros de repouso e caminhada com as posições aprovadas. Nenhuma mudança de pixels, DAT, SPR, OTB ou colisão.
 - A cópia operacional, seu ZIP e o mapa derivado do Studio foram alinhados ao mapa oficial 8c5999f4924f sem editar o servidor. Versão 20261228-213110-268382. Validação profunda, 37 destinos e referência do RME conferidos. Relatórios em `reports/plan-apoio-12-mobs-20261228-2130.json` e `reports/verification-apoio-12-mobs-20261228-2130.json`.
 
+## 28/12/2026 — Bola de rastreamento
+
+- O item 28118 (CID 27165) passou de “Bola de Cristal da Delegacia” para “Bola de rastreamento”. O artigo “uma”, a aparência e a interação do Live Cast foram preservados.
+- O catálogo do servidor resolve o novo nome e os dois IDs. A validação profunda passou sem erros. A sincronização atualizou o XML do servidor, do Studio e do RME, conferiu os 37 destinos e preservou os binários e o mapa. A referência SPR do RME confere. Relatórios em `reports/*-bola-rastreamento-28118-20261228.json`.
+
 ## 27/12/2026 — Novas Bolas de Cristal e ajustes na área de depósito
 
 - O mapa oficial salvo às 23h49 alterou 77 posições, sendo 4 no andar 4, 18 no andar 6 e 55 no andar 14. As flags de proteção e os metadados do mapa foram preservados.
