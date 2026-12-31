@@ -15,6 +15,7 @@ from nwoassets.clone_item_importer import (
 from nwoassets.otb import OtbNode
 from nwoassets.otfi import OtfiConfig
 from nwoassets.png import PngImage, write_png_rgba
+from nwoassets.item_xml_clone import clone_xml_definitions
 
 
 OTFI = OtfiConfig(True, True, True, True, "Tibia.dat", "Tibia.spr", 32, 4096)
@@ -41,6 +42,22 @@ class CloneItemImporterTests(unittest.TestCase):
         with self.assertRaises(FormatError):
             _validate_detach([entry, replace(entry, source_server_id=1, target_server_id=1,
                                              target_client_id=104)], nodes)
+
+    def test_reference_definition_can_keep_conflicting_destination_catalog_id(self):
+        baseline = b'<items>\n\t<item id="27793" name="Emiko" />\n</items>\n'
+        reference = (
+            b'<items>\r\n\t<item id="27793" name="Christmas tree">\r\n'
+            b'\t\t<attribute key="description" value="Winter decoration." />\r\n'
+            b'\t</item>\r\n</items>\r\n'
+        )
+        prepared, report = clone_xml_definitions(
+            baseline, {27891: 27793}, reference_xml=reference
+        )
+        self.assertIn(b'<item id="27793" name="Emiko" />', prepared)
+        self.assertIn(b'<item id="27891" name="Christmas tree">\n', prepared)
+        self.assertIn(b'value="Winter decoration." />\n', prepared)
+        self.assertNotIn(b'\r', prepared)
+        self.assertEqual(report["target_ids"], [27891])
 
     def test_grid_is_split_left_to_right_then_top_to_bottom(self):
         colors = [bytes((red, 0, 0, 255)) * (32 * 32) for red in (1, 2, 3, 4)]

@@ -10,6 +10,7 @@ from .atomic import atomic_binary_output
 from .client import inspect_dat, inspect_spr
 from .content import sha256_file
 from .errors import FormatError
+from .exporter import compose_appearance_sheet
 from .importer import (
     _commit_transaction,
     _remove_if_exists,
@@ -278,7 +279,8 @@ def write_otb_with_clones(
 
 
 def import_cloned_items(
-    root: Path, manifest_path: Path, *, deep_spr: bool = True, dry_run: bool = False
+    root: Path, manifest_path: Path, *, deep_spr: bool = True, dry_run: bool = False,
+    reference: Path | None = None,
 ) -> dict[str, object]:
     root = root.resolve()
     manifest_path = manifest_path.resolve()
@@ -321,11 +323,57 @@ def import_cloned_items(
     old_server_max = max(existing_server_ids)
     detach = any(e.detach_from_client_id is not None for e in entries)
     if detach:
+        if reference is not None:
+            raise FormatError("separacao de aparencia exige a propria baseline")
         _validate_detach(entries, source_nodes)
     elif [entry.target_server_id for entry in entries] != list(
         range(old_server_max + 1, old_server_max + len(entries) + 1)
     ):
         raise FormatError("target_server_id deve continuar o OTB sem lacunas")
+
+    reference_data, reference_items, reference_nodes = source_data, dat_items, source_nodes
+    reference_xml = None
+    reference_pixels: dict[int, bytes] = {0: bytes(RGBA_SIZE)}
+    reference_hashes: dict[Path, str] = {}
+    if reference is not None:
+        reference = reference.resolve()
+        reference_otfi = reference / "860" / "Tibia.otfi"
+        reference_dat = reference / "860" / otfi.metadata_file
+        reference_spr = reference / "860" / otfi.sprites_file
+        reference_otb = reference / "items" / "items.otb"
+        reference_xml_path = reference / "items" / "items.xml"
+        reference_hashes = {
+            path: sha256_file(path)
+            for path in (reference_otfi, reference_dat, reference_spr, reference_otb, reference_xml_path)
+        }
+        if parse_otfi(reference_otfi) != otfi:
+            raise FormatError("perfil OTFI da referencia diverge da baseline")
+        reference_data = reference_dat.read_bytes()
+        reference_xml = reference_xml_path.read_bytes()
+        reference_items = {
+            span.thing_id: span
+            for span in scan_dat_record_spans(reference_data, otfi, str(reference_dat))
+            if span.category == "items"
+        }
+        reference_nodes = {}
+        requested = {entry.source_server_id for entry in entries}
+        selected_sprites: set[int] = set()
+        reference_version, reference_tree = parse_otb_tree(reference_otb)
+        if reference_version != otb_version or reference_tree.data != otb_root.data:
+            raise FormatError("versao OTB da referencia diverge da baseline")
+        for node in reference_tree.children:
+            server_id, client_id = _otb_node_ids(node, str(reference_otb))
+            if server_id not in requested:
+                continue
+            if server_id in reference_nodes or client_id not in reference_items:
+                raise FormatError(f"mapeamento OTB de referencia invalido para {server_id}")
+            reference_nodes[server_id] = node
+            selected_sprites.update(reference_items[client_id].appearances[0].sprite_ids)
+        sprite_blocks = read_spr_blocks(reference_spr, selected_sprites - {0}, otfi)
+        reference_pixels.update({
+            sprite_id: decode_sprite_rgba(block, transparency=True)
+            for sprite_id, block in sprite_blocks.items()
+        })
 
     old_sprite_count = int(baseline["spr"]["sprite_count"])
     next_sprite_id = old_sprite_count + 1
@@ -336,13 +384,13 @@ def import_cloned_items(
     new_nodes: list[OtbNode] = []
     reports: list[dict[str, object]] = []
     for entry in entries:
-        source_node = source_nodes.get(entry.source_server_id)
+        source_node = reference_nodes.get(entry.source_server_id)
         if source_node is None:
             raise FormatError(f"Server ID de referencia ausente: {entry.source_server_id}")
         _, source_client_id = _otb_node_ids(source_node, str(paths["otb"]))
-        if source_client_id not in dat_items:
+        if source_client_id not in reference_items:
             raise FormatError(f"referencia {entry.source_server_id} aponta para DAT inexistente")
-        source_span = dat_items[source_client_id]
+        source_span = reference_items[source_client_id]
         source_appearance = source_span.appearances[0]
         if detach and (len(source_span.appearances) != 1 or len(source_appearance.sprite_ids) != 1
                        or not source_appearance.sprite_ids[0] or source_node.data[4] & 1):
@@ -365,6 +413,21 @@ def import_cloned_items(
             pattern_z=entry.pattern_z,
             frames=entry.frames,
         )
+        if reference is not None:
+            layout_from_manifest = (
+                entry.frame_width // otfi.sprite_size, entry.frame_height // otfi.sprite_size,
+                entry.layers, entry.pattern_x, entry.pattern_y, entry.pattern_z, entry.frames,
+            )
+            layout_from_reference = (
+                source_appearance.width, source_appearance.height, source_appearance.layers,
+                source_appearance.pattern_x, source_appearance.pattern_y, source_appearance.pattern_z,
+                source_appearance.frames,
+            )
+            expected_image = compose_appearance_sheet(
+                source_appearance, reference_pixels, sprite_size=otfi.sprite_size
+            )
+            if layout_from_manifest != layout_from_reference or image != normalize_rgba(expected_image):
+                raise FormatError(f"PNG ou layout diverge da referencia {entry.source_server_id}")
         sprite_ids: list[int] = []
         for group in groups:
             for tile in group:
@@ -377,35 +440,25 @@ def import_cloned_items(
                     next_sprite_id += 1
         if detach and not any(sprite_ids):
             raise FormatError("aparencia vazia para item compartilhado")
-        if not detach:
-            exact_size = None
+        if reference is None and not detach:
             width_tiles = entry.frame_width // 32
             height_tiles = entry.frame_height // 32
-            source_size = (source_appearance.width, source_appearance.height)
-            if (width_tiles, height_tiles) == source_size and max(width_tiles, height_tiles) > 1:
+            original_size = (source_appearance.width, source_appearance.height)
+            same_size = (width_tiles, height_tiles) == original_size
+            exact_size = None
+            if same_size and max(width_tiles, height_tiles) > 1:
                 exact_size = source_appearance.exact_size or 32
             appearance = encode_item_appearance(
-                width_tiles,
-                height_tiles,
-                entry.frames,
-                tuple(sprite_ids),
-                otfi,
-                frame_duration_ms=entry.frame_duration_ms,
-                animation_async=entry.animation_async,
-                exact_size=exact_size,
-                allow_zero_sprite_ids=True,
-                layers=entry.layers,
-                pattern_x=entry.pattern_x,
-                pattern_y=entry.pattern_y,
-                pattern_z=entry.pattern_z,
+                width_tiles, height_tiles, entry.frames, tuple(sprite_ids), otfi,
+                frame_duration_ms=entry.frame_duration_ms, animation_async=entry.animation_async,
+                exact_size=exact_size, allow_zero_sprite_ids=True, layers=entry.layers,
+                pattern_x=entry.pattern_x, pattern_y=entry.pattern_y, pattern_z=entry.pattern_z,
             )
-            properties = source_data[
-                dat_items[source_client_id].start : dat_items[source_client_id].properties_end
-            ]
+            properties = reference_data[source_span.start:source_span.properties_end]
             records.append(properties + appearance)
         else:
             sprite_table_start = source_span.end - 4 * len(source_appearance.sprite_ids)
-            header = source_data[source_span.start:sprite_table_start]
+            header = reference_data[source_span.start:sprite_table_start]
             records.append(header + struct.pack(f"<{len(sprite_ids)}I", *sprite_ids))
         digest = sprite_hash([
             tile for group in groups[:entry.layers] for tile in group
@@ -459,6 +512,7 @@ def import_cloned_items(
         prepared_xml, xml_report = clone_xml_definitions(
             original_xml,
             {entry.target_server_id: entry.source_server_id for entry in entries},
+            reference_xml=reference_xml,
         )
         expected_children = [*otb_root.children, *new_nodes]
     protected = {
@@ -470,6 +524,7 @@ def import_cloned_items(
     common = {
         "root": str(root),
         "manifest": str(manifest_path),
+        "reference": str(reference) if reference is not None else None,
         "item_count": len(entries),
         "detached_existing_server_ids": [e.target_server_id for e in entries] if detach else [],
         "target_server_id_range": [entries[0].target_server_id, entries[-1].target_server_id],
@@ -547,6 +602,8 @@ def import_cloned_items(
             str(e.source_path): sha256_file(e.source_path) for e in entries
         }:
             raise FormatError("PNG de origem mudou durante a preparacao")
+        if any(sha256_file(path) != digest for path, digest in reference_hashes.items()):
+            raise FormatError("arquivos da referencia mudaram durante a preparacao")
         final = _commit_transaction(
             root,
             {paths[name]: path for name, path in pending.items()},

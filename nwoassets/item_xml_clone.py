@@ -37,31 +37,29 @@ def _clone_fragment(fragment: str, element: ET.Element, target_id: int) -> str:
 
 
 def clone_xml_definitions(
-    source_xml: bytes, target_to_source: dict[int, int]
+    source_xml: bytes, target_to_source: dict[int, int], *, reference_xml: bytes | None = None
 ) -> tuple[bytes, dict[str, object]]:
     """Clone XML item definitions, including definitions declared as ID ranges."""
 
     try:
         xml = source_xml.decode("utf-8")
+        reference = reference_xml.decode("utf-8") if reference_xml is not None else xml
     except UnicodeDecodeError as exc:
         raise FormatError(f"items.xml nao e UTF-8: {exc}") from exc
-    spans = _item_spans(xml)
     source_ids = set(target_to_source.values())
     target_ids = set(target_to_source)
     source_fragments: dict[int, tuple[str, ET.Element]] = {}
     target_fragments: dict[int, tuple[str, ET.Element]] = {}
-    for start, end, element in spans:
-        ids = list(_ids(element))
-        id_set = set(ids)
-        fragment = xml[start:end]
-        for target_id in target_ids & id_set:
+    for start, end, element in _item_spans(xml):
+        for target_id in target_ids.intersection(_ids(element)):
             if target_id in target_fragments:
                 raise FormatError(f"items.xml: destino {target_id} duplicado")
-            target_fragments[target_id] = (fragment, element)
-        for source_id in source_ids & id_set:
+            target_fragments[target_id] = (xml[start:end], element)
+    for start, end, element in _item_spans(reference):
+        for source_id in source_ids.intersection(_ids(element)):
             if source_id in source_fragments:
                 raise FormatError(f"items.xml: origem {source_id} definida duas vezes")
-            source_fragments[source_id] = (fragment, element)
+            source_fragments[source_id] = (reference[start:end], element)
 
     clones: list[str] = []
     already_exact = 0
@@ -93,7 +91,7 @@ def clone_xml_definitions(
     if close < 0:
         raise FormatError("items.xml: fechamento </items> ausente")
     newline = "\r\n" if "\r\n" in xml else "\n"
-    insertion = newline.join(clones) + newline
+    insertion = newline.join(fragment.replace("\r\n", "\n").replace("\n", newline) for fragment in clones) + newline
     result = (xml[:close] + insertion + xml[close:]).encode("utf-8")
     try:
         ET.fromstring(result)

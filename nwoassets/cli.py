@@ -122,6 +122,7 @@ def build_parser() -> argparse.ArgumentParser:
     clone_importer.add_argument("-o", "--output", help="grava relatorio JSON")
     clone_importer.add_argument("--deep-spr", action="store_true")
     clone_importer.add_argument("--dry-run", action="store_true")
+    clone_importer.add_argument("--reference", type=Path, help="diretório de referência com 860/ e items/")
     pattern_repair = subparsers.add_parser(
         "repair-item-patterns",
         help="versiona e corrige layout/patterns reutilizando os sprites atuais",
@@ -306,7 +307,7 @@ def main(argv: list[str] | None = None) -> int:
             args.root, args.manifest, deep_spr=True, dry_run=args.dry_run
         ),
         "import-cloned-items": lambda: import_cloned_items(
-            args.root, args.manifest, deep_spr=True, dry_run=args.dry_run
+            args.root, args.manifest, deep_spr=True, dry_run=args.dry_run, reference=args.reference
         ),
         "repair-item-patterns": lambda: repair_item_patterns(
             args.root, args.manifest, deep_spr=True, dry_run=args.dry_run
