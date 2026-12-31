@@ -279,7 +279,7 @@ def build_tile(x, y, z, items, flags=0):
 def append_tile_items(raw, items):
     """Append plain item nodes while preserving every existing encoded byte.
 
-    Only ordinary tiles and protection-zone tiles are supported. Houses,
+    Only ordinary, protection-zone and hardcore-zone tiles are supported. Houses,
     nested containers, item attributes and unknown attributes remain protected.
     This constructs a draft only; publication still requires a declared append
     contract, full versioning and the original/target audit.
@@ -289,7 +289,7 @@ def append_tile_items(raw, items):
     record = tile_record(raw)
     if record['end'] != len(raw) or record['house'] is not None:
         raise MapEditError("Item append requires one complete non-house tile.")
-    if set(record['protectionReasons']) - {'flags'} or record['flags'] & ~1:
+    if set(record['protectionReasons']) - {'flags'} or record['flags'] & ~0x11:
         raise MapEditError("Item append cannot change tiles with other protections or attributes.")
     children = bytearray()
     for sid in items:

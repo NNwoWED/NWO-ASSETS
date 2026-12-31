@@ -55,6 +55,15 @@ class MapItemAdditionTests(unittest.TestCase):
         with gzip.open(self.audit,'rt',encoding='utf-8') as stream: row=json.loads(stream.read())
         self.assertEqual(row['before'],[14931]);self.assertEqual(row['after'],[14931,20952])
 
+    def test_declared_append_preserves_hardcore_zone(self):
+        self.old=build_tile(*POS,[14931],flags=0x10)
+        self.source.write_bytes(world(rebase_tile(self.old,*POS,area_x=1100,area_y=700)))
+        changes=self.draft(append_tile_items(self.old,[384]))
+        _audit_changes(self.source,self.staged,changes,self.audit,item_additions={POS:(384,)})
+        tile=next(iter_tile_records(self.staged))
+        self.assertEqual(tile['flags'],0x10)
+        self.assertEqual(tile['items'],[14931,384])
+
     def test_default_guard_still_rejects_protected_tile_edits(self):
         changes=self.draft(append_tile_items(self.old,[20952]))
         with self.assertRaisesRegex(ValueError,'protegido'):
