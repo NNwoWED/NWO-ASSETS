@@ -269,6 +269,12 @@
 - No servidor de testes, cada peça tem chance independente de 1% por rodada da recompensa final. Nível 450 para equipar. Oito peças com 100% dos atributos somam 4.200 de Attack no +0 e 10.600 no +8.
 - Validação profunda sem erros. Mantido o aviso anterior de 50 lacunas entre IDs do OTB. A sincronização atualizou o XML do servidor, do RME e do Studio, validou os pacotes e conferiu 37 destinos. Referência do RME aprovada. Relatórios em `reports/{plan,validation-before,validation-xml,sync-runtime,validation-final}-golden-stinger-246-20261222.json`.
 
+## 22/12/2026 — Culinária com os nove peixes
+
+- Peixe Grelhado (28041/27143), Sashimi de Fugu (28042/27144) e Unagi ao Molho (28043/27145) agora podem ser consumidos diretamente. Removidas as flags de uso com alvo no DAT e OTB. As imagens originais foram preservadas.
+- Atualizados os requisitos e as descrições dos seis pratos. Sopa de Carpa virou Sopa de Peixe (14556) e Postas de Robalo virou Postas de Peixe (14558). O Ensopado de Peixe do Oásis (14557) exige nível 150 para consumo.
+- Versão 20261222-061548-226943. Validação profunda e sincronização do lote aprovadas. Referência SPR do RME conferida. Relatórios em reports/properties-culinaria-20261222.json, reports/validation-final-culinaria-20261222.json e reports/sync-runtime-culinaria-20261222.json.
+
 ## 21/12/2026 — Mapa das 19h07 e minimapas de Iwagakure
 
 - Os ZIPs de distribuição do servidor e do Studio foram atualizados pelo NWO-ASSETS. Os três ZIPs e o RAR do Studio contêm somente mapanovo.otbm e conferem com o mapa oficial de SHA-256 81ca26c2f42b268f5321e3b9cbb947ef7aca77dd142c1be36ef3b9b5875770f9. Nenhum OTBM ou XML foi editado.
