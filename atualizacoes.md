@@ -1207,3 +1207,10 @@ Versão anterior à edição `20261204-013952-092559`. Resultado em [relatório 
 - Restaurada no XML a descrição do item 11477 (CID 10593), que remove atordoamento, lentidão e embriaguez e tem recarga de 30 segundos. Conferidos o vínculo exclusivo no OTB, as três entradas do catálogo Lua e o XML do servidor, RME e NWO-STUDIO.
 - Validação profunda e sincronização aprovadas. DAT, SPR, OTB e mapa preservados. Mantida a configuração local do Tibia.otfi do mobile, igual à do PC. A conferência do SPR no RME passou. Permanece o aviso anterior de 50 lacunas entre Server IDs.
 - Relatórios em reports/kai-no-immunity-20261230-plan.json, reports/validation-kai-no-immunity-20261230-before.json, reports/sync-runtime-kai-no-immunity-20261230-before.json, reports/kai-no-immunity-20261230-final.json e reports/kai-no-immunity-20261230-sync.json.
+
+## 01/01/2027 — Aparências das essências de luva e arma
+
+- Corrigida a inversão visual de Gloves Forge Essence (SID 26941, CID 26056) e Weapon Forge Essence (SID 26942, CID 26057). Preservados os IDs, as propriedades, as receitas e os 159 quadros de 11,2 segundos por ciclo em cada item.
+- Os 318 quadros exportados conferem com os PNGs de origem trocados. O DAT e o SPR receberam as aparências, e somente o SpriteHash mudou nos dois registros do OTB. XML e mapa preservados.
+- Versão 20270101-222358-766163 testada. Validação profunda sem erros, mantido o aviso prévio de 50 lacunas nos Server IDs. Conferidos 37 destinos e os arquivos compactados. SPR confirmado no TESTESERVER e referência do RME verificada.
+- Manifesto em importados/forge-essences-20270101-2220/manifest.csv. Relatórios em reports/forge-essences-20270101-2220-plan.json, reports/import-forge-essences-20270101-2220.json, reports/forge-essences-20270101-2220-pixels.json, reports/sync-forge-essences-20270101-2220.json e reports/validation-final-forge-essences-20270101-2220.json.

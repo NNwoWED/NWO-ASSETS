@@ -1,0 +1,49 @@
+{
+  "operation": "substituir",
+  "purpose": "Corrigir as aparencias de luva e arma nas essencias de forja preservando IDs, propriedades DAT e OTB, ordem e tempos dos quadros. Atualizar SpriteHash.",
+  "before": {
+    "26056": {
+      "sid": 26941,
+      "name": "Gloves Forge Essence",
+      "frames_rgba_sha256": "8f76f05da6e7e774ebc62f788362b04e7a1cf1bc9aa421d75b9a9e1b84ae8057",
+      "dat_without_sprite_ids": "66bf81880b98f06906b037e5958bf2178c3de2460f9a36d644342b6703dc02d1",
+      "otb_without_spritehash": "53cbf7ffa27d1ac939cf462fa04d51a1860e9c9972ec4835f75c439ee3c93a6c"
+    },
+    "26057": {
+      "sid": 26942,
+      "name": "Weapon Forge Essence",
+      "frames_rgba_sha256": "05f2741d91d52efb7c78a9613ecccfb4243ef7e0640480c9f235779922456551",
+      "dat_without_sprite_ids": "66bf81880b98f06906b037e5958bf2178c3de2460f9a36d644342b6703dc02d1",
+      "otb_without_spritehash": "79038a731bec1b13df4f3784354edc49b60d9ebff8ed2010fd5f6f4dafe98640"
+    }
+  },
+  "inputs": [
+    {
+      "sid": 26941,
+      "cid": 26056,
+      "name": "Gloves Forge Essence",
+      "source": "importados\\animados-20261212\\Essências fragmentadas\\Weapon Forge Essence.png",
+      "png": "26941-26056 Gloves Forge Essence.png",
+      "sha256": "49be54fb1cc83a46b5ced15fa0e0ced72ad3b413a9ce2742b9c3acbc15355453",
+      "layout": "32x2560, 80x32x32, RGBA8, 159 frames",
+      "duration_ms": 11200
+    },
+    {
+      "sid": 26942,
+      "cid": 26057,
+      "name": "Weapon Forge Essence",
+      "source": "importados\\animados-20261212\\Essências fragmentadas\\Gloves Forge Essence.png",
+      "png": "26942-26057 Weapon Forge Essence.png",
+      "sha256": "f60809b5268bd570df3d1a9e75e82b511d247c2ee6d1fdd0de2487fe272246bc",
+      "layout": "32x2560, 80x32x32, RGBA8, 159 frames",
+      "duration_ms": 11200
+    }
+  ],
+  "files": {
+    "assets\\860\\Tibia.dat": "FC8760478B074D7AE2730C33ABFB49464FE444521D17D6DA5A561AC14D013166",
+    "assets\\860\\Tibia.spr": "675B93DFA0443C901735AD3D5DB0B4382DD1067050AC0015D101C9DD5D6FF05B",
+    "assets\\items\\items.otb": "523C5DB69C325893056847BCF32023659C093E91BD77DB901C9FA0436ED08232",
+    "assets\\items\\items.xml": "0521F811CFEA2970A8066D95C568E8C3DF6F40B2580B07CA0F86AF029A3FFD70",
+    "assets\\world\\mapanovo.otbm": "A0CD9318BD010B38D748563327C18A90FC8AD5E4EA37D81B324C5C8A245F8DED"
+  }
+}

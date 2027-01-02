@@ -1,0 +1,27 @@
+{
+  "verified": true,
+  "after": {
+    "26056": {
+      "sid": 26941,
+      "name": "Gloves Forge Essence",
+      "frames_rgba_sha256": "05f2741d91d52efb7c78a9613ecccfb4243ef7e0640480c9f235779922456551",
+      "dat_without_sprite_ids": "66bf81880b98f06906b037e5958bf2178c3de2460f9a36d644342b6703dc02d1",
+      "otb_without_spritehash": "53cbf7ffa27d1ac939cf462fa04d51a1860e9c9972ec4835f75c439ee3c93a6c"
+    },
+    "26057": {
+      "sid": 26942,
+      "name": "Weapon Forge Essence",
+      "frames_rgba_sha256": "8f76f05da6e7e774ebc62f788362b04e7a1cf1bc9aa421d75b9a9e1b84ae8057",
+      "dat_without_sprite_ids": "66bf81880b98f06906b037e5958bf2178c3de2460f9a36d644342b6703dc02d1",
+      "otb_without_spritehash": "79038a731bec1b13df4f3784354edc49b60d9ebff8ed2010fd5f6f4dafe98640"
+    }
+  },
+  "frames_checked": 318,
+  "dat_attributes_unchanged": true,
+  "otb_except_spritehash_unchanged": true,
+  "original_duration_ms": 11200,
+  "sprite_id_range": [
+    359064,
+    359223
+  ]
+}
